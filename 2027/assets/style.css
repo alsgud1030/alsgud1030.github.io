@@ -86,8 +86,9 @@ em{font-style:normal}
 .topnav a:hover{background:var(--line-soft);color:var(--ink);text-decoration:none}
 .topnav a[aria-current="page"]{color:var(--green);background:var(--green-soft);font-weight:800}
 @media (max-width:640px){
+  .site-head{position:static}
   .site-head .bar{gap:6px}
-  .topnav{max-width:100%;width:100%;margin-left:0;order:3;border-top:1px solid var(--line-soft);padding-top:4px}
+  .topnav{max-width:100%;width:100%;margin-left:0;order:3;border-top:1px solid var(--line-soft);padding-top:4px;flex-wrap:wrap;overflow:visible}
 }
 
 /* --------------------------------------------------------- breadcrumb */

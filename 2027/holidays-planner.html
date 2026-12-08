@@ -172,7 +172,7 @@ function calc() {
   }
   T('bestPlan', picked.length ? fmtD(days[picked[0].i].d) + '~' + fmtD(days[picked[0].j].d) + ' · ' + picked[0].len + '일' : '–');
   T('bestRow', picked.length ? fmtD(days[picked[0].i].d) + '~' + fmtD(days[picked[0].j].d) + ' (' + picked[0].len + '일)' : '–');
-  T('cnt', picked.length + '개');
+  T('cnt', '10번');
   T('sub', '연차 ' + n + '개로 만들 수 있는 연휴(4일 이상)');
   T('holidayDays', '72일'); T('weeksOut', '119일');
 }

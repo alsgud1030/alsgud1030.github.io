@@ -202,7 +202,7 @@ function calc(){
   T('sub', diff >= 0 ? '환급 예상' : '추가 납부 예상');
   T('refundLabel', diff >= 0 ? '예상 환급액' : '예상 추가 납부');
   T('detail', '카드 ' + W(card) + ' · 월세 ' + W(rent) + ' · 의료비 ' + W(med) + ' · 교육비 ' + W(edu) + ' · 연금 ' + W(pen) + ' · 자녀 ' + W(childCredit) + ' · 근로 ' + W(wc));
-  if (paid === 0) { T('refund', '–'); T('sub', '기납부세액을 넣으면 환급액을 계산합니다'); T('refundLabel', '예상 환급액'); }
+  if (paid === 0) { T('refund', W(decided + local)); T('refundLabel', '예상 결정세액'); T('sub', '기납부세액을 넣으면 환급액을 계산합니다'); }
 }
 initCalc(calc);
 

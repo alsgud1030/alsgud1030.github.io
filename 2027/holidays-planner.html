@@ -130,28 +130,52 @@
 <script src="assets/app.js?v=2026-12-08a"></script>
 <script>
 
-function calc(){
+var WDAY = ['일', '월', '화', '수', '목', '금', '토'];
+function fmtD(d) { return (d.getMonth() + 1) + '월 ' + d.getDate() + '일(' + WDAY[d.getDay()] + ')'; }
+function calc() {
   var n = clamp(N('leave'), 0, 20);
-  var rows = [];
-  PLANS.forEach(function (p) {
-    if (p[0] <= n) rows.push(p);
+  var HS = {};
+  ['1-1','2-6','2-7','2-8','2-9','3-1','5-1','5-3','5-5','5-13','6-6','7-17','7-19','8-15','8-16',
+   '9-14','9-15','9-16','10-3','10-4','10-9','10-11','12-25','12-27'].forEach(function (k) { HS[k] = 1; });
+  var days = [];
+  for (var d = new Date(2027, 0, 1); d.getFullYear() === 2027; d.setDate(d.getDate() + 1)) {
+    var dow = d.getDay(), key = (d.getMonth() + 1) + '-' + d.getDate();
+    days.push({ d: new Date(d.getTime()), off: (dow === 0 || dow === 6 || !!HS[key]) });
+  }
+  var wins = [];
+  for (var i = 0; i < days.length; i++) {
+    if (!days[i].off) continue;
+    var work = 0;
+    for (var j = i; j < days.length; j++) {
+      if (!days[j].off) work++;
+      if (work > n) break;
+      if (days[j].off && j - i >= 3) wins.push({ i: i, j: j, work: work, len: j - i + 1 });
+    }
+  }
+  wins.sort(function (a, b) { return b.len - a.len || a.work - b.work; });
+  var picked = [];
+  wins.forEach(function (w) {
+    if (picked.length >= 5) return;
+    var overlap = picked.some(function (p) { return !(w.j < p.i - 1 || w.i > p.j + 1); });
+    if (!overlap) picked.push(w);
   });
-  rows.sort(function (a, b) { return b[2] - a[2]; });
   var box = document.getElementById('plans');
-  if (!rows.length) { box.innerHTML = '<p class="note">연차 0일 기준으로는 주말·공휴일 연휴만 가능합니다. 1일 이상 넣어 보세요.</p>'; }
-  else {
-    box.innerHTML = rows.map(function (p) {
-      return '<div class="rrow"><span class="l">' + p[1] + ' <b>(' + p[2] + '일)</b><br><span class="small">' + p[3] + '</span></span><span class="v">연차 ' + p[0] + '개</span></div>';
+  if (!picked.length) {
+    box.innerHTML = '<p class="note">연차 0일로는 4일 이상 연휴가 없습니다. 1일 이상 넣어 보세요.</p>';
+  } else {
+    box.innerHTML = picked.map(function (w) {
+      return '<div class="rrow"><span class="l">' + fmtD(days[w.i].d) + ' ~ ' + fmtD(days[w.j].d) +
+        ' <b>(' + w.len + '일)</b><br><span class="small">' +
+        (w.work === 0 ? '연차 없이' : '평일 ' + w.work + '일만 연차로') + ' 이어집니다</span></span>' +
+        '<span class="v">연차 ' + w.work + '개</span></div>';
     }).join('');
   }
-  T('bestPlan', rows.length ? rows[0][1] + ' · ' + rows[0][2] + '일' : '–');
-  T('bestRow', rows.length ? rows[0][1] : '–');
-  T('cnt', rows.length + '개');
-  T('sub', '연차 ' + n + '개로 만들 수 있는 4일 이상 연휴');
-  var totalHol = 72, weekend = 119;
-  T('holidayDays', totalHol + '일'); T('weeksOut', weekend + '일');
+  T('bestPlan', picked.length ? fmtD(days[picked[0].i].d) + '~' + fmtD(days[picked[0].j].d) + ' · ' + picked[0].len + '일' : '–');
+  T('bestRow', picked.length ? fmtD(days[picked[0].i].d) + '~' + fmtD(days[picked[0].j].d) + ' (' + picked[0].len + '일)' : '–');
+  T('cnt', picked.length + '개');
+  T('sub', '연차 ' + n + '개로 만들 수 있는 연휴(4일 이상)');
+  T('holidayDays', '72일'); T('weeksOut', '119일');
 }
-var PLANS = [[1, "5월 1일(토)~5월 5일(수)", 5, "5월 4일(화) 연차 1개"], [1, "5월 13일(목)~5월 16일(일)", 4, "5월 14일(금) 연차 1개"], [1, "9월 11일(토)~9월 16일(목)", 6, "9월 13일(월) 연차 1개"], [1, "12월 25일(토)~12월 28일(화)", 4, "12월 28일(월) 연차 1개"], [2, "2월 6일(토)~2월 15일(월)", 10, "2월 10~12일·2월 15일 중 2일"], [2, "10월 2일(토)~10월 5일(화)", 4, "10월 5일(화) 연차 1개 + 주말"], [3, "2월 6일(토)~2월 14일(일)", 9, "2월 10~12일(수~금) 연차 3개"], [3, "10월 2일(토)~10월 11일(월)", 10, "10월 5~8일(화~금) 연차 4개 중 3일"], [4, "10월 2일(토)~10월 11일(월)", 10, "10월 5~8일(화~금) 연차 4개"], [4, "12월 25일(토)~2028년 1월 2일(일)", 9, "12월 28~31일 연차 4개"], [5, "9월 11일(토)~9월 20일(월)", 10, "9월 13일·9월 17일·9월 20일 등 5일"]];
 initCalc(calc);
 
 </script>

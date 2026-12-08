@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>2027 육아휴직 급여·부모급여 계산기 | 6+6·아동기본수당</title>
+<meta name="description" content="2027년 육아휴직 급여(첫 3개월 250만·4~6개월 200만·7개월 이후 160만 원)와 6+6 부모육아휴직제, 부모급여·아동기본수당·아이맞이지원금을 계산합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/2027/parental-leave.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="2027 요양·생활 계산기">
+<meta property="og:title" content="2027 육아휴직 급여·부모급여 계산기 | 6+6·아동기본수당">
+<meta property="og:description" content="2027년 육아휴직 급여(첫 3개월 250만·4~6개월 200만·7개월 이후 160만 원)와 6+6 부모육아휴직제, 부모급여·아동기본수당·아이맞이지원금을 계산합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/2027/parental-leave.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08a">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"2027 요양·생활 계산기","item":"https://alsgud1030.github.io/2027/"},
+{"@type":"ListItem","position":2,"name":"육아휴직·부모급여","item":"https://alsgud1030.github.io/2027/parental-leave.html"}]}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">27</span><span>2027 요양·생활 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="yoyang-cost.html">요양원 비용</a><a href="home-care.html">재가요양</a><a href="basic-pension.html">연금·복지</a><a href="salary-net.html">급여·세금</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">2027 계산기</a><span class="sep">›</span><span class="here">육아휴직·부모급여</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027</span><i></i><span>육아휴직·양육지원</span></div>
+    <h1>육아휴직 급여,<br>2027년엔 <em>얼마</em> 받을까</h1>
+    <p class="lede">첫 3개월 월 250만 원, 4~6개월 200만 원, 7개월부터 160만 원. 부모가 함께 쓰면 상한이 450만 원까지 올라갑니다. 7월부터는 양육지원 제도도 바뀝니다.</p>
+    <div class="tagrow"><span class="tag">첫 3개월 250만 원</span><span class="tag blue">6+6 최대 450만 원</span><span class="tag cau">7월 양육지원 개편</span></div>
+  </section>
+
+
+<section class="notice">
+  <b>육아휴직 급여 상한은 2027년에도 그대로입니다.</b> 첫 3개월 월 250만 원, 4~6개월 200만 원, 7개월부터 160만 원(통상임금의 80%).
+  2027년 7월부터는 부모급여·아동수당이 아동기본수당·아이맞이지원금으로 개편됩니다.
+</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>육아휴직 급여·양육지원 계산</h2>
+      <p>통상임금과 휴직 기간을 넣으면 월별 상한을 적용한 총 급여를, 출생 시기를 고르면 양육지원 금액을 계산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">월 통상임금</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="wage" class="num" type="number" inputmode="numeric" min="0" step="100000" value="3000000" aria-label="월 통상임금"><span class="unit">원</span></div></div><p class="note">초과근무수당·성과급을 뺀, 정기적으로 지급하기로 정한 임금입니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">휴직 기간</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="months" class="num" type="number" inputmode="numeric" min="0" step="1" value="12" aria-label="휴직 개월"><span class="unit">개월</span></div></div><p class="note">부모가 각각 3개월 이상 쓰거나 한부모·중증 장애아동 부모면 최대 18개월까지 가능합니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">부모 공동 사용</span></div>
+  <div class="chips" data-group="six"><button type="button" class="chip" data-v="no" aria-pressed="true">혼자 사용</button><button type="button" class="chip" data-v="yes" aria-pressed="false">6+6 부모육아휴직제</button></div><p class="note">자녀 생후 18개월 안에 부모가 함께 쓰면 첫 6개월 상한이 250→450만 원까지 올라갑니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">자녀 출생 시기</span></div>
+  <div class="chips" data-group="birth"><button type="button" class="chip" data-v="before" aria-pressed="true">2027.6.30 이전 출생</button><button type="button" class="chip" data-v="after" aria-pressed="false">2027.7.1 이후 출생</button></div>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">자녀 나이</span></div>
+  <div class="chips" data-group="age"><button type="button" class="chip" data-v="0" aria-pressed="true">0세</button><button type="button" class="chip" data-v="1" aria-pressed="false">1세</button></div>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">출생 순위</span></div>
+  <select class="sel" id="rank"><option value="1">첫째</option><option value="2">둘째</option><option value="3">셋째 이상</option></select><p class="note">2027년 7월 이후 출생아의 아이맞이지원금 계산에 쓰입니다(기본지역 기준).</p>
+</div>
+      <div id="birthNote" class="notice">–</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="leaveLabel">육아휴직 급여 총액</div>
+    <div class="big"><span id="leave">–</span><small>원</small></div>
+    
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">첫 1~3개월 합계</span><span class="v" id="first">–</span></div><div class="rrow"><span class="l">7개월 이후 합계</span><span class="v" id="last">–</span></div><div class="rrow"><span class="l">월 평균</span><span class="v" id="avg">–</span></div><div class="rrow"><span class="l">양육지원 월액</span><span class="v" id="child">–</span></div><div class="rrow"><span class="l">아이맞이지원금</span><span class="v" id="gift">–</span></div><div class="rrow strong"><span class="l">출생 후 1년 지원 합계</span><span class="v" id="year1">–</span></div></div>
+  <div class="res-note"><span id="childLabel">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>2027년 육아휴직 급여 상한</h2>
+  <div class="tw"><table class=""><caption>고용보험법 시행령 제95조. 6+6 부모육아휴직제는 1개월 250만·2개월 250만·3개월 300만·4개월 350만·5개월 400만·6개월 450만 원입니다.</caption><thead><tr><th>구간</th><th class="num">지급률</th><th class="num">월 상한</th><th>6+6 공동 사용 시</th></tr></thead><tbody><tr><td>1~3개월</td><td class="num">통상임금 100%</td><td class="num">250만 원</td><td>250만 → 300만 → 350만 원(3~4개월)</td></tr><tr><td>4~6개월</td><td class="num">통상임금 100%</td><td class="num">200만 원</td><td>400만 → 450만 원(5~6개월)</td></tr><tr><td>7개월 이후</td><td class="num">통상임금 80%</td><td class="num">160만 원</td><td>160만 원</td></tr><tr><td>하한</td><td class="num">—</td><td class="num">월 70만 원</td><td>월 70만 원</td></tr></tbody></table></div>
+</section>
+
+<section class="sec">
+  <h2>부모급여에서 아동기본수당으로</h2>
+  <div class="tw"><table class=""><caption>2027년 7월 시행, 2027년 1월 1일 이후 출생아까지 소급 적용(국회 예산 의결). 우대지역은 아동기본수당 월 30만 원, 아이맞이지원금 500만 원 추가.</caption><thead><tr><th>구분</th><th>2027.6.30 이전 출생</th><th>2027.7.1 이후 출생(1월 이후 소급)</th></tr></thead><tbody><tr><td>출산 지원</td><td>첫만남이용권 첫째 200만·둘째 이상 300만 원</td><td>아이맞이지원금 첫째 1,000만·둘째 1,200만·셋째 1,500만 원</td></tr><tr><td>0세 양육</td><td>부모급여 월 100만 원</td><td>아동기본수당 20만 + 가정양육 가산 30만 = 월 50만 원</td></tr><tr><td>1세 양육</td><td>부모급여 월 50만 원</td><td>월 50만 원</td></tr><tr><td>2세 이후</td><td>아동수당 월 10만 원</td><td>아동기본수당 월 20만 원(13세 미만)</td></tr></tbody></table></div>
+</section>
+
+<section class="sec">
+  <h2>신청 전 확인할 것</h2>
+  <div class="card">
+    <ul>
+      <li>육아휴직 시작일 이전 고용보험 피보험 단위기간이 <b>통산 180일 이상</b>이어야 합니다.</li>
+      <li>사업주로부터 <b>30일 이상</b> 육아휴직을 부여받아야 합니다.</li>
+      <li>2025년 1월 1일부터 사후지급금 제도가 폐지되어 <b>휴직 중 전액</b>을 받습니다.</li>
+      <li>2027년 예산안에는 고용보험 밖 1인 자영업자·프리랜서 부모에게 월 50만 원씩 3개월을 주는 육아수당이 담겼습니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>2027년에 육아휴직 급여 상한이 오르나요?</summary><div class="a"><p>2026년 12월 1일 기준으로 2027년 1월부터 상한을 올리는 확정된 법령 개정은 없습니다. 250만·200만·160만 원이 그대로 적용됩니다.</p></div></details><details class="faq"><summary>부모가 둘 다 육아휴직을 쓰면 얼마인가요?</summary><div class="a"><p>6+6 부모육아휴직제를 쓰면 첫 6개월 상한이 부모 각각 250만→450만 원까지 올라갑니다. 두 사람이 같은 달에 휴직 중이면 가구 전체로는 두 배를 받습니다.</p></div></details><details class="faq"><summary>아이맞이지원금은 언제 받나요?</summary><div class="a"><p>출생 후 1년 동안 분기별로 4차례 현금으로 지급됩니다. 사용처·사용기한 제한이 없습니다. 우대지역은 지방우대지수로 정해지며 구체적 지역 목록은 확정 후 발표됩니다.</p></div></details>
+</section>
+
+
+<div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="year-end-tax.html">연말정산<span>2027년 귀속 환급액 미리보기</span></a><a href="welfare-changes.html">2027 복지 변화<span>달라지는 복지·건강보험 총정리</span></a><a href="median-income.html">기준 중위소득<span>수급 가능 급여 판별과 급여액</span></a></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>고용보험법 시행령 제95조 — 육아휴직 급여 상한·하한</li><li>고용노동부, 2027년 예산안(2026.9.1) — 육아휴직 지원금·고용보험 미적용자 육아수당</li><li>보건복지부, 2027년 예산 확정 보도자료(2026.12.3) — 아동기본수당·아이맞이지원금</li><li>인구전략위원회, 2027년 7월 이후 양육지원 개편 Q&A(2026.9.23)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2027 요양·생활 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08a"></script>
+<script>
+
+var six = group('six', calc), birth = group('birth', calc), age = group('age', calc);
+function calc(){
+  var wage = Math.max(0, N('wage'));
+  var months = clamp(N('months'), 1, 18);
+  var isSix = six() === 'yes';
+  var caps = isSix ? [2500000, 2500000, 3000000, 3500000, 4000000, 4500000] : [2500000, 2500000, 2500000, 2000000, 2000000, 2000000];
+  var total = 0, first = 0, last = 0;
+  for (var i = 1; i <= months; i++) {
+    var cap = i <= 6 ? caps[i - 1] : 1600000;
+    var ratio = i <= 6 ? 1 : 0.8;
+    var pay = Math.max(700000, Math.min(wage * ratio, cap));
+    total += pay;
+    if (i <= 3) first += pay;
+    if (i > 6) last += pay;
+  }
+  T('leave', W(total)); T('first', W(first)); T('last', W(last));
+  T('avg', W(total / months));
+  T('sub', months + '개월 · ' + (isSix ? '6+6 부모육아휴직제' : '일반 육아휴직'));
+
+  var b = birth(), a = age(), monthly = 0, gift = 0, label = '';
+  if (b === 'before') {
+    monthly = a === '0' ? 1000000 : 500000;
+    label = '부모급여 ' + (a === '0' ? '0세 월 100만 원' : '1세 월 50만 원');
+  } else {
+    monthly = 500000;
+    var rank = V('rank');
+    gift = rank === '1' ? 10000000 : rank === '2' ? 12000000 : 15000000;
+    label = '아동기본수당 20만 + 가정양육 가산 30만 = 월 50만 원';
+  }
+  T('child', W(monthly)); T('gift', W(gift)); T('childLabel', label);
+  T('year1', W(monthly * 12 + gift));
+  document.getElementById('birthNote').innerHTML = b === 'before'
+    ? '<b>2027년 6월 30일 이전 출생아</b>는 기존 부모급여·아동수당·첫만남이용권이 적용됩니다. 부모급여는 0세 월 100만 원, 1세 월 50만 원입니다.'
+    : '<b>2027년 7월 1일 이후 출생아(1월 1일 이후 출생아 소급)</b>는 아이맞이지원금과 아동기본수당으로 바뀝니다. 아동기본수당은 월 20만 원(우대지역 30만 원)이고, 0~1세 가정양육이면 30만 원이 더해집니다.';
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

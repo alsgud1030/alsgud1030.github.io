@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>2027 퇴직금·퇴직소득세 계산기 | 평균임금·근속연수공제 반영</title>
+<meta name="description" content="2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/2027/severance-pay.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="2027 요양·생활 계산기">
+<meta property="og:title" content="2027 퇴직금·퇴직소득세 계산기 | 평균임금·근속연수공제 반영">
+<meta property="og:description" content="2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/2027/severance-pay.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08a">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"2027 요양·생활 계산기","item":"https://alsgud1030.github.io/2027/"},
+{"@type":"ListItem","position":2,"name":"퇴직금","item":"https://alsgud1030.github.io/2027/severance-pay.html"}]}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">27</span><span>2027 요양·생활 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="yoyang-cost.html">요양원 비용</a><a href="home-care.html">재가요양</a><a href="basic-pension.html">연금·복지</a><a href="salary-net.html">급여·세금</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">2027 계산기</a><span class="sep">›</span><span class="here">퇴직금</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027</span><i></i><span>퇴직·퇴직소득세</span></div>
+    <h1>퇴직금,<br>세금 떼면 <em>얼마</em> 남을까</h1>
+    <p class="lede">퇴직금은 평균임금 × 30일 × 재직일수 ÷ 365입니다. 근속연수공제와 환산급여공제를 적용하면 퇴직소득세가 생각보다 적습니다.</p>
+    <div class="tagrow"><span class="tag">2027년 계산 구조 유지</span><span class="tag blue">근속연수공제</span><span class="tag">IRP 이체 시 이연</span></div>
+  </section>
+
+
+<section class="notice">
+  <b>퇴직금은 평균임금 × 30일 × 재직일수 ÷ 365</b>입니다. 여기에 근속연수공제·환산급여공제를 적용해
+  퇴직소득세를 계산합니다. 2027년에도 계산 구조는 2026년과 같습니다.
+</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>퇴직금·퇴직소득세 계산</h2>
+      <p>입사일·퇴사일과 최근 3개월 급여를 넣으면 퇴직금과 세후 금액을 계산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">입사일·퇴사일</span></div>
+  <div class="inrow"><input type="date" class="num" id="start" value="2017-03-02" aria-label="입사일" style="max-width:180px"><input type="date" class="num" id="end" value="2027-02-28" aria-label="퇴사일" style="max-width:180px"></div><p class="note">1년 미만 재직이면 퇴직금이 발생하지 않습니다. 수습기간도 재직기간에 포함됩니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">최근 3개월 급여 총액</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="qpay" class="num" type="number" inputmode="numeric" min="0" step="100000" value="9000000" aria-label="최근 3개월 급여"><span class="unit">원</span></div></div><p class="note">기본급·수당·연장근로수당 등 3개월 동안 지급된 임금 총액입니다. <b><span id='qDays'>–</span></b> 기준으로 나눕니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">연간 상여금</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="bonus" class="num" type="number" inputmode="numeric" min="0" step="100000" value="0" aria-label="연간 상여금"><span class="unit">원</span></div></div><p class="note">연간 상여 총액의 3/12을 3개월 임금에 더합니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">연간 연차수당</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="leave" class="num" type="number" inputmode="numeric" min="0" step="100000" value="0" aria-label="연간 연차수당"><span class="unit">원</span></div></div><p class="note">연차휴가미사용수당도 평균임금에 포함됩니다.</p>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="sevLabel">퇴직금</div>
+    <div class="big"><span id="sev">–</span><small>원</small></div>
+    
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">재직일수</span><span class="v" id="days">–</span></div><div class="rrow"><span class="l">근속연수</span><span class="v" id="years">–</span></div><div class="rrow"><span class="l">1일 평균임금</span><span class="v" id="avg">–</span></div><div class="rrow"><span class="l">근속연수공제</span><span class="v" id="ded">–</span></div><div class="rrow"><span class="l">환산급여</span><span class="v" id="conv">–</span></div><div class="rrow"><span class="l">환산급여공제</span><span class="v" id="cd">–</span></div><div class="rrow"><span class="l">퇴직소득세</span><span class="v" id="tax">–</span></div><div class="rrow"><span class="l">지방소득세</span><span class="v" id="local">–</span></div><div class="rrow strong"><span class="l">세후 수령액</span><span class="v" id="net">–</span></div></div>
+  <div class="res-note">퇴직급여를 연금계좌(IRP)로 이체하면 과세가 이연되고, 이후 연금 수령 방식에 따라 세금이 달라집니다.</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>퇴직소득세 계산 구조</h2>
+  <div class="tw"><table class=""><thead><tr><th>단계</th><th>계산식</th></tr></thead><tbody><tr><td>① 퇴직소득금액</td><td>퇴직급여 전액(비과세 제외)</td></tr><tr><td>② 근속연수공제</td><td>5년 이하 100만×년, 5~10년 500만+200만×(년−5), 10~20년 1,500만+250만×(년−10), 20년 초과 4,000만+300만×(년−20)</td></tr><tr><td>③ 환산급여</td><td>(퇴직소득금액 − 근속연수공제) ÷ 근속연수 × 12</td></tr><tr><td>④ 환산급여공제</td><td>800만 이하 전액 / 7,000만 이하 800만+60% / 1억 이하 4,520만+55% / 3억 이하 6,170만+45% / 3억 초과 1억 5,170만+35%</td></tr><tr><td>⑤ 산출세액</td><td>④의 과세표준에 기본세율 적용 × 근속연수 ÷ 12</td></tr><tr><td>⑥ 지방소득세</td><td>퇴직소득세의 10%</td></tr></tbody></table></div>
+</section>
+
+<section class="sec">
+  <h2>놓치기 쉬운 퇴직금 포인트</h2>
+  <div class="card">
+    <ul>
+      <li><b>1년 이상</b> 근무하고 주 평균 15시간 이상 일했다면 퇴직금 대상입니다.</li>
+      <li>퇴직금은 <b>퇴직일로부터 14일 이내</b> 지급해야 합니다(합의 시 연장 가능).</li>
+      <li>평균임금이 통상임금보다 낮으면 <b>통상임금</b>을 기준으로 계산합니다.</li>
+      <li>IRP로 이체하면 당장 원천징수되지 않지만, 세금이 사라지는 것은 아닙니다.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>퇴직금과 퇴직연금은 어떻게 다른가요?</summary><div class="a"><p>퇴직금은 회사가 직접 적립·지급하는 제도이고, 퇴직연금(DB·DC)은 금융기관에 적립하는 제도입니다. DC형은 운용 성과에 따라 퇴직금이 달라질 수 있습니다.</p></div></details><details class="faq"><summary>중간정산을 받으면 어떻게 되나요?</summary><div class="a"><p>중간정산 이후 기간만 퇴직금으로 계산됩니다. 과거 지급분은 이미 정산됐으므로 합산하지 않습니다. 원천징수영수증의 근속연수를 확인하세요.</p></div></details><details class="faq"><summary>퇴직소득세를 줄이려면?</summary><div class="a"><p>퇴직급여를 IRP 등 연금계좌로 이체하고 연금으로 수령하면 퇴직소득세의 70%(10년 초과 60%)가 감면됩니다. 다만 연금 외 수령 시 다시 과세됩니다.</p></div></details>
+</section>
+
+
+<div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="unemployment-benefit.html">실업급여<span>구직급여 일액·수급일수 계산</span></a><a href="freelancer-tax.html">프리랜서 세금<span>2.2% 원천징수와 5월 환급</span></a><a href="year-end-tax.html">연말정산<span>2027년 귀속 환급액 미리보기</span></a></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>근로자퇴직급여 보장법 제8조 — 퇴직금 지급 기준</li><li>소득세법 제48조(퇴직소득공제)·제55조(세율), 같은 법 시행령 — 퇴직소득세 계산</li><li>소득세법 시행령 제40조의2 — 퇴직소득세액의 연금계좌 과세이연</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2027 요양·생활 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08a"></script>
+<script>
+
+function bracket(x) {
+  if (x <= 14000000) return x * 0.06;
+  if (x <= 50000000) return 840000 + (x - 14000000) * 0.15;
+  if (x <= 88000000) return 6240000 + (x - 50000000) * 0.24;
+  if (x <= 150000000) return 15360000 + (x - 88000000) * 0.35;
+  if (x <= 300000000) return 37060000 + (x - 150000000) * 0.38;
+  if (x <= 500000000) return 94060000 + (x - 300000000) * 0.40;
+  if (x <= 1000000000) return 174060000 + (x - 500000000) * 0.42;
+  return 384060000 + (x - 1000000000) * 0.45;
+}
+function calc(){
+  var inD = new Date(V('start')), outD = new Date(V('end'));
+  var ok = !isNaN(inD) && !isNaN(outD) && outD > inD;
+  if (!ok) {
+    T('sev', '–'); T('sub', '입사일과 퇴사일을 입력하세요');
+    return;
+  }
+  var days = Math.round((outD - inD) / 86400000) + 1;
+  var years = Math.max(1, Math.ceil(days / 365));
+  var threeAgo = new Date(outD); threeAgo.setMonth(threeAgo.getMonth() - 3);
+  var qDays = Math.max(1, Math.round((outD - threeAgo) / 86400000));
+  var qPay = N('qpay'), bonus = N('bonus'), leave = N('leave');
+  var total3 = qPay + bonus * 3 / 12 + leave * 3 / 12;
+  var avg = total3 / qDays;
+  var sev = avg * 30 * days / 365;
+
+  var ded;
+  if (years <= 5) ded = 1000000 * years;
+  else if (years <= 10) ded = 5000000 + 2000000 * (years - 5);
+  else if (years <= 20) ded = 15000000 + 2500000 * (years - 10);
+  else ded = 40000000 + 3000000 * (years - 20);
+  var conv = Math.max(0, (sev - ded) / years * 12);
+  var cd;
+  if (conv <= 8000000) cd = conv;
+  else if (conv <= 70000000) cd = 8000000 + (conv - 8000000) * 0.6;
+  else if (conv <= 100000000) cd = 45200000 + (conv - 70000000) * 0.55;
+  else if (conv <= 300000000) cd = 61700000 + (conv - 100000000) * 0.45;
+  else cd = 151700000 + (conv - 300000000) * 0.35;
+  var base = Math.max(0, conv - cd);
+  var tax = bracket(base) * years / 12;
+  var local = tax * 0.1;
+
+  T('sev', W(sev)); T('days', W(days) + '일'); T('years', years + '년');
+  T('avg', W(avg)); T('ded', W(ded)); T('conv', W(conv)); T('cd', W(cd));
+  T('tax', W(tax)); T('local', W(local)); T('net', W(sev - tax - local));
+  T('sub', '재직 ' + W(days) + '일 · 근속 ' + years + '년 · 평균임금 ' + W(avg) + '원');
+  T('qDays', qDays + '일');
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

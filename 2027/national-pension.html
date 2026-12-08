@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>2027 국민연금 예상 수령액 계산기 | 조기·연기수령 비교</title>
+<meta name="description" content="2027년 국민연금 보험료율 10%, 소득대체율 43%, 2026년 A값 3,193,511원으로 예상 수령액을 계산하고 60·62·65·68·70세 수령액을 비교합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/2027/national-pension.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="2027 요양·생활 계산기">
+<meta property="og:title" content="2027 국민연금 예상 수령액 계산기 | 조기·연기수령 비교">
+<meta property="og:description" content="2027년 국민연금 보험료율 10%, 소득대체율 43%, 2026년 A값 3,193,511원으로 예상 수령액을 계산하고 60·62·65·68·70세 수령액을 비교합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/2027/national-pension.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08a">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"2027 요양·생활 계산기","item":"https://alsgud1030.github.io/2027/"},
+{"@type":"ListItem","position":2,"name":"국민연금","item":"https://alsgud1030.github.io/2027/national-pension.html"}]}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">27</span><span>2027 요양·생활 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="yoyang-cost.html">요양원 비용</a><a href="home-care.html">재가요양</a><a href="basic-pension.html">연금·복지</a><a href="salary-net.html">급여·세금</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">2027 계산기</a><span class="sep">›</span><span class="here">국민연금</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027</span><i></i><span>국민연금·노후</span></div>
+    <h1>국민연금,<br>언제 받으면 <em>얼마</em>일까</h1>
+    <p class="lede">65세에 받으면 기본연금액 그대로, 5년 미루면 36% 더, 5년 앞당기면 30% 덜 받습니다. 가입기간과 평균소득으로 내 예상액을 계산하세요.</p>
+    <div class="tagrow"><span class="tag">보험료율 10%</span><span class="tag blue">소득대체율 43%</span><span class="tag cau">2027 A값 미고시</span></div>
+  </section>
+
+
+<section class="notice">
+  <b>2027년 A값은 아직 고시되지 않았습니다.</b> 국민연금 수령액은 가입기간 중 기준소득월액 평균(B값)과 전체 가입자 평균소득(A값)으로 정해집니다.
+  여기서는 2026년 확정 A값 3,193,511원과 소득대체율 43%(비례상수 1.29)로 계산합니다.
+</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>국민연금 예상 수령액·조기/연기 비교</h2>
+      <p>평균소득과 가입기간을 넣으면 65세 정상 수령액과 조기·연기 수령액을 비교합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">가입기간 중 월 평균소득(B값)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="bvalue" class="num" type="number" inputmode="numeric" min="0" step="100000" value="3000000" aria-label="월 평균소득"><span class="unit">원</span></div></div><p class="note">현재 월급이 아니라 가입 전 기간의 기준소득월액을 물가·임금 상승률로 재평가한 평균입니다. 국민연금공단 ‘내 연금 알아보기’에서 확인할 수 있습니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">가입기간</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="가입기간"><span class="unit">년</span></div></div><p class="note">10년(120개월) 미만이면 노령연금 대신 반환일시금을 받습니다. 20년을 넘으면 1년마다 5%씩 가산됩니다.</p>
+</div>
+      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">수령 시기</span></div>
+  <div class="chips" data-group="start"><button type="button" class="chip" data-v="early" aria-pressed="false">60세(5년 조기)</button><button type="button" class="chip" data-v="e3" aria-pressed="false">62세(3년 조기)</button><button type="button" class="chip" data-v="normal" aria-pressed="true">65세(정상)</button><button type="button" class="chip" data-v="l3" aria-pressed="false">68세(3년 연기)</button><button type="button" class="chip" data-v="long" aria-pressed="false">70세(5년 연기)</button></div><p class="note">조기수령은 1년당 6%(최대 30%) 감액, 연기수령은 1년당 7.2%(최대 36%) 가산되며 평생 유지됩니다.</p>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="amountLabel">월 예상 연금액</div>
+    <div class="big"><span id="amount">–</span><small>원</small></div>
+    
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">기본연금액(월)</span><span class="v" id="basic">–</span></div><div class="rrow"><span class="l">지급률</span><span class="v" id="payRate">–</span></div><div class="rrow"><span class="l">65세 정상 수령액</span><span class="v" id="normal">–</span></div><div class="rrow"><span class="l">적용 계수</span><span class="v" id="factor">–</span></div><div class="rrow strong"><span class="l">연간 수령액</span><span class="v" id="annual">–</span></div></div>
+  <div class="res-note">부양가족연금액(배우자 연 306,630원 등)은 포함하지 않았습니다. 2027년 A값·연금액 인상률은 미고시입니다.</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>수령 시기별 비교</h2>
+  <div class="tw"><table class=""><caption>국민연금법 제61조·제62조. 조기·연기 수령은 한 번 선택하면 되돌릴 수 없고, 감액·가산이 평생 유지됩니다.</caption><thead><tr><th>수령 개시</th><th class="num">적용 계수</th><th class="num">월 연금액</th><th class="num">65세 대비</th></tr></thead><tbody><tr><td>60세(5년 조기)</td><td class="num">70%</td><td class="num">정상의 70%</td><td class="num">−30%</td></tr><tr><td>62세(3년 조기)</td><td class="num">82%</td><td class="num">정상의 82%</td><td class="num">−18%</td></tr><tr><td>65세(정상)</td><td class="num">100%</td><td class="num">기본연금액</td><td class="num">—</td></tr><tr><td>68세(3년 연기)</td><td class="num">121.6%</td><td class="num">정상의 121.6%</td><td class="num">+21.6%</td></tr><tr><td>70세(5년 연기)</td><td class="num">136%</td><td class="num">정상의 136%</td><td class="num">+36%</td></tr></tbody></table></div>
+</section>
+
+<section class="sec">
+  <h2>계산 구조</h2>
+  <div class="card">
+    <p><b>기본연금액(연)</b> = 1.29 × (A값 + B값) × (1 + 0.05 × 20년 초과 개월수 ÷ 12)</p>
+    <p><b>지급률</b> = 가입 10년 50%, 10년 초과 1년마다 5%포인트(20년이면 100%)</p>
+    <p><b>수령액</b> = 기본연금액 ÷ 12 × 지급률 × 조기·연기 계수</p>
+    <p class="note">2026년 이후 가입기간에는 비례상수 1.29(명목 소득대체율 43%)가 적용됩니다. 2025년 이전 가입기간이 있으면 그 기간에는 당시 상수(2.4·1.8·1.5 등)가 적용돼 실제 금액은 이 계산보다 클 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>2027년 국민연금, 무엇이 바뀌나</h2>
+  <div class="card">
+    <ul>
+      <li><b>보험료율 10%</b>(근로자 5%) — 2026년 9.5%에서 0.5%포인트 인상, 2033년 13%까지 매년 인상</li>
+      <li><b>소득대체율 43%</b> — 2026년부터 고정(개정 전에는 2027년 40.5%까지 하락 예정)</li>
+      <li><b>기준소득월액 상·하한</b> — 2026년 7월~2027년 6월 41만~659만 원, 2027년 7월부터는 2027년 3월 고시</li>
+      <li><b>A값</b> — 2026년 3,193,511원, 2027년 값은 2027년 초 고시</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>조기수령과 연기수령 중 무엇이 유리한가요?</summary><div class="a"><p>수령액만 보면 연기수령이 유리하지만, 건강 상태와 다른 소득·자산, 75세 전후 손익분기점을 함께 봐야 합니다. 5년 연기 시 70세에 받기 시작해 78세 무렵 정상 수령 총액을 넘어섭니다.</p></div></details><details class="faq"><summary>국민연금을 못 받을 수도 있나요?</summary><div class="a"><p>가입기간이 10년 미만이면 노령연금 대신 반환일시금을 받습니다. 다만 2027년부터는 추후납부·임의가입 등으로 10년을 채우는 방법이 있으니 공단(1355)에 상담하세요.</p></div></details><details class="faq"><summary>A값이 오르면 수령액도 오르나요?</summary><div class="a"><p>네. A값은 전체 가입자 평균소득으로, 오르면 기본연금액도 함께 오릅니다. 다만 A값은 수급권 발생 시점의 값이 적용되므로, 2027년에 받기 시작하면 2027년 A값이 쓰입니다.</p></div></details>
+</section>
+
+
+<div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="basic-pension.html">기초연금<span>소득인정액으로 월 수령액 모의계산</span></a><a href="median-income.html">기준 중위소득<span>수급 가능 급여 판별과 급여액</span></a><a href="caregiver-pay.html">요양보호사 급여<span>시급·월급·주휴·가산 계산</span></a><a href="senior-jobs.html">노인일자리<span>유형별 활동비와 신청 자격</span></a></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>국민연금법 제51조·제61조·제62조 — 기본연금액 산식, 조기·연기 수령</li><li>국민연금공단 연금급여 안내 — 2026년 A값 3,193,511원, 부양가족연금액</li><li>국민연금법 부칙(법률 제20903호) — 2027년 보험료율 10%</li><li>보건복지부 연금개혁 보도자료 — 2026년부터 소득대체율 43%(비례상수 1.29)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2027 요양·생활 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08a"></script>
+<script>
+
+var start = group('start', calc);
+function calc(){
+  var b = Math.max(0, N('bvalue'));
+  var years = clamp(N('years'), 0, 45);
+  var months = Math.round(years * 12);
+  var A = 3193511;
+  var p21 = months / 100;
+  var basicAnnual = 1.29 * (A + b) * (1 + 0.05 * Math.max(0, months - 240) / 12);
+  var basic = basicAnnual / 12;
+  var payRate = months >= 240 ? 1 : Math.max(0, Math.min(1, 0.5 + (months - 120) / 120 * 0.5));
+  if (months < 120) payRate = 0;
+  var normal = basic * payRate;
+  var s = start(), age = 65, factor = 1, label = '';
+  if (s === 'early') { factor = 0.70; age = 60; label = '5년 조기수령(60세)'; }
+  else if (s === 'e3') { factor = 0.82; age = 62; label = '3년 조기수령(62세)'; }
+  else if (s === 'normal') { factor = 1; age = 65; label = '정상수령(65세)'; }
+  else if (s === 'l3') { factor = 1.216; age = 68; label = '3년 연기수령(68세)'; }
+  else { factor = 1.36; age = 70; label = '5년 연기수령(70세)'; }
+  var amount = normal * factor;
+  T('basic', W(basic)); T('payRate', Math.round(payRate * 100) + '%');
+  T('normal', W(normal)); T('amount', W(amount)); T('annual', W(amount * 12));
+  T('factor', Math.round(factor * 100) + '%'); T('label', label);
+  T('sub', label + ' · 가입 ' + years + '년 · 지급률 ' + Math.round(payRate * 100) + '%');
+  if (months < 120) {
+    T('amount', '–'); T('annual', '–');
+    T('sub', '가입 10년(120개월) 미만 — 노령연금 대신 반환일시금 대상입니다');
+  }
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

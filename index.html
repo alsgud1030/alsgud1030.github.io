@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 
-<title>요양원 비용 계산기 2026 | alsgud1030</title>
-<meta name="description" content="2026년 장기요양 수가로 요양원·공동생활가정·주야간보호의 한 달 본인부담금과 식대·상급침실료를 계산하는 무료 도구입니다.">
+<title>요양원 비용 계산기 · 2027 요양·생활 계산기 | alsgud1030</title>
+<meta name="description" content="2026년 장기요양 수가로 요양원 본인부담을 계산하는 계산기와, 2027년 최저임금·기준 중위소득·4대보험을 반영한 요양·생활 계산기 20개를 무료로 제공합니다.">
 <meta name="robots" content="index,follow">
 <!-- 네이버 서치어드바이저 / 구글 서치콘솔 소유 확인 -->
 <meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
@@ -19,23 +19,22 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='34' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EC%9A%94%3C/text%3E%3C/svg%3E">
 <style>
   :root{
-    --paper:#F4EEE2; --paper-3:#EDE4D4; --ink:#1E2622; --ink-soft:#5C6660;
+    --paper:#F4EEE2; --paper-2:#FFFDF7; --paper-3:#EDE4D4; --ink:#1E2622; --ink-soft:#5C6660;
     --green:#1F6B4E; --green-soft:#E3EEE7; --line:#D8CDBB;
   }
   @media (prefers-color-scheme: dark){
-    :root{ --paper:#14181A; --paper-3:#1C2224; --ink:#E9E6DE; --ink-soft:#9EA8A2;
+    :root{ --paper:#14181A; --paper-2:#1B2124; --paper-3:#1C2224; --ink:#E9E6DE; --ink-soft:#9EA8A2;
            --green:#5FC79B; --green-soft:#1E2C26; --line:#2B3436; }
   }
   *{box-sizing:border-box}
-  html,body{height:100%}
   body{
-    margin:0;padding:24px 16px;display:flex;align-items:center;justify-content:center;
+    margin:0;padding:28px 16px;display:flex;align-items:center;justify-content:center;min-height:100vh;
     background:var(--paper);color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
     line-height:1.65;-webkit-font-smoothing:antialiased;
   }
   .card{
-    width:100%;max-width:520px;background:var(--paper-3);border:1px solid var(--line);
+    width:100%;max-width:540px;background:var(--paper-3);border:1px solid var(--line);
     border-radius:18px;padding:30px 26px 26px;text-align:center;
     box-shadow:0 14px 34px rgba(20,24,26,.07);
   }
@@ -44,46 +43,71 @@
     color:#FFFDF7;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center;
   }
   h1{font-size:21px;line-height:1.35;margin:0 0 8px;letter-spacing:-.01em}
-  .lead{font-size:14px;color:var(--ink-soft);margin:0 0 22px}
+  .lead{font-size:14px;color:var(--ink-soft);margin:0 0 20px}
   .cta{
     display:block;width:100%;padding:15px 18px;border-radius:12px;background:var(--green);
     color:#FFFDF7;text-decoration:none;font-size:15.5px;font-weight:800;letter-spacing:-.01em;
   }
   .cta span{font-weight:600;opacity:.85;font-size:13px;display:block;margin-top:2px}
+  .hubs{display:grid;gap:10px;margin:12px 0 0;text-align:left}
+  .hub{
+    display:block;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;
+    padding:13px 15px;text-decoration:none;color:var(--ink);
+  }
+  .hub:hover{border-color:var(--green)}
+  .hub b{display:block;font-size:14.5px;letter-spacing:-.01em}
+  .hub small{display:block;font-size:12px;color:var(--ink-soft);margin-top:2px;line-height:1.55}
+  .hub .go{float:right;color:var(--green);font-weight:800;font-size:13px}
   .facts{
-    list-style:none;margin:22px 0 0;padding:0;text-align:left;
-    border-top:1px solid var(--line);padding-top:16px;
+    list-style:none;margin:20px 0 0;padding:16px 0 0;text-align:left;
+    border-top:1px solid var(--line);
   }
   .facts li{font-size:13px;color:var(--ink-soft);margin:0 0 7px;padding-left:16px;position:relative}
   .facts li::before{content:"·";position:absolute;left:4px;color:var(--green);font-weight:800}
-  .links{font-size:12.5px;color:var(--ink-soft);margin:20px 0 0}
+  .links{font-size:12.5px;color:var(--ink-soft);margin:18px 0 0}
   .links a{color:var(--ink-soft)}
   .links a:hover{color:var(--green)}
-  footer{margin:18px 0 0;font-size:11.5px;color:var(--ink-soft);opacity:.85}
+  footer{margin:16px 0 0;font-size:11.5px;color:var(--ink-soft);opacity:.85}
+  @media (max-width:380px){ .card{padding:24px 18px 22px} h1{font-size:19px} }
 </style>
 </head>
 <body>
 <main class="card">
   <div class="mark" aria-hidden="true">요</div>
-  <h1>요양원 비용 계산기 2026</h1>
-  <p class="lead">2026년 장기요양 고시 수가로 요양원 한 달 본인부담금과 식대·상급침실료까지 한 번에 계산합니다. 회원가입 없이 무료입니다.</p>
+  <h1>요양원 비용 계산기 · 2027 생활 계산기</h1>
+  <p class="lead">2026년 장기요양 수가로 요양원 본인부담을 계산하고, 2027년 최저임금·기준 중위소득·4대보험을 반영한 계산기 20개를 함께 씁니다. 회원가입 없이 무료입니다.</p>
 
-  <a class="cta" href="https://alsgud1030.github.io/yoyang-cost-calculator/">계산기 열기
-    <span>alsgud1030.github.io/yoyang-cost-calculator</span>
+  <a class="cta" href="https://alsgud1030.github.io/yoyang-cost-calculator/">
+    요양원 비용 계산기 열기
+    <span>2026년 공단 수가 기준 · 등급별 본인부담</span>
   </a>
+
+  <div class="hubs">
+    <a class="hub" href="https://alsgud1030.github.io/2027/">
+      <span class="go">20개 →</span>
+      <b>2027 요양·생활 계산기</b>
+      <small>요양원·재가요양·기초연금·중위소득부터 연봉 실수령액·퇴직금·실업급여·연말정산까지</small>
+    </a>
+    <a class="hub" href="https://alsgud1030.github.io/yoyang-cost-calculator/">
+      <span class="go">바로가기 →</span>
+      <b>요양원 비용 계산기 2026</b>
+      <small>시설·재가급여 수가, 감경, 복지용구, 우리 지역 요양원 찾기</small>
+    </a>
+  </div>
 
   <ul class="facts">
     <li>1·2·3~5등급 시설급여 수가와 20%·12%·8%·0% 감경 반영</li>
     <li>식재료비·간식비·상급침실료 등 시설별 비급여 합산</li>
-    <li>시·군·구별 요양원 찾기와 공단 기관정보 연결</li>
+    <li>2027년 최저임금 10,700원, 기준 중위소득 6,929,885원(4인) 반영</li>
   </ul>
 
   <p class="links">
     <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보 처리방침</a>
-    · <a href="https://alsgud1030.github.io/yoyang-cost-calculator/">사이트 바로가기</a>
+    · <a href="https://alsgud1030.github.io/2027/">2027 계산기 전체</a>
+    · <a href="https://alsgud1030.github.io/sitemap.xml">사이트맵</a>
   </p>
 
-  <footer>요양원 비용 계산기 2026 · 2026년 1월 1일 적용 공단 수가 기준</footer>
+  <footer>운영 성민형 · alsgud1030@naver.com</footer>
 </main>
 </body>
 </html>

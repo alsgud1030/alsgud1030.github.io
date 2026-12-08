@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>2027 공휴일·대체공휴일 계산기 | 연차로 만드는 황금연휴</title>
+<meta name="description" content="2027년 공휴일 24일(대체공휴일 7일) 전체 목록과 3일 이상 연휴 10번을 정리하고, 보유 연차로 만들 수 있는 최장 연휴를 계산합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/2027/holidays-planner.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="2027 요양·생활 계산기">
+<meta property="og:title" content="2027 공휴일·대체공휴일 계산기 | 연차로 만드는 황금연휴">
+<meta property="og:description" content="2027년 공휴일 24일(대체공휴일 7일) 전체 목록과 3일 이상 연휴 10번을 정리하고, 보유 연차로 만들 수 있는 최장 연휴를 계산합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/2027/holidays-planner.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08a">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"2027 요양·생활 계산기","item":"https://alsgud1030.github.io/2027/"},
+{"@type":"ListItem","position":2,"name":"공휴일 플래너","item":"https://alsgud1030.github.io/2027/holidays-planner.html"}]}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">27</span><span>2027 요양·생활 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="yoyang-cost.html">요양원 비용</a><a href="home-care.html">재가요양</a><a href="basic-pension.html">연금·복지</a><a href="salary-net.html">급여·세금</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">2027 계산기</a><span class="sep">›</span><span class="here">공휴일 플래너</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027</span><i></i><span>공휴일·연차</span></div>
+    <h1>2027년,<br>연차 <em>며칠</em>로 최장 연휴</h1>
+    <p class="lede">2027년 공휴일은 24일, 대체공휴일은 7일입니다. 설 연휴는 2월 6~9일, 추석은 9월 14~16일. 연차를 어디에 붙이면 가장 길게 쉴 수 있을까요.</p>
+    <div class="tagrow"><span class="tag">공휴일 24일</span><span class="tag blue">대체공휴일 7일</span><span class="tag">월력요항 확정</span></div>
+  </section>
+
+
+<section class="notice ok">
+  <b>2027년 공휴일은 24일(대체공휴일 7일 포함), 관공서 공휴일은 일요일 포함 72일입니다.</b>
+  주 5일제 기준 실질 휴일은 119일이고, 3일 이상 연휴는 모두 10번입니다. 노동절(5.1)과 제헌절(7.17)이 처음부터 공휴일로 들어갑니다.
+</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>연차로 만드는 2027 황금연휴</h2>
+      <p>보유 연차 일수를 넣으면 그 안에서 만들 수 있는 가장 긴 연휴를 골라 줍니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">보유 연차</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="leave" class="num" type="number" inputmode="numeric" min="0" step="1" value="3" aria-label="보유 연차"><span class="unit">일</span></div></div><p class="note">주 5일 근무 기준입니다. 토요일은 휴무, 일요일은 공휴일로 계산했습니다.</p>
+</div>
+      <div class="res" style="margin-top:12px">
+        <div class="res-top"><div class="k">추천 조합</div><div class="big" style="font-size:20px"><span id="bestPlan">–</span></div><div class="sub" id="sub">–</div></div>
+        <div class="res-body" id="plans"></div>
+      </div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="weeksOutLabel">2027년 총 휴일</div>
+    <div class="big"><span id="weeksOut">–</span><small></small></div>
+    
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">공휴일(일요일 포함)</span><span class="v" id="holidayDays">–</span></div><div class="rrow"><span class="l">3일 이상 연휴</span><span class="v" id="cnt">–</span></div><div class="rrow strong"><span class="l">추천 최장 연휴</span><span class="v" id="bestRow">–</span></div></div>
+  <div class="res-note">설날 2월 7일, 추석 9월 15일이 기준입니다. 선거일·임시공휴일은 지정되면 추가됩니다.</div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>2027년 공휴일 전체 목록</h2>
+  <div class="tw"><table class=""><caption>우주항공청 「2027년 월력요항」(2026.6.29)과 「관공서의 공휴일에 관한 규정」 기준.</caption><thead><tr><th>날짜</th><th>요일</th><th>공휴일</th><th>비고</th></tr></thead><tbody><tr><td>1월 1일</td><td>금</td><td>신정</td><td></td></tr><tr><td>2월 6일</td><td>토</td><td>설날 연휴</td><td></td></tr><tr><td>2월 7일</td><td>일</td><td>설날</td><td></td></tr><tr><td>2월 8일</td><td>월</td><td>설날 연휴</td><td></td></tr><tr><td>2월 9일</td><td>화</td><td>대체공휴일(설날)</td><td>대체</td></tr><tr><td>3월 1일</td><td>월</td><td>3·1절</td><td></td></tr><tr><td>5월 1일</td><td>토</td><td>노동절</td><td></td></tr><tr><td>5월 3일</td><td>월</td><td>대체공휴일(노동절)</td><td>대체</td></tr><tr><td>5월 5일</td><td>수</td><td>어린이날</td><td></td></tr><tr><td>5월 13일</td><td>목</td><td>부처님오신날</td><td></td></tr><tr><td>6월 6일</td><td>일</td><td>현충일</td><td></td></tr><tr><td>7월 17일</td><td>토</td><td>제헌절</td><td></td></tr><tr><td>7월 19일</td><td>월</td><td>대체공휴일(제헌절)</td><td>대체</td></tr><tr><td>8월 15일</td><td>일</td><td>광복절</td><td></td></tr><tr><td>8월 16일</td><td>월</td><td>대체공휴일(광복절)</td><td>대체</td></tr><tr><td>9월 14일</td><td>화</td><td>추석 연휴</td><td></td></tr><tr><td>9월 15일</td><td>수</td><td>추석</td><td></td></tr><tr><td>9월 16일</td><td>목</td><td>추석 연휴</td><td></td></tr><tr><td>10월 3일</td><td>일</td><td>개천절</td><td></td></tr><tr><td>10월 4일</td><td>월</td><td>대체공휴일(개천절)</td><td>대체</td></tr><tr><td>10월 9일</td><td>토</td><td>한글날</td><td></td></tr><tr><td>10월 11일</td><td>월</td><td>대체공휴일(한글날)</td><td>대체</td></tr><tr><td>12월 25일</td><td>토</td><td>기독탄신일</td><td></td></tr><tr><td>12월 27일</td><td>월</td><td>대체공휴일(기독탄신일)</td><td>대체</td></tr></tbody></table></div>
+</section>
+
+<section class="sec">
+  <h2>3일 이상 연휴 10번</h2>
+  <div class="card">
+    <ul>
+      <li>1월 1~3일 (신정 + 주말)</li>
+      <li>2월 6~9일 (설 연휴 + 대체공휴일, 4일)</li>
+      <li>2월 27일~3월 1일 (3·1절 + 주말)</li>
+      <li>5월 1~3일 (노동절 + 주말 + 대체공휴일)</li>
+      <li>7월 17~19일 (제헌절 + 대체공휴일)</li>
+      <li>8월 14~16일 (광복절 + 대체공휴일)</li>
+      <li>9월 14~16일 (추석 연휴, 3일)</li>
+      <li>10월 2~4일 (개천절 + 대체공휴일)</li>
+      <li>10월 9~11일 (한글날 + 대체공휴일)</li>
+      <li>12월 25~27일 (기독탄신일 + 대체공휴일)</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>노동절과 제헌절이 공휴일이 된 게 맞나요?</summary><div class="a"><p>네. 2026년 4월 「관공서의 공휴일에 관한 규정」 개정으로 2026년부터 노동절(5월 1일)과 제헌절(7월 17일)이 관공서 공휴일이 됐고, 대체공휴일도 적용됩니다.</p></div></details><details class="faq"><summary>대체공휴일은 어떤 규칙인가요?</summary><div class="a"><p>설·추석 연휴가 일요일이나 다른 공휴일과 겹치면 연휴 다음 첫 평일이, 국경일·노동절·어린이날·부처님오신날·기독탄신일이 토·일요일이나 다른 공휴일과 겹치면 다음 첫 평일이 대체공휴일이 됩니다. 신정과 현충일은 대체공휴일이 없습니다.</p></div></details><details class="faq"><summary>회사 휴무일도 같나요?</summary><div class="a"><p>공휴일은 관공서 기준입니다. 회사 휴무일은 취업규칙·단체협약에 따라 다르므로 회사 공지를 확인하세요. 근로기준법상 공휴일은 2022년부터 5인 이상 사업장에 유급으로 적용됩니다.</p></div></details>
+</section>
+
+
+<div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="minimum-wage.html">최저임금<span>주휴수당 포함 월급 환산</span></a><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="parental-leave.html">육아휴직·부모급여<span>휴직 급여와 2027 양육지원</span></a><a href="welfare-changes.html">2027 복지 변화<span>달라지는 복지·건강보험 총정리</span></a></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>우주항공청, 「2027년 월력요항」 발표(2026.6.29) — 공휴일 72일, 주5일제 휴일 119일, 3일 이상 연휴 10번</li><li>「관공서의 공휴일에 관한 규정」 제2조·제3조 — 공휴일 종류와 대체공휴일 규칙</li><li>인사혁신처, 노동절·제헌절 공휴일 지정(2026.4)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2027 요양·생활 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08a"></script>
+<script>
+
+function calc(){
+  var n = clamp(N('leave'), 0, 20);
+  var rows = [];
+  PLANS.forEach(function (p) {
+    if (p[0] <= n) rows.push(p);
+  });
+  rows.sort(function (a, b) { return b[2] - a[2]; });
+  var box = document.getElementById('plans');
+  if (!rows.length) { box.innerHTML = '<p class="note">연차 0일 기준으로는 주말·공휴일 연휴만 가능합니다. 1일 이상 넣어 보세요.</p>'; }
+  else {
+    box.innerHTML = rows.map(function (p) {
+      return '<div class="rrow"><span class="l">' + p[1] + ' <b>(' + p[2] + '일)</b><br><span class="small">' + p[3] + '</span></span><span class="v">연차 ' + p[0] + '개</span></div>';
+    }).join('');
+  }
+  T('bestPlan', rows.length ? rows[0][1] + ' · ' + rows[0][2] + '일' : '–');
+  T('bestRow', rows.length ? rows[0][1] : '–');
+  T('cnt', rows.length + '개');
+  T('sub', '연차 ' + n + '개로 만들 수 있는 4일 이상 연휴');
+  var totalHol = 72, weekend = 119;
+  T('holidayDays', totalHol + '일'); T('weeksOut', weekend + '일');
+}
+var PLANS = [[1, "5월 1일(토)~5월 5일(수)", 5, "5월 4일(화) 연차 1개"], [1, "5월 13일(목)~5월 16일(일)", 4, "5월 14일(금) 연차 1개"], [1, "9월 11일(토)~9월 16일(목)", 6, "9월 13일(월) 연차 1개"], [1, "12월 25일(토)~12월 28일(화)", 4, "12월 28일(월) 연차 1개"], [2, "2월 6일(토)~2월 15일(월)", 10, "2월 10~12일·2월 15일 중 2일"], [2, "10월 2일(토)~10월 5일(화)", 4, "10월 5일(화) 연차 1개 + 주말"], [3, "2월 6일(토)~2월 14일(일)", 9, "2월 10~12일(수~금) 연차 3개"], [3, "10월 2일(토)~10월 11일(월)", 10, "10월 5~8일(화~금) 연차 4개 중 3일"], [4, "10월 2일(토)~10월 11일(월)", 10, "10월 5~8일(화~금) 연차 4개"], [4, "12월 25일(토)~2028년 1월 2일(일)", 9, "12월 28~31일 연차 4개"], [5, "9월 11일(토)~9월 20일(월)", 10, "9월 13일·9월 17일·9월 20일 등 5일"]];
+initCalc(calc);
+
+</script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>저축성·연금보험 환급률 계산기 | 만기 환급금 vs 예금 수익 비교 (2026)</title>
+<meta name="description" content="월 보험료와 납입기간, 만기 환급금을 넣으면 환급률과 연환산 수익률을 계산합니다. 같은 돈을 예금에 넣었을 때와 세금까지 비교합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/finance/insurance-roi.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B8%88%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="금융·부동산 계산기">
+<meta property="og:title" content="저축성·연금보험 환급률 계산기 | 만기 환급금 vs 예금 수익 비교 (2026)">
+<meta property="og:description" content="월 보험료와 납입기간, 만기 환급금을 넣으면 환급률과 연환산 수익률을 계산합니다. 같은 돈을 예금에 넣었을 때와 세금까지 비교합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/finance/insurance-roi.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"금융·부동산 계산기","item":"https://alsgud1030.github.io/finance/"},
+{"@type":"ListItem","position":2,"name":"보험 환급률 계산기","item":"https://alsgud1030.github.io/finance/insurance-roi.html"}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">금</span><span>금융·부동산 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="mortgage-calc.html">대출·금융</a><a href="acquisition-tax.html">부동산·세금</a><a href="isa-pension-tax.html">투자·절세</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">금융 계산기</a><span class="sep">›</span><span class="here">보험 환급률</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2026~2027 기준</span><i></i><span>저축성 보험</span></div>
+    <h1>보험 만기 환급금,<br><em>예금</em>보다 유리할까</h1>
+    <p class="lede">월 30만 원을 10년 넣어 4,500만 원을 받으면 환급률은 125%입니다. 하지만 연환산 수익률은 4% 안팎으로, 예금 3.5%와 큰 차이가 없을 수 있습니다.</p>
+    <div class="tagrow"><span class="tag">환급률 vs 연수익률</span><span class="tag blue">보험차익 비과세</span><span class="tag">예금 15.4% 과세와 비교</span></div>
+  </section>
+
+  <section class="notice"><b>저축성 보험의 만기 환급금은 보험차익 비과세</b>이지만, 중도 해지하면 해지환급금이 납입액보다 적을 수 있습니다. 또한 보험료에는 사업비(모집수수료·유지비)가 포함돼 초기 해지 시 손실이 큽니다. 환급률만 보지 말고 연환산 수익률로 비교하세요.</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>환급률·수익률 비교</h2>
+      <p>보험과 예금에 같은 돈을 넣었을 때 만기 시점의 차이를 계산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">월 보험료</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="premium" class="num" type="number" inputmode="numeric" min="0" step="10000" value="300000" aria-label="월 보험료"><span class="unit">원</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">납입기간</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="decimal" min="0" step="1" value="10" aria-label="납입기간"><span class="unit">년</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">만기 환급금</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="refund" class="num" type="number" inputmode="numeric" min="0" step="100000" value="45000000" aria-label="만기 환급금"><span class="unit">원</span></div></div><p class="note">보험사가 제시한 예상 환급금(공시이율 기준)을 넣으세요. 실제는 운용실적에 따라 달라집니다.</p>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">비교 예금금리</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="3.5" aria-label="비교 예금금리"><span class="unit">%</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">예금 과세</span></div>
+  <div class="inrow"><div class="chips" data-group="tax"><button class="chip" type="button" data-v="n" aria-pressed="true">15.4% 과세</button><button class="chip" type="button" data-v="zero" aria-pressed="false">비과세</button></div></div>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">–</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">총 납입액</span><span class="v" id="paid">–</span></div><div class="rrow"><span class="l">만기 환급금</span><span class="v" id="refundRow">–</span></div><div class="rrow"><span class="l">차익</span><span class="v" id="gain">–</span></div><div class="rrow"><span class="l">환급률</span><span class="v" id="ratio">–</span></div><div class="rrow strong"><span class="l">연환산 수익률</span><span class="v" id="irr">–</span></div><div class="rrow"><span class="l">예금 만기 수령액</span><span class="v" id="deposit">–</span></div><div class="rrow"><span class="l">보험 − 예금</span><span class="v" id="diff">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>참고용 모의 계산입니다.</b> 실제 신고·납부 세액이나 금융사 심사 결과와 다를 수 있습니다. 계약·신고 전에 국세청 홈택스, 위택스, 금융회사 상담으로 확인하세요.</p>
+
+<section class="sec">
+  <h2>환급률 125%가 수익률 4%인 이유</h2>
+  <p>월 30만 원을 10년(120회) 넣으면 총 납입액은 3,600만 원입니다. 만기 환급금이 4,500만 원이면 환급률은 125%로 보이지만, 돈이 들어간 시점이 매달 다르기 때문에 실제 수익률은 그보다 낮습니다.</p>
+  <div class="tw"><table><caption>월 30만 원 · 10년 납입 기준</caption>
+  <thead><tr><th class="num">만기 환급금</th><th class="num">환급률</th><th class="num">연환산 수익률</th><th class="num">예금 3.5% 세후</th></tr></thead>
+  <tbody>
+  <tr><td class="num">3,600만 원</td><td class="num">100%</td><td class="num">0%</td><td class="num">4,205만 원</td></tr>
+  <tr><td class="num">4,000만 원</td><td class="num">111.1%</td><td class="num">2.11%</td><td class="num">4,205만 원</td></tr>
+  <tr class="hi"><td class="num">4,500만 원</td><td class="num">125.0%</td><td class="num">4.44%</td><td class="num">4,205만 원</td></tr>
+  <tr><td class="num">5,000만 원</td><td class="num">138.9%</td><td class="num">6.50%</td><td class="num">4,205만 원</td></tr>
+  </tbody></table></div>
+  <p>보험료에는 사업비가 붙어 초기에는 납입액보다 적립금이 적습니다. 3~5년 안에 해지하면 원금 손실이 나는 경우가 많고, 7년 이상 유지해야 예금과 비슷해지는 상품이 많습니다.</p>
+  <div class="card"><h3>보험차익 비과세의 가치</h3>
+  <p>보험차익은 비과세이지만, 보험료를 낼 때 소득공제를 받는 것은 보장성 보험(연 100만 원 한도, 12% 세액공제)뿐입니다. 저축성 보험료는 소득공제 대상이 아닙니다. 반면 연금저축·IRP는 납입액의 13.2~16.5%를 세액공제하므로, 절세 목적이라면 보험보다 연금계좌가 유리합니다.</p></div>
+  <h3>보험을 고를 때 확인할 것</h3>
+  <ul>
+    <li><b>공시이율 vs 최저보증이율</b> — 환급금 예시는 공시이율 기준입니다. 실제 수익은 최저보증이율(1~2%)까지 떨어질 수 있습니다.</li>
+    <li><b>해지환급금 표</b> — 가입 후 1~5년 차 해지환급률을 반드시 확인하세요. 50%대인 상품도 있습니다.</li>
+    <li><b>납입 면제·감액</b> — 납입이 어려울 때 감액완납 제도가 있는지 봅니다.</li>
+    <li><b>연금 전환</b> — 만기 후 연금으로 받으면 세금이 이연됩니다.</li>
+  </ul>
+</section>
+
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>보험 환급률과 수익률은 무엇이 다른가요?</summary><div class="a"><p>환급률은 ‘받는 돈 ÷ 낸 돈’의 단순 비율이고, 수익률은 돈이 들어간 시점을 반영한 연환산 값입니다. 10년 납입에서 환급률 125%는 연 4.4% 수익률과 비슷합니다. 상품 비교는 연환산 수익률로 해야 합니다.</p></div></details><details class="faq"><summary>중도 해지하면 얼마나 손해인가요?</summary><div class="a"><p>상품마다 다르지만 가입 1~2년 차 해지환급률은 30~70% 수준입니다. 사업비를 회수하기 전이기 때문입니다. 최소 5~7년은 유지할 계획이 없다면 저축성 보험은 권하지 않습니다.</p></div></details><details class="faq"><summary>보험차익은 정말 세금이 없나요?</summary><div class="a"><p>10년 이상 유지하고 연 1회 이상 납입한 저축성 보험의 만기 환급금은 보험차익 비과세입니다. 다만 연금보험은 연금 수령 시 3.3~5.5% 연금소득세가 붙습니다.</p></div></details><details class="faq"><summary>연금보험이 연금저축보다 나은가요?</summary><div class="a"><p>보통 연금저축이 유리합니다. 연금저축은 납입액의 13.2~16.5%를 세액공제받고 수수료가 낮습니다. 연금보험은 보장 기능이 붙어 있지만 사업비가 높습니다. 보장이 필요하면 보장성 보험을, 절세가 목적이면 연금저축을 고르세요.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 계산기</h2>
+  <div class="rel"><a href="isa-pension-tax.html">ISA·연금<span>세액공제 계좌와 비교</span></a><a href="deposit-savings.html">예금 이자<span>세후 예금 수익률</span></a><a href="compound-interest.html">복리 적립<span>장기 적립 시뮬레이션</span></a><a href="dividend-calc.html">배당 계산<span>투자 수익률 비교</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>보험업법 및 보험사 약관 — 해지환급금·공시이율·최저보증이율</li><li>소득세법 제16조·제129조(보험차익 비과세), 제59조의3(연금계좌 세액공제)</li><li>소득세법 제59조의4(보장성 보험료 세액공제 12%, 연 100만 원 한도)</li><li>생명보험협회·손해보험협회 공시실 — 상품별 환급금 예시</li></ul>
+  <p>모든 요율·한도는 2026년 12월 8일 확인 기준이며, 2027년 시행분은 2026년 12월 2일 국회 본회의를 통과한 개정안(공포 전)을 반영했습니다. 법령·고시가 바뀌면 금액도 달라질 수 있습니다.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 금융·부동산 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08"></script>
+<script>
+var g_tax = group('tax', calc);
+
+function irrMonthly(P, n, FV) {
+  if (P <= 0 || FV <= 0) return 0;
+  var lo = -0.5, hi = 0.5;
+  for (var k = 0; k < 80; k++) {
+    var mid = (lo + hi) / 2;
+    var v = Math.abs(mid) < 1e-12 ? P * n : P * (Math.pow(1 + mid, n) - 1) / mid;
+    if (v > FV) hi = mid; else lo = mid;
+  }
+  return (lo + hi) / 2;
+}
+function calc(){
+  var P = Math.max(0, N('premium'));
+  var y = clamp(N('years'), 1, 40);
+  var n = Math.round(y * 12);
+  var refund = Math.max(0, N('refund'));
+  var rate = clamp(N('rate'), 0, 20) / 100;
+  var tr = g_tax() === 'zero' ? 0 : 0.154;
+
+  var paid = P * n;
+  var gain = refund - paid;
+  var ratio = paid > 0 ? refund / paid * 100 : 0;
+  var mrate = irrMonthly(P, n, refund);
+  var annual = (Math.pow(1 + mrate, 12) - 1) * 100;
+
+  // 예금: 같은 납입을 월복리 적립, 이자에 15.4% 과세
+  var bal = 0;
+  for (var i = 0; i < n; i++) bal = (bal + P) * (1 + rate / 12);
+  var depGross = bal - paid;
+  var depAfter = paid + depGross * (1 - tr);
+
+  T('big', num(refund));
+  T('bigk', '만기 환급금');
+  T('sub', '총 납입 ' + num(paid) + '원 · 환급률 ' + pct(ratio, 1));
+  T('paid', num(paid) + '원');
+  T('refundRow', num(refund) + '원');
+  T('gain', num(gain) + '원');
+  T('ratio', pct(ratio, 1));
+  T('irr', pct(annual, 2) + ' (연환산)');
+  T('deposit', num(depAfter) + '원');
+  T('diff', (depAfter > refund ? '-' : '+') + num(Math.abs(refund - depAfter)) + '원');
+  T('detail', '같은 돈을 연 ' + N('rate') + '% 예금에 넣으면 세후 ' + num(depAfter) + '원이 됩니다. 보험이 ' + (refund >= depAfter ? '유리' : '불리') + '합니다.');
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

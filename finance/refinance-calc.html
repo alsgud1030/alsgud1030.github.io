@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>대환대출 갈아타기 손익 계산기 | 중도상환수수료 vs 이자 절감·손익분기 (2026)</title>
+<meta name="description" content="기존 대출 금리와 신규 금리, 중도상환수수료, 부대비용을 넣으면 총 이자 절감액과 손익분기 개월을 계산합니다. 갈아타기 전에 남는 장사인지 확인하세요.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/finance/refinance-calc.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B8%88%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="금융·부동산 계산기">
+<meta property="og:title" content="대환대출 갈아타기 손익 계산기 | 중도상환수수료 vs 이자 절감·손익분기 (2026)">
+<meta property="og:description" content="기존 대출 금리와 신규 금리, 중도상환수수료, 부대비용을 넣으면 총 이자 절감액과 손익분기 개월을 계산합니다. 갈아타기 전에 남는 장사인지 확인하세요.">
+<meta property="og:url" content="https://alsgud1030.github.io/finance/refinance-calc.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"금융·부동산 계산기","item":"https://alsgud1030.github.io/finance/"},
+{"@type":"ListItem","position":2,"name":"대환대출 계산기","item":"https://alsgud1030.github.io/finance/refinance-calc.html"}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">금</span><span>금융·부동산 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="mortgage-calc.html">대출·금융</a><a href="acquisition-tax.html">부동산·세금</a><a href="isa-pension-tax.html">투자·절세</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">금융 계산기</a><span class="sep">›</span><span class="here">대환대출 손익</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2026~2027 기준</span><i></i><span>갈아타기</span></div>
+    <h1>갈아타면<br><em>남는 장사</em>일까</h1>
+    <p class="lede">금리를 1%p 낮춰도 중도상환수수료와 인지세를 먼저 내야 합니다. 절감 이자에서 비용을 빼고, 몇 개월이면 본전을 찾는지 계산하세요.</p>
+    <div class="tagrow"><span class="tag">중도상환수수료 1.2~1.4%</span><span class="tag blue">손익분기 개월</span><span class="tag">2026 주담대 평균 4.98%</span></div>
+  </section>
+
+  <section class="notice"><b>중도상환수수료는 3년 슬라이딩</b>이 일반적입니다. 대출 실행일부터 3년이 지나면 면제되고, 그 전에는 남은 기간에 비례해 줄어듭니다. 갈아타기 비용에는 수수료 외에 인지세(5,000만 원 초과 구간 15만 원)와 근저당 설정·말소 비용도 들어갑니다.</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>대환 손익 계산</h2>
+      <p>기존 대출을 신규 대출로 바꿨을 때 총비용과 절감액을 비교합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">기존 대출 잔액</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="balance" class="num" type="number" inputmode="numeric" min="0" step="1000000" value="300000000" aria-label="기존 대출 잔액"><span class="unit">원</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">기존 금리</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="old" class="num" type="number" inputmode="decimal" min="0" step="0.01" value="5.5" aria-label="기존 금리"><span class="unit">%</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">신규 금리</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="new" class="num" type="number" inputmode="decimal" min="0" step="0.01" value="4.3" aria-label="신규 금리"><span class="unit">%</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">남은 기간</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="decimal" min="0" step="1" value="25" aria-label="남은 기간"><span class="unit">년</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">중도상환수수료율</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="fee" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="1.2" aria-label="중도상환수수료율"><span class="unit">%</span></div></div><p class="note">잔액의 1.2%면 3억 원 기준 360만 원입니다. 3년이 지났다면 0으로 넣으세요.</p>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">신규 부대비용</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="cost" class="num" type="number" inputmode="numeric" min="0" step="10000" value="500000" aria-label="인지세·설정비 등"><span class="unit">원</span></div></div>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">–</div>
+    <div class="big"><span id="big">–</span><small>개월</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">월 이자 절감(첫 달)</span><span class="v" id="monthly">–</span></div><div class="rrow"><span class="l">총 이자 절감</span><span class="v" id="saving">–</span></div><div class="rrow"><span class="l">갈아타기 비용</span><span class="v minus" id="costRow">–</span></div><div class="rrow"><span class="l">순이익(기간 전체)</span><span class="v" id="net">–</span></div><div class="rrow strong"><span class="l">손익분기</span><span class="v" id="be">–</span></div><div class="rrow"><span class="l">3년 누적 이득</span><span class="v" id="y3">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>참고용 모의 계산입니다.</b> 실제 신고·납부 세액이나 금융사 심사 결과와 다를 수 있습니다. 계약·신고 전에 국세청 홈택스, 위택스, 금융회사 상담으로 확인하세요.</p>
+
+<section class="sec">
+  <h2>갈아타기 판단, 세 가지만 보면 됩니다</h2>
+  <ol class="steps">
+    <li><b>금리 차이</b> — 신규 금리가 기존보다 0.5%p 이상 낮아야 비용을 회수할 가능성이 큽니다. 3억 원 기준 0.5%p면 연 150만 원, 월 12만 5,000원입니다.</li>
+    <li><b>남은 기간</b> — 만기가 5년 남았다면 절감 총액이 작습니다. 20년 이상 남았을 때 갈아타기 효과가 큽니다.</li>
+    <li><b>비용</b> — 중도상환수수료 + 인지세 + 설정·말소 비용. 3억 원·1.2%면 360만 원이라, 월 12만 원 절감으로는 30개월이 걸립니다.</li>
+  </ol>
+  <div class="tw"><table><caption>3억 원 · 남은 25년 · 기존 5.5% → 신규 4.3% 가정</caption>
+  <thead><tr><th>수수료율</th><th class="num">비용</th><th class="num">월 이자 절감</th><th class="num">손익분기</th><th class="num">25년 순이익</th></tr></thead>
+  <tbody>
+  <tr><td>0% (3년 경과)</td><td class="num">50만 원</td><td class="num">30만 원</td><td class="num">2개월</td><td class="num">약 8,980만 원</td></tr>
+  <tr><td>1.2%</td><td class="num">410만 원</td><td class="num">30만 원</td><td class="num">14개월</td><td class="num">약 8,620만 원</td></tr>
+  <tr class="hi"><td>1.4%</td><td class="num">470만 원</td><td class="num">30만 원</td><td class="num">16개월</td><td class="num">약 8,560만 원</td></tr>
+  </tbody></table></div>
+  <h3>놓치기 쉬운 비용</h3>
+  <ul>
+    <li><b>인지세</b> — 대출금액 5,000만 원 초과 1억 원 이하 10만 원, 1억 원 초과 10억 원 이하 15만 원(절반씩 부담).</li>
+    <li><b>근저당 설정·말소</b> — 설정 비용은 은행이 부담하는 경우가 많지만, 말소 등기 비용은 차주 부담입니다.</li>
+    <li><b>신규 대출 심사</b> — DSR·LTV 규제로 기존보다 한도가 줄어들 수 있습니다. 갈아타기 전에 <a href="dsr-limit.html">DSR 한도</a>를 먼저 확인하세요.</li>
+    <li><b>고정·변동 전환</b> — 변동금리로 갈아타면 당장은 싸지만, 2026년처럼 기준금리가 오르면 부담이 커집니다.</li>
+  </ul>
+  <div class="card warn"><h3>대환대출 플랫폼과 은행 직접 비교</h3>
+  <p>같은 시점에도 은행별 금리 차이가 1%p 이상 납니다. 주거래 은행의 기존 고객 우대금리(0.1~0.5%p)와 대환 시 우대금리를 함께 비교해야 실제 절감액이 나옵니다.</p></div>
+</section>
+
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>금리를 0.3%p만 낮춰도 갈아탈 만한가요?</summary><div class="a"><p>남은 기간이 길면 이득입니다. 3억 원·25년 기준 0.3%p면 월 7만 5,000원, 총 2,250만 원을 아낍니다. 수수료 400만 원을 내도 회수 기간은 53개월이라 4년 반 이후부터 이득입니다. 남은 기간이 5년 미만이면 비용 회수가 어렵습니다.</p></div></details><details class="faq"><summary>중도상환수수료는 어떻게 계산하나요?</summary><div class="a"><p>은행별 약관에 따라 다르지만 통상 ‘상환금액 × 수수료율 × (3년 − 경과일수) ÷ 3년’입니다. 3년이 지나면 0이 됩니다. 일부 은행은 1년 미만 1.4%, 2년 미만 1.2%처럼 구간을 나누기도 합니다.</p></div></details><details class="faq"><summary>대환 후 바로 또 갈아탈 수 있나요?</summary><div class="a"><p>가능하지만 새 대출의 중도상환수수료가 다시 붙습니다. 또 금리 인하 폭이 크지 않으면 비용만 늘어납니다. 대환은 3년 이상 간격을 두는 것이 일반적입니다.</p></div></details><details class="faq"><summary>신용대출을 주담대로 바꾸는 것도 대환인가요?</summary><div class="a"><p>대환대출은 같은 종류의 대출을 낮은 금리로 바꾸는 것을 말합니다. 신용대출을 담보대출로 바꾸는 것은 ‘대환’이라기보다 담보 설정을 새로 하는 신규 대출입니다. 이 경우 근저당 설정비와 담보 심사가 추가로 필요합니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 계산기</h2>
+  <div class="rel"><a href="mortgage-calc.html">주담대 이자<span>신규 대출의 월 부담 먼저 계산</span></a><a href="dsr-limit.html">DSR 한도<span>갈아탄 뒤 한도가 줄지 확인</span></a><a href="deposit-savings.html">예금 이자<span>갚는 대신 굴릴 때 비교</span></a><a href="credit-card-installment.html">카드 할부<span>단기 자금은 어느 쪽이 싼가</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>은행권 중도상환수수료 약관(3년 슬라이딩 방식) 표준 구조</li><li>인지세법 제3조 — 대출금액 구간별 세액</li><li>한국은행 「2026년 10월 금융기관 가중평균금리」 주담대 연 4.98%</li><li>금융위원회 대환대출 인프라(주담대·전세대출 온라인 갈아타기) 안내</li></ul>
+  <p>모든 요율·한도는 2026년 12월 8일 확인 기준이며, 2027년 시행분은 2026년 12월 2일 국회 본회의를 통과한 개정안(공포 전)을 반영했습니다. 법령·고시가 바뀌면 금액도 달라질 수 있습니다.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 금융·부동산 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08"></script>
+<script>
+
+function calc(){
+  var P = Math.max(0, N('balance'));
+  var o = clamp(N('old'), 0.1, 30), nw = clamp(N('new'), 0.1, 30);
+  var y = clamp(N('years'), 1, 50);
+  var m = Math.round(y * 12);
+  var fee = Math.max(0, N('fee')) / 100 * P;
+  var extra = Math.max(0, N('cost'));
+  var cost = fee + extra;
+
+  var payOld = pmt(P, o / 1200, m), payNew = pmt(P, nw / 1200, m);
+  var intOld = payOld * m - P, intNew = payNew * m - P;
+  var saving = intOld - intNew;
+  var monthly = P * (o - nw) / 1200;
+  var be = monthly > 0 ? cost / monthly : Infinity;
+  var net = saving - cost;
+  var y3 = monthly * 36 - cost;
+
+  T('big', monthly > 0 ? (isFinite(be) ? Math.ceil(be) : '–') : '–');
+  T('bigk', monthly > 0 ? '손익분기 (개월)' : '금리 차이가 없습니다');
+  T('sub', monthly > 0 ? '월 ' + Math.ceil(be) + '개월 지나면 비용을 회수합니다' : '신규 금리가 기존보다 낮아야 이득입니다');
+  T('monthly', num(monthly) + '원');
+  T('saving', num(saving) + '원');
+  T('cost', num(cost) + '원 (수수료 ' + num(fee) + ' + 부대비용 ' + num(extra) + ')');
+  T('net', num(net) + '원');
+  T('be', monthly > 0 && isFinite(be) ? Math.ceil(be) + '개월' : '–');
+  T('y3', num(y3) + '원');
+  T('detail', '기존 총 이자 ' + num(intOld) + '원 → 신규 ' + num(intNew) + '원. 수수료 0으로 넣으면 순수 이자 차이만 계산합니다.');
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

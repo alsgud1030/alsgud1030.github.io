@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>배당금·배당수익률 계산기 2026 | 세후 월배당·2천만 원 종합과세 기준</title>
+<meta name="description" content="투자금과 배당수익률로 연·월 배당금을 계산합니다. 15.4% 세금을 뺀 세후 현금흐름과 금융소득 2,000만 원 종합과세 기준에 도달하는 투자금을 보여줍니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/finance/dividend-calc.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B8%88%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="금융·부동산 계산기">
+<meta property="og:title" content="배당금·배당수익률 계산기 2026 | 세후 월배당·2천만 원 종합과세 기준">
+<meta property="og:description" content="투자금과 배당수익률로 연·월 배당금을 계산합니다. 15.4% 세금을 뺀 세후 현금흐름과 금융소득 2,000만 원 종합과세 기준에 도달하는 투자금을 보여줍니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/finance/dividend-calc.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"금융·부동산 계산기","item":"https://alsgud1030.github.io/finance/"},
+{"@type":"ListItem","position":2,"name":"배당금 계산기","item":"https://alsgud1030.github.io/finance/dividend-calc.html"}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">금</span><span>금융·부동산 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="mortgage-calc.html">대출·금융</a><a href="acquisition-tax.html">부동산·세금</a><a href="isa-pension-tax.html">투자·절세</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">금융 계산기</a><span class="sep">›</span><span class="here">배당·배당수익률</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2026~2027 기준</span><i></i><span>배당 투자</span></div>
+    <h1>배당으로<br>매달 <em>얼마</em> 들어올까</h1>
+    <p class="lede">배당수익률 4%인 종목에 5,000만 원을 넣으면 세전 연 200만 원, 세후 월 15만 8,000원입니다. 금융소득 2,000만 원을 넘으면 종합과세로 넘어갑니다.</p>
+    <div class="tagrow"><span class="tag">배당소득세 15.4%</span><span class="tag blue">종합과세 2,000만 원</span><span class="tag">월배당 환산</span></div>
+  </section>
+
+  <section class="notice"><b>배당소득은 이자소득과 합산해 연 2,000만 원까지 분리과세(15.4%)</b>입니다. 넘으면 초과분이 다른 소득과 합산되고, 2027년 1월 1일 이후 받는 배당부터 배당가산율이 10%에서 11%로 오릅니다. 고배당기업 배당은 2026년부터 신청 시 분리과세(14~30%)를 선택할 수 있습니다.</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>배당금 계산</h2>
+      <p>배당수익률은 연 배당금 ÷ 투자금입니다. 세후 현금흐름을 월 단위로 환산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">투자금</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="invest" class="num" type="number" inputmode="numeric" min="0" step="1000000" value="50000000" aria-label="투자금"><span class="unit">원</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">배당수익률(연)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="yield" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="4" aria-label="배당수익률"><span class="unit">%</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">배당 주기</span></div>
+  <div class="inrow"><div class="chips" data-group="cycle"><button class="chip" type="button" data-v="y" aria-pressed="true">연 1회</button><button class="chip" type="button" data-v="q" aria-pressed="false">분기</button><button class="chip" type="button" data-v="m" aria-pressed="false">매월</button></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">배당소득세</span></div>
+  <div class="inrow"><div class="chips" data-group="tax"><button class="chip" type="button" data-v="n" aria-pressed="true">15.4%</button><button class="chip" type="button" data-v="zero" aria-pressed="false">비과세(ISA·연금)</button><button class="chip" type="button" data-v="low" aria-pressed="false">9.9% 분리과세</button></div></div>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">–</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">연 배당금(세전)</span><span class="v" id="gross">–</span></div><div class="rrow"><span class="l">배당소득세</span><span class="v minus" id="tax">–</span></div><div class="rrow strong"><span class="l">세후 연 배당금</span><span class="v" id="net">–</span></div><div class="rrow"><span class="l">세후 월 환산</span><span class="v" id="month">–</span></div><div class="rrow"><span class="l">1회 지급액(세후)</span><span class="v" id="per">–</span></div><div class="rrow"><span class="l">종합과세 기준 투자금</span><span class="v" id="limit">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>참고용 모의 계산입니다.</b> 실제 신고·납부 세액이나 금융사 심사 결과와 다를 수 있습니다. 계약·신고 전에 국세청 홈택스, 위택스, 금융회사 상담으로 확인하세요.</p>
+
+<section class="sec">
+  <h2>배당수익률별 세후 월 현금흐름</h2>
+  <div class="tw"><table><caption>투자금 1억 원, 일반 과세(15.4%) 기준</caption>
+  <thead><tr><th class="num">배당수익률</th><th class="num">연 배당(세전)</th><th class="num">세후 연</th><th class="num">세후 월</th></tr></thead>
+  <tbody>
+  <tr><td class="num">2%</td><td class="num">200만 원</td><td class="num">169.2만 원</td><td class="num">14.1만 원</td></tr>
+  <tr><td class="num">3%</td><td class="num">300만 원</td><td class="num">253.8만 원</td><td class="num">21.2만 원</td></tr>
+  <tr class="hi"><td class="num">4%</td><td class="num">400만 원</td><td class="num">338.4만 원</td><td class="num">28.2만 원</td></tr>
+  <tr><td class="num">5%</td><td class="num">500만 원</td><td class="num">423만 원</td><td class="num">35.3만 원</td></tr>
+  <tr><td class="num">7%</td><td class="num">700만 원</td><td class="num">592.2만 원</td><td class="num">49.4만 원</td></tr>
+  </tbody></table></div>
+  <h3>2,000만 원 기준을 넘으면</h3>
+  <p>이자와 배당을 합친 금융소득이 2,000만 원을 넘으면 초과분이 근로·사업소득과 합산돼 6~45% 누진세율이 적용됩니다. 배당만으로 2,000만 원을 넘으려면 수익률 4% 기준 5억 원이 필요합니다. 배당이 2,000만 원을 살짝 넘는 구간에서는 세 부담이 갑자기 늘어날 수 있어, ISA나 연금계좌로 분산하는 것이 일반적입니다.</p>
+  <div class="card"><h3>ISA·연금계좌에서 받으면</h3>
+  <p>ISA 안에서 받는 배당은 일반형 200만 원(서민형 400만 원)까지 비과세, 초과분은 9.9% 분리과세로 2,000만 원 기준에 합산되지 않습니다. 연금계좌는 과세가 이연되고, 연금으로 받을 때 3.3~5.5% 저율로 과세됩니다. <a href="isa-pension-tax.html">ISA·연금 절세 계산기</a>에서 비교해 보세요.</p></div>
+  <h3>배당수익률의 함정</h3>
+  <ul>
+    <li><b>주가 하락</b> — 배당수익률이 높아 보이는 이유가 주가 급락 때문일 수 있습니다. 배당 지속성을 봐야 합니다.</li>
+    <li><b>배당락</b> — 배당 기준일 다음 날 주가는 배당만큼 떨어집니다. 배당을 받아도 총자산은 그대로입니다.</li>
+    <li><b>분기·월배당</b> — 지급 횟수가 많다고 연 총액이 늘지 않습니다. 대신 현금흐름이 고르게 들어옵니다.</li>
+  </ul>
+</section>
+
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>배당소득세는 얼마인가요?</summary><div class="a"><p>국내 배당은 15.4%(소득세 14% + 지방소득세 1.4%)가 원천징수됩니다. 미국 배당은 미국에서 15%를 떼고, 국내에서 0.4%만 추가됩니다.</p></div></details><details class="faq"><summary>배당금이 2,000만 원을 넘으면 세금이 얼마나 늘어나요?</summary><div class="a"><p>초과분이 다른 소득과 합산돼 누진세율이 적용됩니다. 근로소득이 5,000만 원인 사람이 배당 3,000만 원을 받으면, 초과 1,000만 원이 합산돼 24% 구간에 들어갑니다. 비교과세(분리과세 방식과 비교해 큰 금액)로 세 부담이 갑자기 뛰지는 않도록 장치가 있습니다.</p></div></details><details class="faq"><summary>ISA에서 배당을 받으면 세금이 없나요?</summary><div class="a"><p>일반형은 수익 200만 원까지 비과세, 초과분은 9.9% 분리과세입니다. 200만 원을 넘는 배당이 있다면 ISA에 넣는 것이 유리합니다. 다만 ISA는 3년 의무가입 기간이 있습니다.</p></div></details><details class="faq"><summary>월배당 ETF는 어떻게 계산하나요?</summary><div class="a"><p>월배당 ETF도 연 총 분배금에 15.4%가 붙습니다. 분배금이 매달 조금씩 들어오므로 위 계산기의 ‘배당 주기 → 매월’을 선택하면 1회 지급액을 볼 수 있습니다. 재투자하면 복리 효과가 생깁니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 계산기</h2>
+  <div class="rel"><a href="us-stock-tax.html">미국주식 세금<span>해외 배당은 15% 원천징수</span></a><a href="isa-pension-tax.html">ISA·연금<span>비과세 계좌 활용</span></a><a href="deposit-savings.html">예금 이자<span>배당 vs 이자 수익률</span></a><a href="compound-interest.html">복리 적립<span>배당 재투자 효과</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>소득세법 제17조(배당소득), 제129조(원천징수 14%), 지방소득세법 제92조</li><li>소득세법 제14조 제3항 제6호(금융소득 2,000만 원 기준), 제62조(비교과세)</li><li>소득세법 제17조 제3항(배당가산율 10% → 2027년 11%)</li><li>조세특례제한법 제104조의27(고배당기업 분리과세 14~30%, 2026.1.1 시행)</li></ul>
+  <p>모든 요율·한도는 2026년 12월 8일 확인 기준이며, 2027년 시행분은 2026년 12월 2일 국회 본회의를 통과한 개정안(공포 전)을 반영했습니다. 법령·고시가 바뀌면 금액도 달라질 수 있습니다.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 금융·부동산 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08"></script>
+<script>
+var g_cycle = group('cycle', calc), g_tax = group('tax', calc);
+
+function calc(){
+  var inv = Math.max(0, N('invest'));
+  var y = clamp(N('yield'), 0, 30) / 100;
+  var cycle = g_cycle(), tax = g_tax();
+  var tr = tax === 'zero' ? 0 : tax === 'low' ? 0.099 : 0.154;
+  var gross = inv * y;
+  var t = gross * tr;
+  var net = gross - t;
+  var per = cycle === 'y' ? net : cycle === 'q' ? net / 4 : net / 12;
+
+  T('big', num(net / 12));
+  T('bigk', '세후 월 배당금');
+  T('sub', '세전 연 ' + num(gross) + '원 · 수익률 ' + N('yield') + '%');
+  T('gross', num(gross) + '원');
+  T('tax', num(t) + '원');
+  T('net', num(net) + '원');
+  T('month', num(net / 12) + '원');
+  T('per', num(per) + '원 (' + (cycle === 'y' ? '연 1회' : cycle === 'q' ? '분기' : '매월') + ')');
+  T('limit', num(y > 0 ? 20000000 / y : 0) + '원');
+  T('detail', '금융소득(이자+배당) 2,000만 원을 넘으면 종합과세 대상입니다. 배당만으로 2,000만 원을 채우려면 수익률 ' + N('yield') + '% 기준 ' + num(y > 0 ? 20000000 / y : 0) + '원이 필요합니다.');
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

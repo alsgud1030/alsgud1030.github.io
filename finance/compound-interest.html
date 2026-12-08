@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>복리 투자 계산기 | 월 적립·연 수익률로 목돈 만들기 시뮬레이션 (2026)</title>
+<meta name="description" content="초기 투자금과 매달 적립액, 연 수익률, 기간을 넣으면 최종 자산과 투자수익, 세금, 물가 반영 실질가치를 계산합니다. 5년 단위 자산 추이도 보여줍니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/finance/compound-interest.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B8%88%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="금융·부동산 계산기">
+<meta property="og:title" content="복리 투자 계산기 | 월 적립·연 수익률로 목돈 만들기 시뮬레이션 (2026)">
+<meta property="og:description" content="초기 투자금과 매달 적립액, 연 수익률, 기간을 넣으면 최종 자산과 투자수익, 세금, 물가 반영 실질가치를 계산합니다. 5년 단위 자산 추이도 보여줍니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/finance/compound-interest.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"금융·부동산 계산기","item":"https://alsgud1030.github.io/finance/"},
+{"@type":"ListItem","position":2,"name":"복리 적립 계산기","item":"https://alsgud1030.github.io/finance/compound-interest.html"}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">금</span><span>금융·부동산 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="mortgage-calc.html">대출·금융</a><a href="acquisition-tax.html">부동산·세금</a><a href="isa-pension-tax.html">투자·절세</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">금융 계산기</a><span class="sep">›</span><span class="here">복리 적립</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2026~2027 기준</span><i></i><span>목돈 만들기</span></div>
+    <h1>매달 <em>50만 원</em>,<br>20년 뒤엔 얼마가 될까</h1>
+    <p class="lede">복리는 원금과 이자에 다시 이자가 붙는 구조입니다. 수익률 7%와 3%의 차이는 20년이 지나면 원금의 두 배가 넘게 벌어집니다.</p>
+    <div class="tagrow"><span class="tag">월 적립 복리</span><span class="tag blue">물가 반영 실질가치</span><span class="tag">과세 3가지 비교</span></div>
+  </section>
+
+  <section class="notice"><b>수익률은 보장되지 않습니다.</b> 이 계산기는 매달 같은 수익률이 난다고 가정한 값입니다. 실제 투자에서는 손실이 나는 해가 있고, 세금은 이익이 실현될 때 붙습니다. 연 7~8%는 주식형 자산의 장기 기대수익률로 쓰이는 가정값입니다.</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>복리 자산 시뮬레이션</h2>
+      <p>적립식으로 매달 넣고 월 단위 복리로 굴렸을 때의 결과입니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">초기 투자금</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="initial" class="num" type="number" inputmode="numeric" min="0" step="100000" value="10000000" aria-label="초기 투자금"><span class="unit">원</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">월 적립액</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="monthly" class="num" type="number" inputmode="numeric" min="0" step="10000" value="500000" aria-label="월 적립액"><span class="unit">원</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">연 수익률</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="7" aria-label="연 수익률"><span class="unit">%</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">기간</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="decimal" min="0" step="1" value="20" aria-label="기간"><span class="unit">년</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">물가상승률</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="inflation" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="2" aria-label="물가상승률"><span class="unit">%</span></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">수익 과세</span></div>
+  <div class="inrow"><div class="chips" data-group="tax"><button class="chip" type="button" data-v="zero" aria-pressed="true">비과세(ISA·연금)</button><button class="chip" type="button" data-v="t154" aria-pressed="false">15.4%</button><button class="chip" type="button" data-v="t22" aria-pressed="false">22%(해외주식)</button></div></div>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">–</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">총 납입원금</span><span class="v" id="principal">–</span></div><div class="rrow"><span class="l">투자수익(세전)</span><span class="v" id="gain">–</span></div><div class="rrow"><span class="l">세금</span><span class="v minus" id="tax">–</span></div><div class="rrow strong"><span class="l">세후 최종자산</span><span class="v" id="after">–</span></div><div class="rrow"><span class="l">물가 반영 실질가치</span><span class="v" id="real">–</span></div><div class="rrow"><span class="l">수익 배수</span><span class="v" id="multiple">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>참고용 모의 계산입니다.</b> 실제 신고·납부 세액이나 금융사 심사 결과와 다를 수 있습니다. 계약·신고 전에 국세청 홈택스, 위택스, 금융회사 상담으로 확인하세요.</p>
+
+<section class="sec">
+  <h2>수익률 1%p가 20년 뒤 만드는 차이</h2>
+  <div class="tw"><table><caption>초기 1,000만 원 + 매달 50만 원, 20년(240개월), 과세 제외</caption>
+  <thead><tr><th>연 수익률</th><th class="num">총 납입</th><th class="num">20년 뒤 자산</th><th class="num">수익</th></tr></thead>
+  <tbody>
+  <tr><td>3%</td><td class="num">1억 3,000만 원</td><td class="num">1억 7,405만 원</td><td class="num">4,405만 원</td></tr>
+  <tr><td>5%</td><td class="num">1억 3,000만 원</td><td class="num">2억 1,806만 원</td><td class="num">8,806만 원</td></tr>
+  <tr class="hi"><td>7%</td><td class="num">1억 3,000만 원</td><td class="num">2억 7,556만 원</td><td class="num">1억 4,556만 원</td></tr>
+  <tr><td>10%</td><td class="num">1억 3,000만 원</td><td class="num">3억 8,660만 원</td><td class="num">2억 5,660만 원</td></tr>
+  </tbody></table></div>
+  <p>수익률이 2%p 오르면 20년 뒤 자산이 1억 원 가까이 늘어납니다. 반대로 7%를 가정했다가 실제로 3%가 나면 목표의 60%밖에 못 채웁니다. 그래서 계획을 세울 때는 낙관·기본·보수 세 가지 시나리오를 함께 보는 게 안전합니다.</p>
+  <h3>복리를 키우는 세 가지</h3>
+  <ul>
+    <li><b>기간</b> — 10년과 20년의 차이는 두 배가 아니라 네 배 가까이 납니다. 늦게 시작할수록 월 적립액을 크게 늘려야 합니다.</li>
+    <li><b>비용</b> — 연 7% 수익에서 운용보수 1%를 떼면 실제 수익률은 6%입니다. 20년이면 차이가 수천만 원입니다.</li>
+    <li><b>세금</b> — 이익이 실현될 때 15.4%를 내면 최종 자산이 줄어듭니다. ISA·연금계좌에서 굴리면 과세를 미루거나 줄일 수 있습니다.</li>
+  </ul>
+  <div class="card"><h3>물가를 빼고 봐야 진짜 돈입니다</h3>
+  <p>20년 뒤 2억 7,556만 원은 물가가 연 2% 오르면 현재 가치로 1억 8,550만 원 정도입니다. 숫자가 커 보여도 실제 구매력은 그만큼 늘지 않습니다. 위 계산기의 ‘물가 반영 실질가치’가 그 값입니다.</p></div>
+</section>
+
+<section class="sec sched">
+  <h2>기간별 자산 추이</h2>
+  <p class="sub">위 계산기의 입력값을 바꾸면 표도 함께 바뀝니다.</p>
+  <div class="tw"><table><thead><tr><th>시점</th><th class="num">누적 납입</th><th class="num">세전 자산</th><th class="num">물가 반영</th></tr></thead>
+  <tbody id="tb"><tr><td colspan="4">계산 중…</td></tr></tbody></table></div>
+</section>
+
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>월 적립과 연 적립, 어느 쪽이 유리한가요?</summary><div class="a"><p>같은 금액이면 일찍 넣을수록 유리합니다. 연말에 600만 원을 한 번에 넣는 것보다 매달 50만 원씩 넣는 게 평균 투자 기간이 길어 복리 효과가 큽니다. 다만 수수료나 거래 비용이 건당으로 붙는다면 횟수를 줄이는 게 나을 수 있습니다.</p></div></details><details class="faq"><summary>수익률 몇 %로 잡아야 하나요?</summary><div class="a"><p>정답은 없지만, 주식형 60%·채권 40% 정도의 혼합 포트폴리오라면 장기 기대수익률을 연 5~6%, 주식 100%라면 7~8%로 잡는 경우가 많습니다. 보수적으로 4~5%로 잡아도 계획이 성립하는지 확인하세요.</p></div></details><details class="faq"><summary>중간에 인출하면 어떻게 되나요?</summary><div class="a"><p>인출한 금액만큼 복리 기간이 사라집니다. 20년 계획에서 10년 차에 절반을 빼면 최종 자산은 절반 이상 줄어듭니다. 비상금은 따로 3~6개월치 생활비를 예금으로 두고, 적립식은 건드리지 않는 게 원칙입니다.</p></div></details><details class="faq"><summary>ISA와 연금저축 중 어디에 넣는 게 좋나요?</summary><div class="a"><p>중기 목돈(5~10년)은 ISA, 노후 자금(10년 이상)은 연금저축·IRP가 유리합니다. 연금계좌는 세액공제를 받는 대신 55세 전 인출이 제한됩니다. 두 계좌의 한도와 절세액은 <a href="isa-pension-tax.html">ISA·연금 절세 계산기</a>에서 비교할 수 있습니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 계산기</h2>
+  <div class="rel"><a href="deposit-savings.html">예금·적금<span>원금 보장 상품의 세후 수익</span></a><a href="isa-pension-tax.html">ISA·연금 절세<span>비과세·세액공제 한도</span></a><a href="dividend-calc.html">배당 계산<span>배당 재투자 현금흐름</span></a><a href="mortgage-calc.html">주담대 이자<span>대출 상환이 먼저라면</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>월 복리 적립식 미래가치 공식 FV = P(1+i)^n + A{(1+i)^n − 1}/i</li><li>소득세법 제129조 이자·배당 원천징수 14%, 지방소득세 1.4%</li><li>조세특례제한법 제91조의18(ISA) — 비과세 200만·400만 원, 초과 9.9%</li><li>국가데이터처 소비자물가 상승률 추이(물가 반영 계산용)</li></ul>
+  <p>모든 요율·한도는 2026년 12월 8일 확인 기준이며, 2027년 시행분은 2026년 12월 2일 국회 본회의를 통과한 개정안(공포 전)을 반영했습니다. 법령·고시가 바뀌면 금액도 달라질 수 있습니다.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 금융·부동산 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08"></script>
+<script>
+var g_tax = group('tax', calc);
+
+function calc(){
+  var P = Math.max(0, N('initial'));
+  var A = Math.max(0, N('monthly'));
+  var r = clamp(N('rate'), 0, 40) / 100;
+  var y = clamp(N('years'), 1, 60);
+  var inf = clamp(N('inflation'), 0, 20) / 100;
+  var taxRate = g_tax() === 'zero' ? 0 : g_tax() === 't22' ? 0.22 : 0.154;
+  var n = Math.round(y * 12), i = r / 12;
+  var fvP = P * Math.pow(1 + i, n);
+  var fvA = i === 0 ? A * n : A * (Math.pow(1 + i, n) - 1) / i;
+  var total = fvP + fvA;
+  var principal = P + A * n;
+  var gain = total - principal;
+  var tax = Math.max(0, gain) * taxRate;
+  var after = total - tax;
+  var real = after / Math.pow(1 + inf, y);
+
+  T('big', num(after));
+  T('bigk', y + '년 뒤 예상 자산');
+  T('sub', '납입 ' + num(principal) + '원 → 수익 ' + num(gain) + '원');
+  T('principal', num(principal) + '원');
+  T('gain', num(gain) + '원');
+  T('tax', num(tax) + '원');
+  T('after', num(after) + '원');
+  T('real', num(real) + '원');
+  T('multiple', (principal > 0 ? (total / principal).toFixed(2) : '0') + '배');
+  T('detail', '단리로 같은 금액을 굴리면 ' + num(P * (1 + r * y) + A * (r / 12) * n * (n + 1) / 2) + '원입니다. 복리 효과는 ' + num(total - (P * (1 + r * y) + A * (r / 12) * n * (n + 1) / 2)) + '원.');
+
+  var html = '';
+  var step = y <= 10 ? 1 : y <= 20 ? 2 : 5;
+  for (var k = step; k <= y; k += step) {
+    var m = k * 12;
+    var v = P * Math.pow(1 + i, m) + (i === 0 ? A * m : A * (Math.pow(1 + i, m) - 1) / i);
+    html += '<tr><td>' + k + '년</td><td class="num">' + num(P + A * m) + '</td><td class="num">' + num(v) + '</td><td class="num">' + num(v / Math.pow(1 + inf, k)) + '</td></tr>';
+  }
+  TH('tb', html);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

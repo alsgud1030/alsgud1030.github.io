@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>부가가치세 계산기 2026 | 공급가액·부가세 역산·일반/간이과세 비교</title>
+<meta name="description" content="공급가액에서 부가세 10%를 계산하거나, 부가세 포함 금액을 역산합니다. 간이과세자는 업종별 부가율(15~40%)로 납부세액을 계산합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/finance/vat-calc.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B8%88%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="금융·부동산 계산기">
+<meta property="og:title" content="부가가치세 계산기 2026 | 공급가액·부가세 역산·일반/간이과세 비교">
+<meta property="og:description" content="공급가액에서 부가세 10%를 계산하거나, 부가세 포함 금액을 역산합니다. 간이과세자는 업종별 부가율(15~40%)로 납부세액을 계산합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/finance/vat-calc.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-08">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"금융·부동산 계산기","item":"https://alsgud1030.github.io/finance/"},
+{"@type":"ListItem","position":2,"name":"부가가치세 계산기","item":"https://alsgud1030.github.io/finance/vat-calc.html"}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">금</span><span>금융·부동산 계산기</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="mortgage-calc.html">대출·금융</a><a href="acquisition-tax.html">부동산·세금</a><a href="isa-pension-tax.html">투자·절세</a><a href="./">전체 20개</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">금융 계산기</a><span class="sep">›</span><span class="here">부가가치세</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2026~2027 기준</span><i></i><span>사업자 세금</span></div>
+    <h1>부가세 10%,<br><em>역산</em>도 정확하게</h1>
+    <p class="lede">부가세 포함 110만 원은 공급가액 100만 원 + 부가세 10만 원입니다. 포함 금액에 10%를 곱하면 11만 원이 되어 틀립니다. 나누기 1.1로 계산하세요.</p>
+    <div class="tagrow"><span class="tag">부가세율 10%</span><span class="tag blue">간이과세 1억 400만 원 미만</span><span class="tag">업종별 부가율 15~40%</span></div>
+  </section>
+
+  <section class="notice"><b>간이과세 기준은 직전 연도 공급대가 1억 400만 원 미만</b>(부동산임대업·과세유흥장소는 4,800만 원 미만)입니다. 2024년 7월부터 기준이 8,000만 원에서 1억 400만 원으로 올랐습니다. 공급대가 4,800만 원 미만이면 납부의무가 면제됩니다(신고는 해야 함).</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>부가가치세 계산</h2>
+      <p>일반과세자는 매출세액에서 매입세액을 빼고, 간이과세자는 업종별 부가율로 계산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+      <div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">계산 방식</span></div>
+  <div class="inrow"><div class="chips" data-group="mode"><button class="chip" type="button" data-v="supply" aria-pressed="true">공급가액 → 부가세</button><button class="chip" type="button" data-v="include" aria-pressed="false">부가세 포함가 역산</button><button class="chip" type="button" data-v="simple" aria-pressed="false">간이과세 납부세액</button></div></div>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">금액</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="amount" class="num" type="number" inputmode="numeric" min="0" step="10000" value="1000000" aria-label="금액"><span class="unit">원</span></div></div><p class="note">공급가액 기준이면 1,000,000원, 포함가 기준이면 1,100,000원을 넣으세요.</p>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">매입세액 (일반과세)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="input" class="num" type="number" inputmode="numeric" min="0" step="10000" value="0" aria-label="매입세액"><span class="unit">원</span></div></div><p class="note">일반과세자는 세금계산서를 받은 매입분의 부가세를 넣으세요. 간이과세자는 매입액(공급대가)을 넣으면 0.5%만 공제합니다.</p>
+</div>      <div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">간이과세 업종</span></div>
+  <div class="inrow"><div class="chips" data-group="biz"><button class="chip" type="button" data-v="retail" aria-pressed="true">소매·음식 15%</button><button class="chip" type="button" data-v="make" aria-pressed="false">제조·농림 20%</button><button class="chip" type="button" data-v="stay" aria-pressed="false">숙박 25%</button><button class="chip" type="button" data-v="build" aria-pressed="false">건설·운수 30%</button><button class="chip" type="button" data-v="pro" aria-pressed="false">부동산·전문 40%</button></div></div>
+</div>
+    </div>
+    <div class="rescol">
+      <div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">–</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">공급가액</span><span class="v" id="supply">–</span></div><div class="rrow strong"><span class="l">부가가치세</span><span class="v" id="vat">–</span></div><div class="rrow"><span class="l">부가세 포함 합계</span><span class="v" id="total">–</span></div><div class="rrow"><span class="l">매입세액 공제</span><span class="v minus" id="inputRow">–</span></div><div class="rrow"><span class="l">납부(환급)세액</span><span class="v" id="pay">–</span></div><div class="rrow"><span class="l">적용 부가율</span><span class="v" id="rate">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>참고용 모의 계산입니다.</b> 실제 신고·납부 세액이나 금융사 심사 결과와 다를 수 있습니다. 계약·신고 전에 국세청 홈택스, 위택스, 금융회사 상담으로 확인하세요.</p>
+
+<section class="sec">
+  <h2>공급가액과 부가세 포함가, 헷갈리지 마세요</h2>
+  <div class="tw"><table><thead><tr><th class="num">공급가액</th><th class="num">부가세 10%</th><th class="num">합계(포함가)</th></tr></thead>
+  <tbody><tr><td class="num">100,000원</td><td class="num">10,000원</td><td class="num">110,000원</td></tr>
+  <tr><td class="num">1,000,000원</td><td class="num">100,000원</td><td class="num">1,100,000원</td></tr>
+  <tr class="hi"><td class="num">10,000,000원</td><td class="num">1,000,000원</td><td class="num">11,000,000원</td></tr>
+  <tr><td class="num">100,000,000원</td><td class="num">10,000,000원</td><td class="num">110,000,000원</td></tr></tbody></table></div>
+  <p>포함가에서 공급가액을 구할 때는 1.1로 나눕니다. 110만 원 ÷ 1.1 = 100만 원입니다. 포함가에 10%를 곱하면 11만 원이 되어 1만 원을 더 떼게 됩니다. 원 단위에서 1원 차이가 나는 경우가 많으니, 신고할 때는 공급가액을 기준으로 역산하세요.</p>
+  <h3>일반과세 vs 간이과세</h3>
+  <div class="tw"><table><thead><tr><th>구분</th><th>일반과세자</th><th>간이과세자</th></tr></thead>
+  <tbody><tr><td>기준</td><td>직전 연도 공급대가 1억 400만 원 이상</td><td>1억 400만 원 미만</td></tr>
+  <tr><td>세율</td><td>10%(매출 − 매입)</td><td>업종별 부가율 15~40% × 10%</td></tr>
+  <tr><td>매입 공제</td><td>전액</td><td>매입액의 0.5%</td></tr>
+  <tr class="hi"><td>신고</td><td>연 2회(1월·7월)</td><td>연 1회(1월)</td></tr></tbody></table></div>
+  <div class="card"><h3>간이과세 업종별 부가율</h3>
+  <p>소매업·음식점업 15%, 제조업·농림어업 20%, 숙박업 25%, 건설업·운수창고업·정보통신업 30%, 금융·보험·전문과학기술·부동산 관련 서비스업 40%, 그 밖의 서비스업 30%입니다. 실효세율은 부가율 × 10%로 소매업 1.5%, 전문서비스업 4%입니다.</p></div>
+</section>
+
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+  <details class="faq"><summary>부가세 신고는 언제 하나요?</summary><div class="a"><p>개인 일반과세자는 1월 25일(2기 확정)과 7월 25일(1기 확정)에 신고합니다. 법인은 4월·7월·10월·1월로 연 4회입니다. 간이과세자는 다음 해 1월 25일에 한 번 신고합니다.</p></div></details><details class="faq"><summary>매입세액을 못 받는 경우가 있나요?</summary><div class="a"><p>세금계산서를 받지 못했거나, 접대비·비영업용 승용차·면세사업 관련 매입은 공제되지 않습니다. 적격증빙이 없으면 매입세액공제를 받을 수 없으니 거래처에서 세금계산서를 꼭 받으세요.</p></div></details><details class="faq"><summary>간이과세자인데 세금계산서를 발급할 수 있나요?</summary><div class="a"><p>직전 연도 공급대가 4,800만 원 이상이면 발급 의무가 있고, 그 미만이면 발급할 수 없습니다(영수증 발급). 거래처가 세금계산서를 요구하면 일반과세자로 전환을 검토해야 합니다.</p></div></details><details class="faq"><summary>면세 사업도 있나요?</summary><div class="a"><p>교육·의료·주택임대 등은 부가세가 면세입니다. 면세 사업자는 부가세를 신고하지 않지만, 매입세액도 돌려받지 못합니다. 과세·면세를 겸영하면 공통매입세액을 안분합니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 계산기</h2>
+  <div class="rel"><a href="business-tax.html">종합소득세<span>사업소득에 대한 소득세</span></a><a href="credit-card-installment.html">카드 할부<span>사업 경비와 결제</span></a><a href="insurance-roi.html">보험 환급률<span>사업 관련 보험 비교</span></a><a href="deposit-savings.html">예금 이자<span>사업 자금 운용</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>부가가치세법 제30조(세율 10%), 제61조·제63조(간이과세), 제69조(납부의무 면제)</li><li>부가가치세법 시행령 제109조(간이과세 기준 1억 400만 원), 제111조(업종별 부가가치율)</li><li>부가가치세법 제48조·제49조(신고·납부 기한)</li><li>국세청 「간이과세자 기준금액」 안내(2024.7.1 시행)</li></ul>
+  <p>모든 요율·한도는 2026년 12월 8일 확인 기준이며, 2027년 시행분은 2026년 12월 2일 국회 본회의를 통과한 개정안(공포 전)을 반영했습니다. 법령·고시가 바뀌면 금액도 달라질 수 있습니다.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 금융·부동산 계산기</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-08"></script>
+<script>
+var g_mode = group('mode', calc), g_biz = group('biz', calc);
+
+function calc(){
+  var mode = g_mode();
+  var amt = Math.max(0, N('amount'));
+  var inp = Math.max(0, N('input'));
+  var table = { retail: 15, make: 20, stay: 25, build: 30, pro: 40 };
+  var biz = g_biz();
+  var supply, vat, total, pay, rateTxt = '–';
+
+  if (mode === 'simple') {
+    var rate = table[biz] / 100;
+    supply = Math.round(amt / 1.1);
+    vat = Math.max(0, Math.floor(amt * rate * 0.1) - Math.floor(inp * 0.005));
+    total = amt;
+    pay = vat;
+    rateTxt = table[biz] + '%';
+  } else if (mode === 'include') {
+    supply = Math.round(amt / 1.1);
+    vat = amt - supply;
+    total = amt;
+    pay = Math.max(0, vat - inp);
+  } else {
+    supply = amt;
+    vat = Math.floor(amt * 0.1);
+    total = supply + vat;
+    pay = Math.max(0, vat - inp);
+  }
+
+  T('big', num(vat));
+  T('bigk', mode === 'simple' ? '간이과세 납부세액' : '부가가치세');
+  T('sub', mode === 'simple' ? '공급대가 ' + num(amt) + '원 · 부가율 ' + table[biz] + '%' : '공급가액 ' + num(supply) + '원 기준');
+  T('supply', num(supply) + '원');
+  T('vat', num(vat) + '원');
+  T('total', num(total) + '원');
+  T('inputRow', mode === 'simple' ? num(Math.floor(inp * 0.005)) + '원 (매입액의 0.5%)' : num(inp) + '원');
+  T('pay', num(pay) + '원' + (pay === 0 && mode !== 'simple' ? ' (환급 대상)' : ''));
+  T('rate', rateTxt);
+  T('detail', mode === 'simple' ? '납부세액 = 공급대가 × 부가율 × 10% − 매입액 × 0.5%. 공급대가 4,800만 원 미만이면 납부의무가 면제됩니다.' : '신고는 1월 25일(2기 확정)과 7월 25일(1기 확정)입니다. 개인 일반과세자는 연 2회 신고합니다.');
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

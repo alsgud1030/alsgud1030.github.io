@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>2027 연차수당 계산기 | 미사용 연차일수·통상임금으로 수당 확인</title>
+<meta name="description" content="입사일과 기준일을 넣으면 발생 연차일수를 계산하고, 통상임금과 미사용 일수로 연차수당을 산출합니다. 2027년 최저임금 10,700원 기준과 사용촉진, 퇴직 정산까지 정리했습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/guides/annual-leave-pay-2027.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='28' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B0%80%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활·금융 가이드">
+<meta property="og:title" content="2027 연차수당 계산기와 근로기준법 체크">
+<meta property="og:description" content="입사일과 기준일을 넣으면 발생 연차일수를 계산하고, 통상임금과 미사용 일수로 연차수당을 산출합니다. 2027년 최저임금 10,700원 기준과 사용촉진, 퇴직 정산까지 정리했습니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/guides/annual-leave-pay-2027.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-09">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"생활·금융 가이드","item":"https://alsgud1030.github.io/guides/"},
+{"@type":"ListItem","position":2,"name":"연차수당·연차일수","item":"https://alsgud1030.github.io/guides/annual-leave-pay-2027.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2027 연차수당 계산기와 근로기준법 체크","description":"입사일과 기준일을 넣으면 발생 연차일수를 계산하고, 통상임금과 미사용 일수로 연차수당을 산출합니다. 2027년 최저임금 10,700원 기준과 사용촉진, 퇴직 정산까지 정리했습니다.","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"생활·금융 가이드"},"mainEntityOfPage":"https://alsgud1030.github.io/guides/annual-leave-pay-2027.html"}
+</script>
+
+<style>
+.checks{display:grid;gap:8px}
+.chk{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--paper-2);font-size:13.5px;line-height:1.5;cursor:pointer}
+.chk input{margin-top:3px;width:16px;height:16px;accent-color:var(--green);flex:none}
+.chk:has(input:checked){border-color:var(--green);background:var(--green-soft)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{position:relative;padding:0 0 16px 26px;border-left:2px solid var(--line);margin-left:7px}
+.tl li:last-child{border-left-color:transparent}
+.tl li::before{content:"";position:absolute;left:-7px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.tl b{display:block;font-size:14px}
+.tl span{font-size:12.5px;color:var(--ink-soft)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700;background:var(--green-soft);color:var(--green)}
+.badge.warn{background:#F7E7D3;color:#8A4B12}
+.badge.bad{background:#F6DEDE;color:#9B2C2C}
+@media (prefers-color-scheme: dark){.badge.warn{background:#3A2C1C;color:#F0BE84}.badge.bad{background:#3B2323;color:#F0A5A5}}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">가</span><span>생활·금융 가이드</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="index.html">전체 20개</a><a href="../finance/">금융 계산기</a><a href="../2027/">2027 계산기</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">가이드</a><span class="sep">›</span><span class="here">연차수당·연차일수</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 근로기준법</span><i></i><span>통상임금</span><i></i><span>사용촉진</span></div>
+    <h1>안 쓴 연차,<br><em>돈으로</em> 얼마일까</h1>
+    <p class="lede">연차수당은 통상임금의 1일분 × 미사용 일수입니다. 입사일과 통상임금을 넣으면 발생 연차와 수당을 계산하고, 2027년 최저임금 기준으로도 확인할 수 있습니다.</p>
+    <div class="tagrow"><span class="tag">1일 8시간</span><span class="tag blue">통상임금 기준</span><span class="tag">최저임금 10,700원</span></div>
+  </section>
+<section class="notice"><b>2027년 최저임금은 10,700원</b>(2026.8.5 고시)입니다. 월 209시간 기준 월급 2,236,300원 이상이어야 하며, 연차수당은 최저임금과 별도로 통상임금을 기준으로 계산합니다. 5인 미만 사업장은 연차 유급휴가 규정이 적용되지 않습니다.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>연차 발생일수와 수당</h2>
+      <p>입사일과 기준일, 통상임금을 넣으세요.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">입사일</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="join" class="num" type="date" value="2024-01-01" aria-label="입사일"></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">기준일</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="base" class="num" type="date" value="2026-12-31" aria-label="기준일"></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">월 통상임금</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="wage" class="num" type="number" inputmode="numeric" min="0" step="100000" value="3000000" aria-label="wage"><span class="unit">원</span></div></div><p class="note">기본급 + 고정수당. 변동수당·연장수당은 제외.</p>
+</div><div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">1일 근무시간</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="hours" class="num" type="number" inputmode="numeric" min="0" step="1" value="8" aria-label="hours"><span class="unit">시간</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">미사용 연차일수</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="unused" class="num" type="number" inputmode="decimal" min="0" step="0.5" value="5" aria-label="unused"><span class="unit">일</span></div></div><p class="note">올해 발생분 중 사용하지 않은 일수.</p>
+</div><div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">사업장 규모</span></div>
+  <div class="inrow"><div class="chips" data-group="size"><button class="chip" type="button" data-v="big" aria-pressed="true">5인 이상</button><button class="chip" type="button" data-v="small" aria-pressed="false">5인 미만</button></div></div>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="biglabel">–</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow strong"><span class="l">총 발생 연차</span><span class="v" id="total">–</span></div><div class="rrow"><span class="l">올해 발생 연차</span><span class="v" id="thisyear">–</span></div><div class="rrow"><span class="l">1일 통상임금</span><span class="v" id="daily">–</span></div><div class="rrow"><span class="l">연차수당</span><span class="v" id="pay">–</span></div><div class="rrow"><span class="l">시급 환산</span><span class="v" id="hourly">–</span></div><div class="rrow"><span class="l">퇴직 시 정산액</span><span class="v" id="quit">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<p class="disclaim"><b>참고용 자료입니다.</b> 제도·요율·한도는 2026년 12월 9일 확인 기준이며, 신청·계약·신고 전에 담당 기관(국세청 홈택스, 국민건강보험공단, 금융회사 등)의 최신 안내로 다시 확인하세요. 계산 결과는 실제 심사·고지 금액과 다를 수 있습니다.</p>
+
+<section class="sec">
+  <h2>연차는 이렇게 발생합니다</h2>
+  <div class="tw"><table><caption>근로기준법 제60조 연차 발생</caption><thead><tr><th>근속</th><th>발생 일수</th><th>비고</th></tr></thead><tbody><tr><td>1년 미만</td><td>1개월 개근 시 1일(최대 11일)</td><td>입사 후 첫 1년</td></tr><tr><td>1년 이상</td><td>15일</td><td>1년간 80% 이상 출근</td></tr><tr><td>3년 이상</td><td>15일 + 2년마다 1일</td><td>최대 25일</td></tr><tr><td>5년</td><td>17일</td><td>15 + (5-1)/2 = 17</td></tr><tr><td>10년</td><td>19일</td><td>15 + (10-1)/2 = 19.5 → 19일</td></tr><tr><td>20년</td><td>24일</td><td>최대 25일</td></tr></tbody></table></div>
+  <p>연차는 <b>입사일 기준</b>이 원칙이고, 회계연도 기준으로 운영하려면 취업규칙에 정하고 근로자에게 불리하지 않아야 합니다. 입사일 기준과 회계연도 기준은 발생일수가 달라질 수 있습니다.</p>
+</section>
+<section class="sec">
+  <h2>통상임금에 들어가는 것</h2>
+  <div class="tw"><table><caption>통상임금 포함·제외</caption>
+  <thead><tr><th>포함</th><th>제외</th></tr></thead>
+  <tbody>
+  <tr><td>기본급, 직책수당, 자격수당, 근속수당, 정기상여금(일정 조건)</td><td>연장·야간·휴일근로수당, 성과급(변동), 식대(실비), 출장비</td></tr>
+  </tbody></table></div>
+  <p>통상임금은 월 급여를 월 소정근로시간(주 40시간제 209시간)으로 나눈 시급에 1일 8시간을 곱해 1일분을 구합니다. 고정수당이 많을수록 연차수당도 커집니다.</p>
+  <div class="card"><h3>대법원 2024년 판결 이후</h3><p>정기상여금과 일부 수당을 통상임금에 포함해야 한다는 판결이 이어지면서, 그동안 통상임금에서 빠져 있던 항목이 포함되는 사업장이 늘고 있습니다. 본인 급여명세서의 고정수당을 확인해 보세요.</p></div>
+</section>
+<section class="sec">
+  <h2>연차를 못 쓰게 되면</h2>
+  <ul>
+    <li><b>원칙</b> — 사용자가 연차 사용을 촉진하지 않았다면 미사용 연차를 수당으로 지급해야 합니다.</li>
+    <li><b>사용촉진</b> — 서면으로 사용 기한을 정해 통보하고, 근로자가 사용 시기를 정하지 않으면 사용자가 지정해 통보해야 합니다. 이 절차를 지키면 수당 지급 의무가 없어집니다.</li>
+    <li><b>소멸시효</b> — 연차수당 청구권은 3년입니다. 퇴직 후 3년이 지나면 청구할 수 없습니다.</li>
+    <li><b>퇴직 정산</b> — 퇴직 시 남은 연차는 모두 수당으로 정산해야 합니다.</li>
+  </ul>
+</section>
+<section class="sec">
+  <h2>2027년 최저임금 기준</h2>
+  <p>2027년 최저임금은 시급 10,700원, 월 209시간 기준 2,236,300원입니다. 이보다 낮은 월급은 최저임금 위반입니다.</p>
+  <div class="tw"><table><caption>최저임금 기준 연차수당(1일 8시간)</caption><thead><tr><th>기준</th><th>1일 통상임금</th><th>연차 5일 수당</th></tr></thead><tbody><tr><td>시급 10,700원</td><td>85,600원</td><td>428,000원</td></tr><tr><td>월급 2,236,300원</td><td>85,600원</td><td>428,000원</td></tr><tr><td>월급 3,000,000원</td><td>114,832원</td><td>574,160원</td></tr><tr><td>월급 4,000,000원</td><td>153,110원</td><td>765,550원</td></tr></tbody></table></div>
+  <p>연차수당은 퇴직금 산정의 평균임금에도 포함됩니다. 연차수당을 많이 받으면 퇴직금도 조금 올라갑니다.</p>
+</section>
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+<details class="faq"><summary>연차수당은 언제 지급하나요?</summary><div class="a"><p>회사 규정에 따릅니다. 보통 다음 해 1월 급여나 퇴직 시 정산합니다. 사용촉진 절차를 지키지 않았다면 미사용 연차 전부를 지급해야 합니다.</p></div></details>
+<details class="faq"><summary>1년 미만 근무자도 연차수당을 받나요?</summary><div class="a"><p>1개월 개근 시 1일씩 발생한 연차를 쓰지 못했다면 수당으로 받을 수 있습니다. 퇴직 시 정산 대상입니다.</p></div></details>
+<details class="faq"><summary>5인 미만 사업장은?</summary><div class="a"><p>근로기준법 제60조가 적용되지 않아 법정 연차가 없습니다. 다만 근로계약서에 연차를 정했다면 그에 따라야 합니다.</p></div></details>
+<details class="faq"><summary>연차를 사용촉진했는데도 안 쓰면?</summary><div class="a"><p>절차를 제대로 지켰다면 수당 지급 의무가 없습니다. 다만 서면 통보, 사용 시기 지정 등 요건을 하나라도 빠뜨리면 수당을 지급해야 합니다.</p></div></details>
+<details class="faq"><summary>연차수당에도 세금이 붙나요?</summary><div class="a"><p>근로소득으로 과세됩니다. 퇴직 시 받는 연차수당은 퇴직소득이 아니라 근로소득으로 분류됩니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 자료</h2>
+  <div class="rel"><a href="../2027/salary-net.html">연봉 실수령액<span>통상임금과 공제 후 실수령</span></a><a href="../2027/severance-pay.html">퇴직금 계산<span>평균임금에 연차수당 반영</span></a><a href="../2027/minimum-wage.html">최저임금<span>2027년 10,700원 기준</span></a><a href="four-insurance-guide.html">4대보험<span>급여 공제 항목</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>근로기준법 제60조 — 연차 유급휴가, 제61조 — 사용촉진</li><li>근로기준법 시행령 제6조 — 통상임금</li><li>고용노동부 2027년 적용 최저임금 고시(2026.8.5)</li><li>대법원 2023다302838 판결(2024.12) — 정기상여금 통상임금성</li></ul>
+  <p>연차 발생일수는 입사일·출근율·회계연도 운영 방식에 따라 달라집니다. 정확한 일수는 회사 인사규정과 급여명세서로 확인하세요.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 생활·금융 가이드</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-09"></script>
+<script>
+
+var g_size = group('size', calc);
+function calc(){
+  var joinRaw = document.getElementById('join').value;
+  var baseRaw = document.getElementById('base').value;
+  var wage = Math.max(0, N('wage'));
+  var hours = clamp(N('hours'), 1, 12);
+  var unused = clamp(N('unused'), 0, 30);
+  var big = g_size() === 'big';
+
+  var join = joinRaw ? new Date(joinRaw + 'T00:00:00') : new Date();
+  var base = baseRaw ? new Date(baseRaw + 'T00:00:00') : new Date();
+  var ms = base - join;
+  var years = Math.max(0, ms / (1000*60*60*24) / 365.25);
+
+  var firstYear = Math.min(11, Math.floor(years * 12));
+  var total = 0, thisYear = 0;
+  if (years < 1) {
+    total = firstYear; thisYear = firstYear;
+  } else {
+    var y = Math.floor(years);
+    var baseDays = 15 + Math.floor((y - 1) / 2);
+    baseDays = Math.min(baseDays, 25);
+    total = 11 + baseDays * (y - 1) + baseDays;  // 근사
+    thisYear = baseDays;
+  }
+  if (!big) { total = 0; thisYear = 0; }
+
+  var hourly = wage / 209;
+  var daily = hourly * hours;
+  var pay = daily * unused;
+
+  T('big', num(Math.round(pay)));
+  T('biglabel', '미사용 연차수당');
+  T('sub', '미사용 ' + unused + '일 · 1일 통상임금 ' + num(Math.round(daily)) + '원');
+  T('total', total + '일');
+  T('thisyear', thisYear + '일');
+  T('daily', num(Math.round(daily)) + '원');
+  T('pay', num(Math.round(pay)) + '원');
+  T('hourly', num(Math.round(hourly)) + '원');
+  T('quit', num(Math.round(pay)) + '원');
+  T('detail', big
+    ? '입사일 기준 근속 ' + years.toFixed(1) + '년입니다. 퇴직 시 남은 연차 전부를 정산해야 하며, 사용촉진 절차를 지키지 않았다면 미사용분을 수당으로 받을 수 있습니다.'
+    : '5인 미만 사업장은 근로기준법상 연차 규정이 적용되지 않습니다. 근로계약서에 별도 약정이 있는지 확인하세요.');
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

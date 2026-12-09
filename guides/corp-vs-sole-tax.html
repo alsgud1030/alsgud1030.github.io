@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>법인사업자 vs 개인사업자 세금 비교 2027 | 손익분기점 계산기</title>
+<meta name="description" content="연 매출과 비용, 대표 급여를 넣으면 개인사업자(종합소득세+건강보험료)와 법인사업자(법인세+급여 소득세+배당세)의 세후 차이를 계산합니다. 법인 전환 손익분기점과 유리한 조건을 정리했습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/guides/corp-vs-sole-tax.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='28' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B0%80%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활·금융 가이드">
+<meta property="og:title" content="법인 vs 개인사업자 세금·건보료 손익분기 계산">
+<meta property="og:description" content="연 매출과 비용, 대표 급여를 넣으면 개인사업자(종합소득세+건강보험료)와 법인사업자(법인세+급여 소득세+배당세)의 세후 차이를 계산합니다. 법인 전환 손익분기점과 유리한 조건을 정리했습니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/guides/corp-vs-sole-tax.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-09">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"생활·금융 가이드","item":"https://alsgud1030.github.io/guides/"},
+{"@type":"ListItem","position":2,"name":"법인 vs 개인 세금","item":"https://alsgud1030.github.io/guides/corp-vs-sole-tax.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"법인 vs 개인사업자 세금·건보료 손익분기 계산","description":"연 매출과 비용, 대표 급여를 넣으면 개인사업자(종합소득세+건강보험료)와 법인사업자(법인세+급여 소득세+배당세)의 세후 차이를 계산합니다. 법인 전환 손익분기점과 유리한 조건을 정리했습니다.","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"생활·금융 가이드"},"mainEntityOfPage":"https://alsgud1030.github.io/guides/corp-vs-sole-tax.html"}
+</script>
+
+<style>
+.checks{display:grid;gap:8px}
+.chk{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--paper-2);font-size:13.5px;line-height:1.5;cursor:pointer}
+.chk input{margin-top:3px;width:16px;height:16px;accent-color:var(--green);flex:none}
+.chk:has(input:checked){border-color:var(--green);background:var(--green-soft)}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{position:relative;padding:0 0 16px 26px;border-left:2px solid var(--line);margin-left:7px}
+.tl li:last-child{border-left-color:transparent}
+.tl li::before{content:"";position:absolute;left:-7px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--green)}
+.tl b{display:block;font-size:14px}
+.tl span{font-size:12.5px;color:var(--ink-soft)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700;background:var(--green-soft);color:var(--green)}
+.badge.warn{background:#F7E7D3;color:#8A4B12}
+.badge.bad{background:#F6DEDE;color:#9B2C2C}
+@media (prefers-color-scheme: dark){.badge.warn{background:#3A2C1C;color:#F0BE84}.badge.bad{background:#3B2323;color:#F0A5A5}}
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">가</span><span>생활·금융 가이드</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="index.html">전체 20개</a><a href="../finance/">금융 계산기</a><a href="../2027/">2027 계산기</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">가이드</a><span class="sep">›</span><span class="here">법인 vs 개인 세금</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2026 법인세 10~25%</span><i></i><span>종합소득세 6~45%</span><i></i><span>건보료</span></div>
+    <h1>법인으로 바꾸면<br><em>세금</em>이 정말 줄어들까</h1>
+    <p class="lede">법인은 세율이 낮아 보이지만, 대표 급여에 소득세·4대보험이 붙고 이익을 꺼낼 때 배당세가 한 번 더 붙습니다. 이익 규모와 인출 계획에 따라 손익분기가 달라집니다.</p>
+    <div class="tagrow"><span class="tag">법인세 10·20·22·25%</span><span class="tag blue">종합소득세 6~45%</span><span class="tag">배당 15.4%</span></div>
+  </section>
+<section class="notice"><b>2026년 1월 1일 이후 개시 사업연도부터</b> 법인세율이 모든 구간에서 1%p 올라 10%·20%·22%·25%가 됐습니다. 개인 종합소득세는 2026년부터 10억 원 초과 구간에 45%가 신설됐습니다. 법인 전환은 세금만이 아니라 4대보험·대출·신용·회계비용을 함께 봐야 합니다.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">계</span>
+    <div>
+      <h2>개인 vs 법인 세후 비교</h2>
+      <p>연 매출과 비용, 대표 급여를 넣으세요. 단순 모형입니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">연 매출</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="sales" class="num" type="number" inputmode="numeric" min="0" step="10000000" value="300000000" aria-label="sales"><span class="unit">원</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">연 필요경비 (급여 제외)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="cost" class="num" type="number" inputmode="numeric" min="0" step="5000000" value="120000000" aria-label="cost"><span class="unit">원</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">대표 급여(법인인 경우)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="salary" class="num" type="number" inputmode="numeric" min="0" step="5000000" value="60000000" aria-label="salary"><span class="unit">원</span></div></div><p class="note">개인사업자는 급여를 비용으로 인정받지 못합니다.</p>
+</div><div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">이익 인출 방식</span></div>
+  <div class="inrow"><div class="chips" data-group="out"><button class="chip" type="button" data-v="all" aria-pressed="true">전액 배당</button><button class="chip" type="button" data-v="hold" aria-pressed="false">법인에 유보</button></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">대표 나이</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="age" class="num" type="number" inputmode="numeric" min="0" step="1" value="35" aria-label="age"><span class="unit">세</span></div></div><p class="note">35세 미만이면 법인 대표 급여에 청년 소득세 감면이 적용될 수 있습니다.</p>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="biglabel">–</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">개인사업자 세후 소득</span><span class="v" id="sole">–</span></div><div class="rrow strong"><span class="l">법인사업자 세후 수령</span><span class="v" id="corp">–</span></div><div class="rrow"><span class="l">차액</span><span class="v" id="diff">–</span></div><div class="rrow"><span class="l">개인 세금 합계</span><span class="v" id="soletax">–</span></div><div class="rrow"><span class="l">법인 세금 합계</span><span class="v" id="corptax">–</span></div><div class="rrow"><span class="l">법인 유보금</span><span class="v" id="retain">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<p class="disclaim"><b>참고용 자료입니다.</b> 제도·요율·한도는 2026년 12월 9일 확인 기준이며, 신청·계약·신고 전에 담당 기관(국세청 홈택스, 국민건강보험공단, 금융회사 등)의 최신 안내로 다시 확인하세요. 계산 결과는 실제 심사·고지 금액과 다를 수 있습니다.</p>
+
+<section class="sec">
+  <h2>세율만 보면 법인이 유리해 보입니다</h2>
+  <div class="tw"><table><caption>2026년 과세표준별 세율</caption><thead><tr><th>과세표준</th><th>개인 종합소득세</th><th>법인세</th></tr></thead><tbody><tr><td>2억 원 이하</td><td>15~24%</td><td>10%</td></tr><tr><td>2억~5억 원</td><td>35%</td><td>20%</td></tr><tr><td>5억~10억 원</td><td>38%</td><td>20%</td></tr><tr><td>10억~200억 원</td><td>42%</td><td>20%</td></tr><tr><td>200억 원 초과</td><td>45%</td><td>22~25%</td></tr></tbody></table></div>
+  <p>하지만 법인 이익은 <b>회사에 남은 돈</b>입니다. 대표가 쓰려면 급여나 배당으로 꺼내야 하고, 그때 소득세가 한 번 더 붙습니다. 개인사업자는 이익이 곧 내 소득이라 한 번만 과세됩니다.</p>
+</section>
+<section class="sec">
+  <h2>꺼낼 때 붙는 세금</h2>
+  <div class="tw"><table><caption>인출 경로별 과세</caption>
+  <thead><tr><th>경로</th><th>과세</th><th>비고</th></tr></thead>
+  <tbody>
+  <tr><td>대표 급여</td><td>근로소득세 6~45% + 4대보험(근로자+사업주 약 20%)</td><td>회사에서는 비용으로 인정</td></tr>
+  <tr class="hi"><td>배당</td><td>종합소득세 6~45% 또는 15.4% 분리과세</td><td>2026년부터 배당소득 분리과세 선택 가능(고소득자 유리)</td></tr>
+  <tr><td>법인 유보</td><td>법인세만</td><td>당장은 절세, 나중에 인출 시 과세</td></tr>
+  <tr><td>가지급금</td><td>인정이자 + 소득세</td><td>가장 위험한 방식. 세무조사 대상</td></tr>
+  </tbody></table></div>
+  <p>2026년 세제개편으로 배당소득에 대한 분리과세(약 15.4%) 선택이 가능해져, 최고세율 구간의 대표는 배당으로 꺼내는 것이 유리해질 수 있습니다.</p>
+</section>
+<section class="sec">
+  <h2>세금보다 큰 차이, 건강보험료</h2>
+  <p>개인사업자는 종합소득 전체에 건강보험료가 붙습니다. 2027년 기준 소득 보험료는 소득의 7.19%에 장기요양 0.9994%를 더해 약 8.2%입니다. 연 소득 1억 원이면 건보료만 연 820만 원 수준입니다.</p>
+  <p>법인 대표는 급여에만 4대보험이 붙고, 회사가 절반을 부담합니다. 본인 부담은 급여의 약 10.6%(국민연금 5% + 건강 3.595% + 요양 0.4997% + 고용 0.9%)입니다. 이 차이가 법인 전환의 실질적인 이득입니다.</p>
+  <div class="card"><h3>그래도 법인이 항상 유리한 건 아닙니다</h3><p>법인은 세무·회계 비용(연 100만~300만 원), 법인세 신고, 4대보험 사업주 부담, 대표 개인 신용과 회사 신용의 분리가 생깁니다. 연 이익 5,000만 원 이하라면 개인사업자가 나은 경우가 많습니다.</p></div>
+</section>
+<section class="sec">
+  <h2>법인 전환을 검토할 시점</h2>
+  <ul>
+    <li><b>연 이익 1억 원 이상</b> — 종합소득세 35% 구간에 들어가면 법인세 20%와 차이가 커집니다.</li>
+    <li><b>이익을 회사에 쌓아둘 계획</b> — 유보금으로 재투자하면 인출 과세 없이 법인세만 냅니다.</li>
+    <li><b>거래처가 법인만 원함</b> — 입찰·계약 요건으로 법인이 필요한 경우.</li>
+    <li><b>사업 리스크 분리</b> — 법인은 책임이 회사에 한정되어 개인 재산을 보호합니다(다만 대표 보증은 별도).</li>
+    <li><b>반대 사례</b> — 이익 대부분을 생활비로 인출한다면 배당·급여 과세로 이득이 사라집니다.</li>
+  </ul>
+</section>
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+<details class="faq"><summary>법인 전환은 언제 해야 유리한가요?</summary><div class="a"><p>사업연도 중에는 전환이 복잡하므로 보통 1월 1일에 맞춰 법인을 설립하고 기존 사업을 양도·포괄승계합니다. 세무사와 3~6개월 전부터 준비하는 것이 일반적입니다.</p></div></details>
+<details class="faq"><summary>법인 대표도 4대보험이 의무인가요?</summary><div class="a"><p>법인 대표는 근로자가 아니어서 원칙적으로 임의가입입니다. 다만 실제로 근로를 제공하고 급여를 받으면 건강보험·국민연금 가입 대상이 될 수 있습니다.</p></div></details>
+<details class="faq"><summary>배당 분리과세는 누구에게 유리한가요?</summary><div class="a"><p>종합소득이 많아 최고세율(38~45%)이 적용되는 대표에게 유리합니다. 소득이 적으면 종합과세가 더 낮을 수 있습니다.</p></div></details>
+<details class="faq"><summary>개인사업자에서 법인으로 바꾸면 세금 추징이 있나요?</summary><div class="a"><p>사업용 자산을 법인에 양도하면 양도소득세·부가가치세가 발생할 수 있습니다. 포괄양수도 요건을 갖추면 부가세를 면제받을 수 있으니 세무사 확인이 필요합니다.</p></div></details>
+<details class="faq"><summary>법인은 건강보험 피부양자 등록이 되나요?</summary><div class="a"><p>법인 대표의 배우자·자녀는 대표가 직장가입자일 때 피부양자로 등록할 수 있습니다. 소득·재산 요건을 충족해야 합니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 자료</h2>
+  <div class="rel"><a href="health-insurance-dependent.html">건강보험 피부양자<span>소득·재산 기준 진단</span></a><a href="small-biz-grants-2027.html">소상공인 정책자금<span>사업 자금 조달</span></a><a href="../finance/business-tax.html">개인사업자 종합소득세<span>경비율·세액 계산</span></a><a href="rental-business-tax.html">임대사업자 등록<span>임대소득 세금 비교</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>법인세법 제55조(2026.1.1 시행) — 10%·20%·22%·25%</li><li>소득세법 제55조 — 종합소득세율, 2026년 10억 초과 45% 구간</li><li>지방세법 제103조의20 — 법인지방소득세 1~2.5%</li><li>2026년 세제개편안(2026.12.2 국회 통과) — 배당소득 분리과세</li><li>국민건강보험법 — 지역가입자 소득 보험료 7.19%</li></ul>
+  <p>세금은 과세표준·공제·감면에 따라 크게 달라지는 단순 모형입니다. 실제 전환 결정 전에 세무사에게 본인 사업의 3년치 재무제표로 시뮬레이션을 받으세요.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 생활·금융 가이드</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-09"></script>
+<script>
+
+var g_out = group('out', calc);
+function bracket(x){
+  var t = 0;
+  var b = [[14000000,0.06,0],[50000000,0.15,1260000],[88000000,0.24,5760000],[150000000,0.35,15440000],[300000000,0.38,19940000],[500000000,0.40,25940000],[1000000000,0.42,35940000],[1e15,0.45,65940000]];
+  for (var i=0;i<b.length;i++){ if (x <= b[i][0]) return Math.max(0, x*b[i][1]-b[i][2]); }
+  return 0;
+}
+function corpTax(x){
+  if (x <= 200000000) return x*0.10;
+  if (x <= 20000000000) return 20000000 + (x-200000000)*0.20;
+  if (x <= 300000000000) return 3980000000 + (x-20000000000)*0.22;
+  return 65580000000 + (x-300000000000)*0.25;
+}
+function calc(){
+  var sales = Math.max(0, N('sales'));
+  var cost = Math.max(0, N('cost'));
+  var salary = Math.max(0, N('salary'));
+  var out = g_out();
+
+  // 개인사업자: 사업소득 = 매출 - 경비
+  var pIncome = Math.max(0, sales - cost);
+  var pTax = bracket(pIncome) * 1.1;                 // 지방소득세 포함
+  var pHi = pIncome * 0.0819;                        // 건보+요양(2027)
+  var soleNet = pIncome - pTax - pHi;
+
+  // 법인: 매출 - 경비 - 급여 = 법인 이익
+  var cProfit = Math.max(0, sales - cost - salary);
+  var cTax = corpTax(cProfit) * 1.1;                 // 법인지방소득세 포함
+  var afterTax = cProfit - cTax;
+
+  // 대표 급여에 대한 근로소득세(간이) + 4대보험 본인부담
+  var wTax = bracket(salary * 0.7) * 1.1;            // 근로소득공제·기본공제 단순 반영
+  var wIns = salary * 0.106;
+  var salaryNet = salary - wTax - wIns;
+
+  var dividend = out === 'all' ? afterTax : 0;
+  var divTax = dividend * 0.154;
+  var corpNet = salaryNet + dividend - divTax;
+  var retain = out === 'all' ? 0 : afterTax;
+  var corpTake = corpNet + retain;
+
+  var diff = corpTake - soleNet;
+  T('big', num(Math.abs(diff)));
+  T('biglabel', diff >= 0 ? '법인이 유리' : '개인사업자가 유리');
+  T('sub', '연 이익 기준 · ' + (out === 'all' ? '전액 배당 인출' : '법인 유보') + ' 가정');
+  T('sole', num(soleNet) + '원');
+  T('corp', num(corpNet) + '원');
+  T('diff', (diff >= 0 ? '+' : '−') + num(Math.abs(diff)) + '원');
+  T('soletax', num(pTax + pHi) + '원 (소득세 ' + num(pTax) + ' + 건보 ' + num(pHi) + ')');
+  T('corptax', num(cTax + wTax + wIns + divTax) + '원');
+  T('retain', num(retain) + '원');
+  T('detail', '법인 쪽에는 세무·회계 비용(연 100만~300만 원)과 사업주 4대보험 부담이 빠져 있습니다. 이 비용을 빼면 실제 차이는 더 줄어듭니다. ' + (diff >= 0 ? '이익을 유보할수록 법인이 유리합니다.' : '이익을 모두 생활비로 쓰는 구조라면 개인사업자가 단순합니다.'));
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Remote Salary Purchasing Power Calculator — BEA Price Parities</title>
+<meta name="description" content="Turn a salary offer into what it actually buys: BEA regional price parities, state income tax, and the equivalent salary you would need in another metro to stay even.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/remote-salary-purchasing-power.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Remote Salary Purchasing Power Calculator">
+<meta property="og:description" content="What a remote salary buys by metro — price parities and state tax, together.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/remote-salary-purchasing-power.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Remote salary purchasing power","item":"https://alsgud1030.github.io/en/remote-salary-purchasing-power.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do you compare salaries between two cities?","acceptedAnswer":{"@type":"Answer","text":"Multiply the salary by the ratio of the two price levels. For a move from San Francisco (BEA regional price parity 115.6) to Austin (98.1), $120,000 becomes $120,000 x 98.1 / 115.6 = $101,834 — the salary that buys the same basket in Austin."}},
+{"@type":"Question","name":"What is a regional price parity?","acceptedAnswer":{"@type":"Answer","text":"A BEA index that measures the price level of goods, rents and services in a metro area as a percentage of the national level. 100 is the national average: 115.6 means prices are 15.6% above average, 83.6 means 16.4% below."}},
+{"@type":"Question","name":"Do companies adjust remote salaries by location?","acceptedAnswer":{"@type":"Answer","text":"Many large employers use location-based pay bands that adjust for the metro or region, often with a floor. Others pay national bands. Either way, the number that matters is what the offer buys where you will live, not the headline figure."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Remote salary purchasing power</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>BEA price parities</span><i></i><span>2024 vintage</span><i></i><span>After state tax</span></div>
+    <h1>A raise can be<br>a <em>pay cut</em>.</h1>
+    <p class="lede">$120,000 in San Francisco buys what $101,834 buys in Austin. Move the other way and the same salary is quietly worth 18% less.
+    Enter the two metros and the offer, and see the number that actually matters: what it buys where you will live.</p>
+    <div class="tagrow"><span class="tag">BEA RPP, national = 100</span><span class="tag blue">State tax included</span><span class="tag">Equivalent salary</span></div>
+  </section>
+
+  <section class="notice"><b>Price levels, not rents alone.</b> A parity covers goods, housing rents and services together. Miami ranks second in the country
+    on this measure (114.2) without having San Francisco's rents, because food, insurance and services cost more there relative to the national basket.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Two cities, one comparison</h2>
+        <p>Find the parity for each metro in the table below, then enter your numbers.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Salary today</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="salary" class="num" type="number" inputmode="numeric" min="0" step="1000" value="120000" aria-label="Current salary"><span class="unit">USD / year</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Current metro price parity</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="curRPP" class="num" type="number" inputmode="decimal" min="50" max="200" step="0.1" value="115.6" aria-label="Current metro parity"><span class="unit">index</span></div></div>
+          <p class="note">San Francisco-Oakland-Fremont: 115.6. National average is 100.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Current state income tax</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="curTax" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="9.3" aria-label="Current state tax"><span class="unit">%</span></div></div>
+          <p class="note">California's middle bracket is about 9.3%; use your effective state rate if you know it.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Offer salary</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="offer" class="num" type="number" inputmode="numeric" min="0" step="1000" value="110000" aria-label="Offer salary"><span class="unit">USD / year</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">New metro price parity</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="newRPP" class="num" type="number" inputmode="decimal" min="50" max="200" step="0.1" value="98.1" aria-label="New metro parity"><span class="unit">index</span></div></div>
+          <p class="note">Austin-Round Rock: 98.1. Lower means cheaper.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">New state income tax</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="newTax" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="0" aria-label="New state tax"><span class="unit">%</span></div></div>
+          <p class="note">Texas has no state income tax. Tennessee and New Hampshire tax only interest and dividends.</p>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Equivalent salary</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">Today's salary, in the new city's prices</span><span class="v" id="real">–</span></div>
+            <div class="rrow"><span class="l">Offer vs equivalent</span><span class="v" id="vsEquiv">–</span></div>
+            <div class="rrow"><span class="l">Offer in today's prices</span><span class="v" id="offerReal">–</span></div>
+            <div class="rrow"><span class="l">After-state-tax, today</span><span class="v" id="netCur">–</span></div>
+            <div class="rrow"><span class="l">After-state-tax, offer</span><span class="v" id="netNew">–</span></div>
+            <div class="rrow"><span class="l">Real after-tax change</span><span class="v" id="realChange">–</span></div>
+            <div class="rrow strong"><span class="l">Break-even offer</span><span class="v" id="breakEven">–</span></div>
+            <div class="rrow"><span class="l">Monthly difference in real terms</span><span class="v" id="monthly">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Metro averages only.</b> A parity is not a budget: two neighbourhoods in the same metro can differ more than two metros do, and it excludes
+  federal and state tax, childcare, commuting and anything specific to your household. Use it to compare offers, then price the housing you would actually rent or buy.</p>
+
+  <section class="sec">
+    <h2>Price parities by metro</h2>
+    <p class="sub">BEA regional price parities, 2024 vintage (released February 2026). National level = 100. Last column: the salary needed in that metro to buy what $100,000 buys nationally.</p>
+    <div class="tw"><table>
+      <caption>Selected metro areas, all items parity</caption>
+      <thead><tr><th>Metro area</th><th class="num">Parity</th><th class="num">Salary for $100k of national buying power</th></tr></thead>
+      <tbody>
+        <tr><td>San Francisco-Oakland-Fremont, CA</td><td class="num">115.6</td><td class="num">$115,600</td></tr>
+        <tr><td>Miami-Fort Lauderdale-West Palm Beach, FL</td><td class="num">114.2</td><td class="num">$114,200</td></tr>
+        <tr><td>Los Angeles-Long Beach-Anaheim, CA</td><td class="num">113.6</td><td class="num">$113,600</td></tr>
+        <tr><td>New York-Newark-Jersey City, NY-NJ</td><td class="num">112.6</td><td class="num">$112,600</td></tr>
+        <tr><td>San Diego-Chula Vista-Carlsbad, CA</td><td class="num">111.9</td><td class="num">$111,900</td></tr>
+        <tr><td>Seattle-Tacoma-Bellevue, WA</td><td class="num">111.1</td><td class="num">$111,100</td></tr>
+        <tr><td>Urban Honolulu, HI</td><td class="num">111.0</td><td class="num">$111,000</td></tr>
+        <tr><td>San Jose-Sunnyvale-Santa Clara, CA</td><td class="num">110.4</td><td class="num">$110,400</td></tr>
+        <tr><td>Washington-Arlington-Alexandria, DC-VA-MD-WV</td><td class="num">108.9</td><td class="num">$108,900</td></tr>
+        <tr><td>Boston-Cambridge-Newton, MA-NH</td><td class="num">108.3</td><td class="num">$108,300</td></tr>
+        <tr><td>Denver-Aurora-Centennial, CO</td><td class="num">105.8</td><td class="num">$105,800</td></tr>
+        <tr><td>Portland-Vancouver-Hillsboro, OR-WA</td><td class="num">105.4</td><td class="num">$105,400</td></tr>
+        <tr><td>Minneapolis-St. Paul-Bloomington, MN-WI</td><td class="num">104.8</td><td class="num">$104,800</td></tr>
+        <tr><td>Chicago-Naperville-Elgin, IL-IN</td><td class="num">103.6</td><td class="num">$103,600</td></tr>
+        <tr><td>Phoenix-Mesa-Chandler, AZ</td><td class="num">103.3</td><td class="num">$103,300</td></tr>
+        <tr><td>Dallas-Fort Worth-Arlington, TX</td><td class="num">103.1</td><td class="num">$103,100</td></tr>
+        <tr><td>Philadelphia-Camden-Wilmington, PA-NJ-DE-MD</td><td class="num">102.6</td><td class="num">$102,600</td></tr>
+        <tr><td>Atlanta-Sandy Springs-Roswell, GA</td><td class="num">100.1</td><td class="num">$100,100</td></tr>
+        <tr><td>Houston-Pasadena-The Woodlands, TX</td><td class="num">98.6</td><td class="num">$98,600</td></tr>
+        <tr class="hi"><td>Austin-Round Rock-San Marcos, TX</td><td class="num">98.1</td><td class="num">$98,100</td></tr>
+        <tr><td>Nashville-Davidson-Murfreesboro-Franklin, TN</td><td class="num">96.3</td><td class="num">$96,300</td></tr>
+        <tr><td>St. Louis, MO-IL</td><td class="num">95.1</td><td class="num">$95,100</td></tr>
+        <tr><td>Pittsburgh, PA</td><td class="num">94.7</td><td class="num">$94,700</td></tr>
+        <tr><td>Kansas City, MO-KS</td><td class="num">92.5</td><td class="num">$92,500</td></tr>
+        <tr><td>Monroe, LA</td><td class="num">83.6</td><td class="num">$83,600</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>How the two adjustments stack</h3>
+    <ol class="steps">
+      <li><b>Price level moves the salary.</b> Equivalent salary = current salary × (new parity ÷ current parity). $120,000 × 98.1 ÷ 115.6 = $101,834.</li>
+      <li><b>State tax moves the take-home.</b> California takes 9.3% of the marginal dollar, Texas nothing, so the same gross is worth more in Austin before prices are even considered.</li>
+      <li><b>Combine them for the real comparison.</b> Real after-tax income = salary × (1 − state rate) ÷ (parity ÷ 100). San Francisco: $108,840 ÷ 1.156 = $94,152 of national purchasing power. Austin on $110,000: $110,000 ÷ 0.981 = $112,130 — a 19% step up.</li>
+      <li><b>Find the break-even offer.</b> The salary in the new city that leaves you exactly where you are: $92,363 in this example. Anything above that is a genuine raise.</li>
+    </ol>
+
+    <div class="grid2">
+      <div class="card"><h3>Why companies use location bands</h3>
+        <p>Large employers increasingly price pay to the local market, sometimes at 80%–100% of the metro band even for fully remote roles. If an offer is
+        "national band with no adjustment", the real value depends entirely on where you choose to live — which is exactly the lever this tool measures.</p></div>
+      <div class="card warn"><h3>What the parity does not capture</h3>
+        <p>Property tax (Texas is high), sales tax, car dependence, childcare, commuting and the cost of the specific housing you want. A metro that looks 15%
+        cheaper on the index can be more expensive for a household that needs two cars and full-time childcare.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>How do I compare two salary offers in different cities?</summary><div class="a"><p>Convert both to national purchasing power: salary ÷ (parity ÷ 100), then apply the state tax difference. The one with the higher real after-tax
+    number is the better offer, regardless of the headline figure.</p></div></details>
+    <details class="faq"><summary>What exactly is a regional price parity?</summary><div class="a"><p>The BEA's index of how expensive a place is relative to the national average, covering goods, housing rents and services.
+    100 is the national level. It is not a cost-of-living index for your household — it is a price level for a basket.</p></div></details>
+    <details class="faq"><summary>Should I move for a lower salary in a cheaper city?</summary><div class="a"><p>Often yes, if the real after-tax number rises and you actually spend at local prices. The trap is moving to a cheaper metro but keeping big-city
+    spending habits, or losing remote-work flexibility that was worth more than the difference.</p></div></details>
+    <details class="faq"><summary>Are these figures current?</summary><div class="a"><p>The parities are the BEA's 2024 vintage, published February 2026 — a two-year lag is normal for this dataset. State tax rates are the 2026 rates.
+    Use them for structure, then check local housing prices for the specific neighbourhood before deciding.</p></div></details>
+    <details class="faq"><summary>Does this work outside the US?</summary><div class="a"><p>The method does; the numbers do not. The parities are US metro areas and the tax inputs are US state rates. For another country, substitute a national
+    price-level index and your own tax rates in the same two formulas.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="us-capital-gains-tax-2027.html">Capital gains<span>State tax on investment income</span></a>
+      <a href="emergency-fund-runway-calculator.html">Emergency fund<span>Cost of living sets the buffer</span></a>
+      <a href="mortgage-refinance-breakeven.html">Refinance break-even<span>Housing cost by market</span></a>
+      <a href="freelance-quarterly-tax-calculator.html">Quarterly taxes<span>Self-employed version of the same tax</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>U.S. Bureau of Economic Analysis — Regional Price Parities by Metropolitan Statistical Area (MARPP), 2024 vintage, released February 19, 2026</li>
+      <li>State individual income tax rates for 2026 — Tax Foundation and state revenue departments</li>
+      <li>BEA methodology — RPPs measure price levels relative to the national average, not household budgets</li>
+    </ul>
+    <p>Compiled December 10, 2026. Parities are metro-wide averages; salaries and rates are user inputs. Federal tax is not modelled here — use the quarterly or
+    capital gains tools for that.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+function calc() {
+  var salary = Math.max(0, N('salary'));
+  var cur = clamp(N('curRPP'), 50, 200);
+  var newP = clamp(N('newRPP'), 50, 200);
+  var curTax = clamp(N('curTax'), 0, 15);
+  var newTax = clamp(N('newTax'), 0, 15);
+  var offer = Math.max(0, N('offer'));
+
+  var equiv = salary * newP / cur;                       /* same purchasing power */
+  var real = salary * cur / newP;                        /* today's salary at national prices... to new city? */
+  var offerReal = offer * cur / newP;                    /* what the offer feels like in today's city */
+  var netCur = salary * (1 - curTax / 100);
+  var netNew = offer * (1 - newTax / 100);
+  var realCur = netCur / (cur / 100);
+  var realNew = netNew / (newP / 100);
+  var change = (realNew / realCur - 1) * 100;
+  var breakEven = equiv * (1 - curTax / 100) / (1 - newTax / 100);
+  var monthly = (realNew - realCur) / 12;
+
+  T('big', usd(equiv));
+  T('sub', 'buys what ' + usd(salary) + ' buys at ' + pct(cur, 1) + ' parity');
+  T('real', usd(real));
+  T('vsEquiv', (offer >= equiv ? '+' : '−') + usd(Math.abs(offer - equiv)) + ' (' + (equiv > 0 ? ((offer / equiv - 1) * 100).toFixed(1) : '0') + '%)');
+  T('offerReal', usd(offerReal));
+  T('netCur', usd(netCur));
+  T('netNew', usd(netNew));
+  T('realChange', (change >= 0 ? '+' : '') + pct(change, 1));
+  T('breakEven', usd(breakEven));
+  T('monthly', (monthly >= 0 ? '+' : '−') + usd(Math.abs(monthly)));
+
+  var msg;
+  if (offer >= breakEven * 1.02) {
+    msg = 'The offer is a real raise: ' + pct(change, 1) + ' more purchasing power after state tax. You could accept anything above ' + usd(breakEven) + ' and stay even.';
+  } else if (offer >= breakEven * 0.98) {
+    msg = 'Roughly break-even in real terms. Decide on career grounds, not money — the difference is inside the noise.';
+  } else {
+    msg = 'The offer is a real pay cut of ' + pct(Math.abs(change), 1) + '. Ask for ' + usd(breakEven) + ' to stay even after prices and state tax.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

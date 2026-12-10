@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>SaaS Unit Economics Calculator — LTV, CAC Payback, NRR</title>
+<meta name="description" content="Work out LTV, CAC payback, LTV:CAC, gross revenue retention, net revenue retention and the quick ratio from your ARPA, churn, margin and acquisition cost.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/saas-unit-economics-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="SaaS Unit Economics Calculator">
+<meta property="og:description" content="LTV, CAC payback, retention and growth in one screen — with the benchmarks that actually matter.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/saas-unit-economics-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"SaaS unit economics","item":"https://alsgud1030.github.io/en/saas-unit-economics-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a good LTV to CAC ratio for a SaaS business?","acceptedAnswer":{"@type":"Answer","text":"Three to one is the widely used floor: every dollar of acquisition cost should return three dollars of gross profit over the customer's life. Below 3:1 growth is probably destroying cash; far above 5:1 usually means the company is under-investing in sales and leaving growth on the table."}},
+{"@type":"Question","name":"How is CAC payback calculated?","acceptedAnswer":{"@type":"Answer","text":"Customer acquisition cost divided by monthly gross profit per account. If CAC is $900 and an account produces $79 of gross profit a month, payback is 11.4 months. Under 12 months is healthy for self-serve and SMB; 18 to 24 months is more typical for enterprise deals."}},
+{"@type":"Question","name":"What is the difference between gross and net revenue retention?","acceptedAnswer":{"@type":"Answer","text":"Gross revenue retention counts churn and downgrades only, so it can never exceed 100%. Net revenue retention adds expansion revenue from existing customers; above 100% means the installed base grows even with zero new sales."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html" aria-current="page">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">SaaS unit economics</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>Subscription business</span><i></i><span>Unit economics</span><i></i><span>LTV · CAC · NRR</span></div>
+    <h1>Growth hides<br>a <em>broken unit</em>.</h1>
+    <p class="lede">A company can double revenue and still lose money on every customer it adds. Four numbers decide whether that is happening:
+    gross profit per account, acquisition cost, how long customers stay, and how much the survivors spend later.</p>
+    <div class="tagrow"><span class="tag">LTV : CAC</span><span class="tag blue">Payback months</span><span class="tag">NRR &amp; GRR</span><span class="tag gray">Months to target ARR</span></div>
+  </section>
+
+  <section class="notice"><b>Gross margin first, revenue later.</b> LTV built on revenue rather than gross profit flatters every business with heavy hosting or support costs.
+    Every calculation below uses gross profit per account, which is the only version a bank or an acquirer will accept.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>The unit, and the trajectory</h2>
+        <p>Monthly figures. If you bill annually, divide the annual price by 12 and use annual-to-monthly churn.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Paying customers today</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="customers" class="num" type="number" inputmode="numeric" min="0" step="10" value="120" aria-label="Paying customers"><span class="unit">accounts</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">ARPA</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="arpa" class="num" type="number" inputmode="numeric" min="0" step="5" value="99" aria-label="Average revenue per account"><span class="unit">USD / month</span></div></div>
+          <p class="note">Average revenue per account, monthly. Blended across plans, not the list price.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Gross margin</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="gm" class="num" type="number" inputmode="decimal" min="0" max="100" step="1" value="80" aria-label="Gross margin"><span class="unit">%</span></div></div>
+          <p class="note">Revenue minus hosting, third-party APIs and support. Pure software runs 75%–90%; infrastructure-heavy products 50%–70%.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Monthly churn</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="churn" class="num" type="number" inputmode="decimal" min="0.1" max="30" step="0.1" value="2" aria-label="Monthly churn"><span class="unit">%</span></div></div>
+          <p class="note">Share of accounts (or revenue) lost each month. 2% a month is 21.5% a year.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Monthly expansion</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="exp" class="num" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="2.2" aria-label="Monthly expansion"><span class="unit">%</span></div></div>
+          <p class="note">Extra revenue from existing accounts — seats, usage tiers, upsells.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">CAC</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cac" class="num" type="number" inputmode="numeric" min="0" step="50" value="900" aria-label="Customer acquisition cost"><span class="unit">USD</span></div></div>
+          <p class="note">All sales and marketing spend ÷ new customers won in the same period. Include salaries, tools and ad spend.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">New customers per month</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="newCust" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="New customers per month"><span class="unit">accounts</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">08</span><span class="txt">Target ARR</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="target" class="num" type="number" inputmode="numeric" min="0" step="100000" value="1000000" aria-label="Target ARR"><span class="unit">USD</span></div></div>
+          <p class="note">$1M ARR is the usual seed-to-Series-A line; $10M is the next.</p>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">LTV : CAC</div>
+            <div class="big"><span id="big">–</span><small>ratio</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">MRR / ARR today</span><span class="v" id="mrr">–</span></div>
+            <div class="rrow"><span class="l">Gross profit per account</span><span class="v" id="gp">–</span></div>
+            <div class="rrow"><span class="l">Lifetime value (gross profit)</span><span class="v" id="ltv">–</span></div>
+            <div class="rrow"><span class="l">CAC payback</span><span class="v" id="payback">–</span></div>
+            <div class="rrow"><span class="l">Monthly net revenue retention</span><span class="v" id="nrrM">–</span></div>
+            <div class="rrow"><span class="l">Annual net revenue retention</span><span class="v" id="nrrY">–</span></div>
+            <div class="rrow"><span class="l">Annual gross revenue retention</span><span class="v" id="grrY">–</span></div>
+            <div class="rrow"><span class="l">Quick ratio</span><span class="v" id="qr">–</span></div>
+            <div class="rrow strong"><span class="l">Months to target ARR</span><span class="v" id="months">–</span></div>
+            <div class="rrow"><span class="l">Net new MRR per month</span><span class="v" id="netNew">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Model, not a forecast.</b> Assumes constant churn, expansion and acquisition for the whole horizon, no seasonality, no price increases and no contraction separate from churn.
+  Real cohorts decay unevenly; the direction is usually right, the exact month is not.</p>
+
+  <section class="sec">
+    <h2>The four formulas</h2>
+    <ol class="steps">
+      <li><b>Gross profit per account = ARPA × gross margin.</b> $99 × 80% = $79.20. Everything downstream uses this number, never the $99.</li>
+      <li><b>LTV = gross profit per account ÷ monthly churn.</b> $79.20 ÷ 2% = $3,960. This is the sum of a geometric series: the expected lifetime is 1/churn = 50 months.</li>
+      <li><b>CAC payback = CAC ÷ gross profit per account.</b> $900 ÷ $79.20 = 11.4 months. This is the cash question: how long until the customer has repaid what it cost to get them.</li>
+      <li><b>Retention = 1 − churn + expansion.</b> 1 − 2% + 2.2% = 100.2% a month, or +2.4% a year net; gross of expansion it is −21.5% a year.</li>
+    </ol>
+
+    <h3>What churn does to everything else</h3>
+    <div class="tw"><table>
+      <caption>$99 ARPA, 80% margin, $900 CAC, 2.2% monthly expansion, 20 new accounts a month</caption>
+      <thead><tr><th class="num">Monthly churn</th><th class="num">LTV</th><th class="num">LTV : CAC</th><th class="num">Annual NRR</th><th class="num">Months to $1M ARR</th></tr></thead>
+      <tbody>
+        <tr><td class="num">1.0%</td><td class="num">$7,920</td><td class="num">8.8×</td><td class="num">+15.4%</td><td class="num">29</td></tr>
+        <tr class="hi"><td class="num">2.0%</td><td class="num">$3,960</td><td class="num">4.4×</td><td class="num">+2.4%</td><td class="num">35</td></tr>
+        <tr><td class="num">3.0%</td><td class="num">$2,640</td><td class="num">2.9×</td><td class="num">−9.2%</td><td class="num">45</td></tr>
+        <tr><td class="num">5.0%</td><td class="num">$1,584</td><td class="num">1.8×</td><td class="num">−28.9%</td><td class="num">never</td></tr>
+      </tbody>
+    </table></div>
+    <p>Halving churn doubles LTV and does not change CAC, which is why retention work is usually the cheapest growth lever available.
+    At 5% monthly churn the business cannot reach $1M ARR at any point with this acquisition rate — new sales are replacing a leaking bucket.</p>
+
+    <h3>Benchmarks worth holding yourself to</h3>
+    <div class="tw"><table class="narrow">
+      <thead><tr><th>Metric</th><th class="num">Weak</th><th class="num">Healthy</th><th class="num">Strong</th></tr></thead>
+      <tbody>
+        <tr><td>LTV : CAC</td><td class="num">&lt; 3×</td><td class="num">3–5×</td><td class="num">&gt; 5×</td></tr>
+        <tr><td>CAC payback (SMB)</td><td class="num">&gt; 18 mo</td><td class="num">12–18 mo</td><td class="num">&lt; 12 mo</td></tr>
+        <tr><td>CAC payback (enterprise)</td><td class="num">&gt; 30 mo</td><td class="num">18–30 mo</td><td class="num">&lt; 18 mo</td></tr>
+        <tr><td>Annual NRR</td><td class="num">&lt; 90%</td><td class="num">95–105%</td><td class="num">&gt; 110%</td></tr>
+        <tr><td>Annual GRR</td><td class="num">&lt; 80%</td><td class="num">85–90%</td><td class="num">&gt; 92%</td></tr>
+        <tr><td>Quick ratio</td><td class="num">&lt; 2</td><td class="num">2–4</td><td class="num">&gt; 4</td></tr>
+      </tbody>
+    </table></div>
+    <p class="footnote">Quick ratio = (new MRR + expansion MRR) ÷ (churned MRR + contraction MRR). It measures whether growth is outpacing the leak at the same time,
+    which LTV:CAC alone cannot show.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>Reading a very high LTV:CAC</h3>
+        <p>An 8× ratio is not automatically good news. It often means sales and marketing are underfunded and growth is slower than the market allows,
+        or that the LTV calculation ignores support cost and the true margin is lower. Healthy companies usually sit between 3× and 5×.</p></div>
+      <div class="card warn"><h3>When payback is the binding constraint</h3>
+        <p>A 20-month payback with a 2% monthly churn means a customer barely repays acquisition cost before leaving. Fix retention before increasing ad spend:
+        buying more of a unit that does not pay back simply accelerates the cash burn.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>What is a good LTV to CAC ratio?</summary><div class="a"><p>3:1 is the floor most investors use; 3–5:1 is healthy. Above 5:1 the usual question is why the company is not spending more on acquisition.
+    Below 3:1, either CAC is too high or the customer does not stay long enough to repay it.</p></div></details>
+    <details class="faq"><summary>Should I use revenue or gross profit in LTV?</summary><div class="a"><p>Gross profit. A business with 60% gross margin and a 3:1 revenue-based LTV actually has a 1.8:1 profit-based ratio — worse than the floor.
+    The cost of serving the customer is as real as the cost of acquiring them.</p></div></details>
+    <details class="faq"><summary>What counts in CAC?</summary><div class="a"><p>Everything spent to win a customer: ad spend, sales salaries and commissions, marketing tools, agencies, and the content team.
+    It does not include onboarding or support after the sale, which belong in gross margin. Mixing the two makes both numbers wrong.</p></div></details>
+    <details class="faq"><summary>Why does monthly churn of 2% look so much worse annually?</summary><div class="a"><p>Because churn compounds: (1 − 0.02)<sup>12</sup> = 0.785, so you keep 78.5% of the base after a year — a 21.5% annual loss.
+    It is also why 2% monthly churn with 2.2% expansion produces only +2.4% annual net retention.</p></div></details>
+    <details class="faq"><summary>What is a good months-to-ARR target?</summary><div class="a"><p>As a planning rule, ARR doubles roughly every 12–18 months for a healthy early-stage SaaS. The calculator shows the arithmetic implied by your
+    current acquisition rate and churn; if the answer is more than 30 months, the constraint is usually retention or pricing, not traffic.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="llc-vs-scorp-tax-savings.html">LLC vs S-corp<span>What the profit actually keeps</span></a>
+      <a href="freelance-quarterly-tax-calculator.html">Quarterly taxes<span>Self-employment tax on the profit</span></a>
+      <a href="emergency-fund-runway-calculator.html">Runway<span>Personal version of burn</span></a>
+      <a href="remote-salary-purchasing-power.html">Hiring by location<span>What a remote salary buys</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>Standard SaaS definitions — LTV as gross profit ÷ churn, CAC payback as CAC ÷ monthly gross profit, quick ratio as (new + expansion) ÷ (churn + contraction)</li>
+      <li>Benchmark ranges compiled from publicly published SaaS benchmarking surveys (Bessemer, OpenView, SaaS Capital) and are indicative, not a standard</li>
+      <li>Growth path simulated monthly: MRR<sub>t+1</sub> = MRR<sub>t</sub> × (1 − churn + expansion) + new customers × ARPA</li>
+    </ul>
+    <p>Compiled December 10, 2026. Benchmarks vary by segment and deal size; treat them as a conversation starter with your own cohort data.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+function calc() {
+  var customers = Math.max(0, N('customers'));
+  var arpa = Math.max(0, N('arpa'));
+  var gm = clamp(N('gm'), 0, 100) / 100;
+  var churn = clamp(N('churn'), 0.1, 30) / 100;
+  var exp = clamp(N('exp'), 0, 20) / 100;
+  var cac = Math.max(0, N('cac'));
+  var newCust = Math.max(0, N('newCust'));
+  var target = Math.max(0, N('target'));
+
+  var mrr = customers * arpa;
+  var gp = arpa * gm;
+  var ltv = gp / churn;
+  var payback = gp > 0 ? cac / gp : 0;
+  var ratio = cac > 0 ? ltv / cac : 0;
+  var nrrM = (1 - churn + exp) * 100;
+  var nrrY = (Math.pow(1 - churn + exp, 12) - 1) * 100;
+  var grrY = (Math.pow(1 - churn, 12) - 1) * 100;
+
+  var newMRR = newCust * arpa;
+  var expMRR = mrr * exp;
+  var churnMRR = mrr * churn;
+  var qr = churnMRR > 0 ? (newMRR + expMRR) / churnMRR : 0;
+
+  /* simulate to the target ARR */
+  var m = 0, cur = mrr, cap = 600;
+  while (cur < target / 12 && m < cap) {
+    cur = cur * (1 - churn + exp) + newMRR;
+    m += 1;
+  }
+
+  T('big', ratio > 0 ? ratio.toFixed(1) : '—');
+  T('sub', ltv > 0 ? 'LTV ' + usd(ltv) + ' vs CAC ' + usd(cac) : 'enter figures');
+  T('mrr', usd(mrr) + ' / ' + usd(mrr * 12));
+  T('gp', usd(gp));
+  T('ltv', usd(ltv) + ' (' + (churn > 0 ? (1 / churn).toFixed(0) : '—') + ' months average life)');
+  T('payback', payback > 0 ? payback.toFixed(1) + ' months' : '—');
+  T('nrrM', pct(nrrM, 1));
+  T('nrrY', (nrrY >= 0 ? '+' : '') + pct(nrrY, 1));
+  T('grrY', pct(grrY, 1));
+  T('qr', qr.toFixed(1));
+  T('netNew', usd(newMRR + expMRR - churnMRR));
+  T('months', m >= cap ? 'over 50 years at this rate' : m + ' months');
+
+  var msg;
+  if (ratio >= 3 && payback <= 18) {
+    msg = 'Unit economics hold: ' + ratio.toFixed(1) + ':1 and ' + payback.toFixed(1) + '-month payback. Growth spending should be safe if cash allows.';
+  } else if (ratio < 3) {
+    msg = 'LTV:CAC of ' + ratio.toFixed(1) + ' is below the 3:1 floor — either cut CAC or fix churn before spending more on acquisition.';
+  } else {
+    msg = 'Healthy LTV:CAC but slow payback (' + payback.toFixed(1) + ' months). Expect cash to be tight while growing.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

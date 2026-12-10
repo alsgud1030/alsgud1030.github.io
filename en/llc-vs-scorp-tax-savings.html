@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>LLC vs S-Corp Tax Savings Calculator (2027 Federal)</title>
+<meta name="description" content="Compare a single-member LLC taxed as a sole proprietor with an S-corp election: 15.3% self-employment tax versus payroll on a reasonable salary, plus the QBI deduction the election costs you.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/llc-vs-scorp-tax-savings.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="LLC vs S-Corp Tax Savings Calculator">
+<meta property="og:description" content="The payroll-tax saving against the QBI deduction you give up — and the profit level where the election starts to pay.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/llc-vs-scorp-tax-savings.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"LLC vs S-corp","item":"https://alsgud1030.github.io/en/llc-vs-scorp-tax-savings.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"At what profit level does an S-corp election start to save money?","acceptedAnswer":{"@type":"Answer","text":"In 2027, with a reasonable salary of about half the profit and $1,500 of payroll administration, the election roughly breaks even between $120,000 and $180,000 of net profit. Above $200,000 it becomes clearly positive for a single filer, largely because the QBI deduction for a business with no W-2 wages is capped at zero above the phase-in threshold."}},
+{"@type":"Question","name":"How much salary must an S-corp owner take?","acceptedAnswer":{"@type":"Answer","text":"Reasonable compensation: what you would pay someone else to do the same job in your market. There is no percentage rule. Taking a token salary to maximise distributions is the single most common audit trigger for S-corp owners and can cost more in back payroll tax and penalties than the election saves."}},
+{"@type":"Question","name":"Does an S-corp election remove self-employment tax?","acceptedAnswer":{"@type":"Answer","text":"Only on the part of profit not paid as wages. The salary portion still carries the full 15.3% (12.4% Social Security up to the 2027 wage base of $192,300, plus 2.9% Medicare), split between you and the company. Distributions above a reasonable salary escape payroll tax entirely."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html" aria-current="page">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">LLC vs S-corp</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 federal</span><i></i><span>Entity choice</span><i></i><span>Self-employment tax</span></div>
+    <h1>The election saves<br>15.3% on <em>part</em> of the profit.</h1>
+    <p class="lede">A single-member LLC pays self-employment tax on everything it earns. Elect S-corp status and only the salary you pay yourself carries payroll tax —
+    but that salary also disappears from your QBI deduction, which is worth real money above the 24% bracket. This tool prices both effects together.</p>
+    <div class="tagrow"><span class="tag">15.3% vs 0%</span><span class="tag blue">QBI wage limit</span><span class="tag">Reasonable salary</span><span class="tag gray">Federal only</span></div>
+  </section>
+
+  <section class="notice"><b>The election is not free.</b> Payroll service, an extra 1120-S return, state franchise fees, unemployment insurance and workers' comp
+    all arrive with it, and the IRS expects a defensible salary. Below roughly $150,000 of profit those costs usually cancel the saving.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Sole proprietor vs S-corp, same profit</h2>
+        <p>Annual figures, federal tax only. Add your state's own treatment separately.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Filing status</span></div>
+          <div class="chips" data-group="status">
+            <button class="chip" data-v="single" aria-pressed="true">Single</button>
+            <button class="chip" data-v="mfj">Married, joint</button>
+            <button class="chip" data-v="hoh">Head of household</button>
+          </div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Net business profit</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="profit" class="num" type="number" inputmode="numeric" min="0" step="5000" value="180000" aria-label="Net business profit"><span class="unit">USD</span></div></div>
+          <p class="note">Before any salary and after business expenses — the same number in both columns.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Reasonable salary under S-corp</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="salary" class="num" type="number" inputmode="numeric" min="0" step="5000" value="100000" aria-label="Reasonable salary"><span class="unit">USD</span></div></div>
+          <p class="note">What you would pay an outsider to do your job. The lower you push it, the more the model saves — and the more audit risk you carry.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Payroll and compliance cost</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="admin" class="num" type="number" inputmode="numeric" min="0" step="250" value="1500" aria-label="Payroll and compliance cost"><span class="unit">USD / year</span></div></div>
+          <p class="note">Payroll provider, 1120-S preparation, registered agent, state annual report. $1,000–$3,000 is the usual range.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Other W-2 wages</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="other" class="num" type="number" inputmode="numeric" min="0" step="5000" value="0" aria-label="Other W-2 wages"><span class="unit">USD</span></div></div>
+          <p class="note">A second job reduces the Social Security room left under the $192,300 wage base.</p>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Annual saving</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">LLC: self-employment tax</span><span class="v" id="se">–</span></div>
+            <div class="rrow"><span class="l">LLC: income tax</span><span class="v" id="it1">–</span></div>
+            <div class="rrow"><span class="l">LLC: total</span><span class="v" id="tot1">–</span></div>
+            <div class="rrow"><span class="l">S-corp: employer payroll tax</span><span class="v" id="er">–</span></div>
+            <div class="rrow"><span class="l">S-corp: employee payroll tax</span><span class="v" id="ee">–</span></div>
+            <div class="rrow"><span class="l">S-corp: income tax</span><span class="v" id="it2">–</span></div>
+            <div class="rrow"><span class="l">S-corp: admin cost</span><span class="v" id="adm">–</span></div>
+            <div class="rrow"><span class="l">S-corp: total</span><span class="v" id="tot2">–</span></div>
+            <div class="rrow strong"><span class="l">Difference</span><span class="v" id="diff">–</span></div>
+            <div class="rrow"><span class="l">Distributions free of payroll tax</span><span class="v" id="dist">–</span></div>
+            <div class="rrow"><span class="l">QBI deduction, LLC vs S-corp</span><span class="v" id="qbi">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Federal estimate only.</b> Assumes a single-owner business, the standard deduction, no other income, and no itemised deductions.
+  The QBI deduction uses the 20% calculation with a linear phase-in of the W-2 wage limit; specified service businesses lose the deduction entirely above the threshold,
+  which usually makes the S-corp look better than shown here. State tax, self-employment health insurance and retirement contributions are excluded.</p>
+
+  <section class="sec">
+    <h2>What actually changes</h2>
+    <p class="sub">Two taxes move in opposite directions — that is the whole decision.</p>
+    <ol class="steps">
+      <li><b>Self-employment tax stops applying to the whole profit.</b> As a sole prop you pay 15.3% on 92.35% of profit. As an S-corp you pay the same 15.3% only on the salary, plus 2.9% Medicare on everything.</li>
+      <li><b>QBI shrinks by the salary.</b> The 20% deduction is computed on business income after wages. Every dollar of salary moves from QBI to W-2 — and above the §199A threshold the sole prop's deduction is capped by W-2 wages it does not have.</li>
+      <li><b>Admin costs arrive.</b> Payroll filings, a separate 1120-S, state fees and often a higher accounting bill. Budget $1,500–$3,000 a year.</li>
+      <li><b>Compliance risk arrives too.</b> Reasonable compensation is a judgement the IRS can challenge; underpaying yourself to maximise distributions is the classic audit finding.</li>
+    </ol>
+
+    <h3>Where the line falls</h3>
+    <div class="tw"><table>
+      <caption>Single filer, 2027 law, salary set at a defensible level near half of profit, $1,500 of admin cost</caption>
+      <thead><tr><th class="num">Net profit</th><th class="num">Salary</th><th class="num">LLC total tax</th><th class="num">S-corp total tax</th><th class="num">Saving</th></tr></thead>
+      <tbody>
+        <tr><td class="num">$70,000</td><td class="num">$65,000</td><td class="num">$13,888</td><td class="num">$17,000</td><td class="num">−$3,112</td></tr>
+        <tr><td class="num">$120,000</td><td class="num">$80,000</td><td class="num">$27,473</td><td class="num">$28,192</td><td class="num">−$720</td></tr>
+        <tr class="hi"><td class="num">$180,000</td><td class="num">$100,000</td><td class="num">$45,927</td><td class="num">$43,066</td><td class="num">+$2,860</td></tr>
+        <tr><td class="num">$250,000</td><td class="num">$120,000</td><td class="num">$67,950</td><td class="num">$60,232</td><td class="num">+$7,718</td></tr>
+        <tr><td class="num">$400,000</td><td class="num">$160,000</td><td class="num">$130,457</td><td class="num">$107,699</td><td class="num">+$22,757</td></tr>
+        <tr><td class="num">$600,000</td><td class="num">$220,000</td><td class="num">$204,876</td><td class="num">$175,794</td><td class="num">+$29,082</td></tr>
+      </tbody>
+    </table></div>
+    <p>The shape is not a straight line, and the reason is the QBI wage limit. Up to about $180,000 the salary costs you more deduction than the payroll tax saves.
+    Between $200,000 and $250,000 the sole prop's 20% deduction starts phasing into the W-2 cap — and a business with no employees has no W-2 wages to count —
+    so the S-corp pulls ahead quickly. Above that, the gap widens until the Social Security wage base runs out.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>Reasonable compensation, concretely</h3>
+        <p>Look at what a manager doing your job earns in your market, then adjust for your hours, skills and revenue responsibility. A consultant billing
+        $300,000 often justifies $120,000–$150,000; a solo cleaner with $90,000 of revenue may justify nearly all of it, which is why the election rarely fits
+        labour-heavy businesses.</p></div>
+      <div class="card warn"><h3>Hidden costs beyond the calculator</h3>
+        <p>California's $800 minimum franchise tax, New York's MTA surcharge, state unemployment insurance, workers' comp, a business bank account
+        and the extra return all land regardless of profit. In a loss year the S-corp still files, still pays the minimums, and still needs payroll run for the owner.</p></div>
+    </div>
+
+    <h3>Making the election</h3>
+    <p>File Form 2553 within two months and 15 days of the start of the tax year you want it to apply — March 15 for a calendar-year company that wants it this year.
+    A late election is possible with reasonable cause. Once made, the election continues until revoked, and undoing it mid-year is difficult.
+    Run the numbers for two or three profit scenarios, not just the best year, and keep the salary defensible in the worst one.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>At what profit level does an S-corp start to pay?</summary><div class="a"><p>With a defensible salary and $1,500 of admin, roughly $150,000–$200,000 of net profit for a single filer in 2027.
+    Below $120,000 the election usually loses money once admin costs are counted. The break-even moves up for a married couple with a wider 24% bracket.</p></div></details>
+    <details class="faq"><summary>How much salary must I take?</summary><div class="a"><p>"Reasonable" is not a percentage. It is what the market would pay someone else for the same work.
+    The IRS has successfully argued that a $24,000 salary on $200,000 of distributions was unreasonable. Payroll tax on a realistic salary is the price of the election.</p></div></details>
+    <details class="faq"><summary>Does the S-corp still pay self-employment tax?</summary><div class="a"><p>No — an S-corp shareholder is not self-employed for FICA purposes. Instead the company withholds and pays FICA on the salary, and the shareholder
+    reports the distributions on a K-1 with no payroll tax. That is exactly the benefit, and exactly why the salary must be defensible.</p></div></details>
+    <details class="faq"><summary>Can I switch back if it does not work?</summary><div class="a"><p>You can revoke with shareholder consent, but you generally cannot re-elect for five years. That makes the first decision consequential:
+    model a bad year as well as a good one before filing Form 2553.</p></div></details>
+    <details class="faq"><summary>Does this work for a multi-member LLC?</summary><div class="a"><p>Multi-member LLCs taxed as partnerships can elect S-corp status too, but partnership rules (guaranteed payments, self-employment tax on distributive shares)
+    change the arithmetic. The same logic applies — payroll tax on reasonable compensation versus the QBI reduction — with more moving parts.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="freelance-quarterly-tax-calculator.html">Quarterly taxes<span>What the LLC pays each quarter</span></a>
+      <a href="us-capital-gains-tax-2027.html">Capital gains<span>When you sell the business</span></a>
+      <a href="401k-roth-ira-calculator.html">Retirement accounts<span>Solo 401(k) on the salary</span></a>
+      <a href="saas-unit-economics-calculator.html">Unit economics<span>Is the profit repeatable</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>IRC §1401–§1402 — self-employment tax, 92.35% of net earnings, 15.3% combined rate</li>
+      <li>IRC §199A — 20% QBI deduction; 2027 threshold $208,325 single / $416,650 joint with a $75,000 / $150,000 phase-in range</li>
+      <li>SSA — 2027 Social Security wage base $192,300; IRS Rev. Proc. 2026-35 — 2027 brackets and standard deduction</li>
+      <li>IRS Form 2553 instructions — election deadline two months and 15 days into the tax year</li>
+      <li>IRS reasonable compensation guidance and Tax Court cases (e.g., Watson v. Commissioner) on owner salary</li>
+    </ul>
+    <p>Compiled December 10, 2026. Federal only; state treatment of S-corps (franchise tax, composite returns, PTE elections) can change the answer materially.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+var getStatus = group('status', function () { calc(); });
+
+function calc() {
+  var st = getStatus() || 'single';
+  var profit = Math.max(0, N('profit'));
+  var salary = clamp(N('salary'), 0, profit || 0);
+  var admin = Math.max(0, N('admin'));
+  var other = Math.max(0, N('other'));
+  var std = STD27[st], br = BR27[st];
+
+  /* --- sole proprietor / single-member LLC --- */
+  var seBase = profit * 0.9235;
+  var ssRoom = Math.max(0, SSWB27 - other);
+  var se = Math.min(seBase, ssRoom) * 0.124 + seBase * 0.029
+         + Math.max(0, seBase - Math.max(0, NIIT[st] - other)) * 0.009;
+  var half = se / 2;
+  var tb1 = Math.max(0, profit - half);
+  var q1 = qbiDeduction(tb1, 0, tb1, st);          /* no W-2 wages of its own */
+  var it1 = taxB(Math.max(0, tb1 - std - q1), br);
+  var tot1 = it1 + se;
+
+  /* --- S-corp --- */
+  var er = Math.min(salary, Math.max(0, SSWB27 - other)) * 0.062 + salary * 0.0145;
+  var ee = er;
+  var payroll = er + ee;
+  var dist = Math.max(0, profit - salary - er);
+  var tb2 = salary + dist;
+  var q2 = qbiDeduction(dist, salary, tb2, st);
+  var it2 = taxB(Math.max(0, tb2 - std - q2), br);
+  var tot2 = it2 + payroll + admin;
+  var diff = tot1 - tot2;
+
+  T('big', (diff >= 0 ? '+' : '−') + usd(Math.abs(diff)));
+  T('bigk', diff >= 0 ? 'S-corp saves per year' : 'S-corp costs more per year');
+  T('sub', 'on ' + usd(profit) + ' of profit with a ' + usd(salary) + ' salary');
+  T('se', usd(se));
+  T('it1', usd(it1));
+  T('tot1', usd(tot1));
+  T('er', usd(er));
+  T('ee', usd(ee));
+  T('it2', usd(it2));
+  T('adm', usd(admin));
+  T('tot2', usd(tot2));
+  T('diff', (diff >= 0 ? '+' : '−') + usd(Math.abs(diff)));
+  T('dist', usd(dist));
+  T('qbi', usd(q1) + ' vs ' + usd(q2));
+
+  var msg;
+  if (diff > 500) {
+    msg = 'The election is worth ' + usd(diff) + ' before state fees — about ' + usd(diff / 12) + ' a month. Keep the salary defensible and the profit repeatable.';
+  } else if (diff > -500) {
+    msg = 'Roughly a wash: the payroll-tax saving and the lost QBI deduction cancel out. Admin cost and audit risk argue for staying an LLC.';
+  } else {
+    msg = 'Staying an LLC is cheaper by ' + usd(-diff) + '. Raise the profit or lower the salary (carefully) before electing.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

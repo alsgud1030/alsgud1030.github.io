@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Emergency Fund &amp; Runway Calculator — How Many Months Can You Cover?</title>
+<meta name="description" content="Add up real monthly essentials, compare them with cash on hand, and see how many months of runway you have, how big the gap is, and how long it takes to close at your savings rate.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/emergency-fund-runway-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Emergency Fund &amp; Runway Calculator">
+<meta property="og:description" content="Months of essentials covered, the gap to your target, and how many months of saving it takes.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/emergency-fund-runway-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Emergency fund & runway","item":"https://alsgud1030.github.io/en/emergency-fund-runway-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How many months of expenses should an emergency fund hold?","acceptedAnswer":{"@type":"Answer","text":"Three to six months of essential expenses is the standard for a stable salaried job. Nine to twelve months fits freelance, commission and single-income households. Business owners and anyone with variable income should target twelve or more. The number that matters is essential spending, not take-home pay."}},
+{"@type":"Question","name":"Where should the emergency fund be kept?","acceptedAnswer":{"@type":"Answer","text":"Somewhere safe, liquid and separate from your checking account: a high-yield savings account, a money market fund, or a short Treasury bill ladder. It should be reachable in one or two business days without selling an investment at a loss or paying a penalty."}},
+{"@type":"Question","name":"Should I build an emergency fund before contributing to a 401(k)?","acceptedAnswer":{"@type":"Answer","text":"Take the full employer match first — it is an immediate return no savings account can match. Then build one month of expenses, then capture the rest of the match while completing the fund. A credit card as an emergency plan costs 20% or more a year."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Emergency fund &amp; runway</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>Cash buffer</span><i></i><span>Runway</span><i></i><span>Months covered</span></div>
+    <h1>Months, not<br>a <em>round number</em>.</h1>
+    <p class="lede">"Six months of expenses" means nothing until you know which expenses. Add the bills that would survive a lost job —
+    housing, food, transport, insurance, minimum debt payments — and divide your cash by that. The answer is how long you actually have.</p>
+    <div class="tagrow"><span class="tag">Essential spending only</span><span class="tag blue">Months of runway</span><span class="tag">Gap to target</span></div>
+  </section>
+
+  <section class="notice"><b>Essential means essential.</b> In a job loss, subscriptions, dining out and travel are the first things to go.
+    Build the base case from bills you cannot cancel in a month, then note that most households can also cut 15%–25% further if the gap lasts.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>What your cash actually covers</h2>
+        <p>Monthly figures. Round up rather than down — an emergency fund measured optimistically is not a fund.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Cash you can reach this week</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cash" class="num" type="number" inputmode="numeric" min="0" step="500" value="18000" aria-label="Cash savings"><span class="unit">USD</span></div></div>
+          <p class="note">Savings and money market accounts, not retirement accounts, home equity or a credit card limit.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Housing</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="housing" class="num" type="number" inputmode="numeric" min="0" step="50" value="1800" aria-label="Housing cost"><span class="unit">USD / month</span></div></div>
+          <p class="note">Rent or mortgage principal, interest, taxes and insurance. Include HOA dues.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Food and household</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="food" class="num" type="number" inputmode="numeric" min="0" step="25" value="700" aria-label="Food and household"><span class="unit">USD / month</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Transport</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="transport" class="num" type="number" inputmode="numeric" min="0" step="25" value="400" aria-label="Transport"><span class="unit">USD / month</span></div></div>
+          <p class="note">Car payment, insurance, fuel, transit. A paid-off car still needs insurance and fuel.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Insurance and medical</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="insurance" class="num" type="number" inputmode="numeric" min="0" step="25" value="350" aria-label="Insurance and medical"><span class="unit">USD / month</span></div></div>
+          <p class="note">Health premiums are the bill that most often survives a job loss, sometimes at a higher COBRA price.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Minimum debt payments</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="debt" class="num" type="number" inputmode="numeric" min="0" step="25" value="300" aria-label="Minimum debt payments"><span class="unit">USD / month</span></div></div>
+          <p class="note">Student loans, car loans, credit card minimums. Miss these and the cost compounds.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Everything else essential</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="other" class="num" type="number" inputmode="numeric" min="0" step="25" value="250" aria-label="Other essentials"><span class="unit">USD / month</span></div></div>
+          <p class="note">Utilities, phone, childcare, pet food, prescriptions.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">08</span><span class="txt">Take-home pay</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="income" class="num" type="number" inputmode="numeric" min="0" step="100" value="6200" aria-label="Monthly take-home pay"><span class="unit">USD / month</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">09</span><span class="txt">You can save each month</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="capacity" class="num" type="number" inputmode="numeric" min="0" step="50" value="500" aria-label="Monthly savings capacity"><span class="unit">USD / month</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">10</span><span class="txt">Target</span></div>
+          <div class="chips" data-group="target">
+            <button class="chip" data-v="3">3 months</button>
+            <button class="chip" data-v="6" aria-pressed="true">6 months</button>
+            <button class="chip" data-v="9">9 months</button>
+            <button class="chip" data-v="12">12 months</button>
+          </div>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Runway</div>
+            <div class="big"><span id="big">–</span><small>months</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">Essential spending per month</span><span class="v" id="ess">–</span></div>
+            <div class="rrow"><span class="l">Share of take-home pay</span><span class="v" id="share">–</span></div>
+            <div class="rrow"><span class="l">Target fund</span><span class="v" id="target">–</span></div>
+            <div class="rrow"><span class="l">Gap to target</span><span class="v" id="gap">–</span></div>
+            <div class="rrow"><span class="l">Months to close the gap</span><span class="v" id="fill">–</span></div>
+            <div class="rrow"><span class="l">Bare-bones runway (20% cut)</span><span class="v" id="bare">–</span></div>
+            <div class="rrow strong"><span class="l">Status</span><span class="v" id="status">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Planning estimate.</b> Cash is assumed to earn nothing and expenses to stay flat. In a real job loss, health insurance and some bills rise
+  while others fall; unemployment insurance may replace part of the income. Treat the result as an order of magnitude, not a promise.</p>
+
+  <section class="sec">
+    <h2>How the number is built</h2>
+    <ol class="steps">
+      <li><b>Add the bills that cannot stop.</b> Housing, food, transport, insurance, minimum debt, utilities. Not your current spending — your minimum viable spending.</li>
+      <li><b>Divide cash by that total.</b> $18,000 ÷ $3,800 = 4.7 months. That is the honest answer to "how long could I last".</li>
+      <li><b>Pick a target from your income type,</b> not from a meme. Stable salaried job: 3–6 months. Single income, commissioned or freelance: 9–12. Business owner with payroll: 12+.</li>
+      <li><b>Close the gap deliberately.</b> Gap ÷ monthly savings = months to finish. If that number is longer than you like, the lever is either the savings rate or the essential total.</li>
+    </ol>
+
+    <h3>Typical targets by situation</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Situation</th><th class="num">Months of essentials</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Two incomes, stable salaried jobs</td><td class="num">3</td><td>One job loss usually leaves the other income intact.</td></tr>
+        <tr class="hi"><td>Single income, salaried</td><td class="num">6</td><td>The whole household depends on one employer.</td></tr>
+        <tr><td>Freelance, commission or contract</td><td class="num">9–12</td><td>Income gaps are normal, not emergencies.</td></tr>
+        <tr><td>Business owner with employees</td><td class="num">12+</td><td>Personal and business cash needs can collide.</td></tr>
+        <tr><td>Approaching retirement</td><td class="num">12–24</td><td>Sequence risk: selling investments in a downturn is expensive.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>What saving $500 a month actually does</h3>
+    <div class="tw"><table class="narrow">
+      <caption>Starting from $18,000 with $3,800 of essentials</caption>
+      <thead><tr><th class="num">Monthly saving</th><th class="num">Months to 6-month fund</th><th class="num">Months to 12-month fund</th></tr></thead>
+      <tbody>
+        <tr><td class="num">$250</td><td class="num">19.2</td><td class="num">110.4</td></tr>
+        <tr class="hi"><td class="num">$500</td><td class="num">9.6</td><td class="num">55.2</td></tr>
+        <tr><td class="num">$1,000</td><td class="num">4.8</td><td class="num">27.6</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="grid2">
+      <div class="card"><h3>Where to keep it</h3>
+        <p>High-yield savings, a Treasury money market fund, or a 4/8/13-week T-bill ladder that always has a rung maturing within a month.
+        In December 2026 the best savings accounts pay about 4.0%–4.4% and six-month bills yield 4.54%, so the fund does not have to sit idle.
+        Keep it at a different bank from your checking account to add one deliberate step before spending it.</p></div>
+      <div class="card warn"><h3>What is not an emergency fund</h3>
+        <p>Retirement accounts (penalties and a bad market), home equity (a loan application takes weeks), credit card limits (they get cut in exactly the
+        situation you are insuring against), and a brokerage account you would have to sell at a loss. These are options, not reserves.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>How many months should I aim for?</summary><div class="a"><p>Three to six months of essential spending for a stable salaried job, nine to twelve for freelance or single-income households,
+    twelve or more for business owners. The correct number is the one that lets you avoid a credit card when the income stops.</p></div></details>
+    <details class="faq"><summary>Should I use gross or take-home pay?</summary><div class="a"><p>Neither — use essential <em>spending</em>. A $9,000 gross salary with $3,800 of essentials needs a much smaller fund than
+    "six months of income" implies, and that difference is often the gap between a plan you can follow and one you cannot.</p></div></details>
+    <details class="faq"><summary>Emergency fund or debt payoff first?</summary><div class="a"><p>Build one month of expenses, then attack anything above roughly 10% interest, then finish the fund. Below 10%, split the money —
+    a guaranteed 7% return from prepaying a loan and a 4% liquid buffer are both useful, in different ways.</p></div></details>
+    <details class="faq"><summary>How do I rebuild after using it?</summary><div class="a"><p>Automate a transfer on payday and treat it as a bill until the target is met. Rebuild the fund before increasing discretionary spending —
+    a second job loss in the same year is more common than people expect.</p></div></details>
+    <details class="faq"><summary>Does unemployment insurance count?</summary><div class="a"><p>It helps, but eligibility is narrow, amounts are capped and payments start after a waiting period. Count it as a partial offset in the month-by-month
+    plan, not as part of the fund itself.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="high-yield-savings-vs-tbill.html">HYSA vs T-bill<span>Where the fund should earn</span></a>
+      <a href="freelance-quarterly-tax-calculator.html">Quarterly taxes<span>Lumpy income needs a bigger buffer</span></a>
+      <a href="home-equity-heloc-calculator.html">HELOC calculator<span>The costly version of a buffer</span></a>
+      <a href="401k-roth-ira-calculator.html">Retirement accounts<span>Order of contributions</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>CFPB — emergency savings guidance and the 3–6 month convention for stable income</li>
+      <li>Federal Reserve Survey of Consumer Finances — share of households without three months of liquid savings</li>
+      <li>FDIC deposit insurance limits ($250,000 per depositor, per institution, per ownership category) and Treasury bill auction data, December 2026</li>
+    </ul>
+    <p>Compiled December 10, 2026. Expenses and cash are user inputs; nothing about your finances is stored or transmitted.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+var getTarget = group('target', function () { calc(); });
+
+function calc() {
+  var cash = Math.max(0, N('cash'));
+  var housing = Math.max(0, N('housing'));
+  var food = Math.max(0, N('food'));
+  var transport = Math.max(0, N('transport'));
+  var insurance = Math.max(0, N('insurance'));
+  var debt = Math.max(0, N('debt'));
+  var other = Math.max(0, N('other'));
+  var income = Math.max(0, N('income'));
+  var capacity = Math.max(0, N('capacity'));
+  var target = parseFloat(getTarget() || '6') || 6;
+
+  var ess = housing + food + transport + insurance + debt + other;
+  var months = ess > 0 ? cash / ess : 0;
+  var targetAmt = ess * target;
+  var gap = Math.max(0, targetAmt - cash);
+  var fill = gap > 0 ? (capacity > 0 ? gap / capacity : Infinity) : 0;
+  var bare = ess * 0.8;
+  var bareMonths = bare > 0 ? cash / bare : 0;
+  var share = income > 0 ? ess / income * 100 : 0;
+
+  var status;
+  if (months >= target) status = 'At target';
+  else if (months >= target * 0.66) status = 'Close';
+  else if (months >= 2) status = 'Underfunded';
+  else status = 'At risk';
+
+  T('big', months.toFixed(1));
+  T('sub', usd(cash) + ' against ' + usd(ess) + ' a month');
+  T('ess', usd(ess));
+  T('share', income > 0 ? pct(share, 0) + ' of take-home' : '—');
+  T('target', usd(targetAmt) + ' (' + target + ' months)');
+  T('gap', gap > 0 ? usd(gap) : usd(0));
+  T('fill', gap <= 0 ? 'done' : (isFinite(fill) ? fill.toFixed(1) + ' months' : 'no savings capacity'));
+  T('bare', bareMonths.toFixed(1) + ' months at ' + usd(bare) + '/mo');
+  T('status', status);
+
+  var msg;
+  if (ess <= 0) {
+    msg = 'Enter your monthly essentials to see the runway.';
+  } else if (months >= target) {
+    msg = 'You cover ' + months.toFixed(1) + ' months — the fund is doing its job. Keep it in something liquid that still earns interest.';
+  } else if (fill === Infinity) {
+    msg = 'Gap of ' + usd(gap) + ' with no monthly saving assigned. Even ' + usd(200) + ' a month closes it in ' + Math.ceil(gap / 200) + ' months.';
+  } else {
+    msg = 'Gap of ' + usd(gap) + '. At ' + usd(capacity) + ' a month you reach the ' + target + '-month target in ' + fill.toFixed(1) + ' months.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

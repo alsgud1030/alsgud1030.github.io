@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>High-Yield Savings vs T-Bill: After-Tax Yield Calculator</title>
+<meta name="description" content="Compare a savings account APY with a Treasury bill yield after federal and state tax. T-bills skip state tax, which is worth 0.3 to 0.8 points in most states — see the break-even savings rate.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/high-yield-savings-vs-tbill.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="High-Yield Savings vs T-Bill: After-Tax Yield">
+<meta property="og:description" content="The state-tax exemption is the whole story — and what savings APY you need to match a bill.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/high-yield-savings-vs-tbill.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"HYSA vs T-bill","item":"https://alsgud1030.github.io/en/high-yield-savings-vs-tbill.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are Treasury bill yields taxed at the state level?","acceptedAnswer":{"@type":"Answer","text":"No. Interest on US Treasury bills is taxable federally but exempt from state and local income tax. Savings account interest is taxed at both levels, which is why a 4.54% bill can beat a 4.40% savings account in a state with income tax."}},
+{"@type":"Question","name":"What savings APY matches a T-bill after tax?","acceptedAnswer":{"@type":"Answer","text":"Break-even APY = bill yield x (1 - federal rate) / (1 - federal rate - state rate). At a 4.54% bill yield, a 22% federal rate and a 5% state rate, a savings account would need 4.85% to match it."}},
+{"@type":"Question","name":"Is a T-bill as safe as an FDIC-insured savings account?","acceptedAnswer":{"@type":"Answer","text":"Both are backed by the US government, in different ways. Savings accounts carry FDIC insurance up to $250,000 per depositor per institution; Treasury bills carry the full faith and credit of the United States with no dollar limit. Neither can lose principal if held to maturity."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">HYSA vs T-bill</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>Cash management</span><i></i><span>December 2026 yields</span><i></i><span>After tax</span></div>
+    <h1>Same safety.<br>One of them skips <em>state tax</em>.</h1>
+    <p class="lede">A six-month Treasury bill yielded 4.54% on December 9, 2026, and the best savings accounts paid about 4.4%. The gap looks like nothing
+    until you tax it: bill interest escapes state income tax, savings interest does not. In a 5% state, savings needs 4.85% to match.</p>
+    <div class="tagrow"><span class="tag">4.54% six-month bill</span><span class="tag blue">State-tax exempt</span><span class="tag">Break-even APY</span></div>
+  </section>
+
+  <section class="notice"><b>Quotes are not apples to apples.</b> A bill's "discount rate" is not its return. The 26-week bill at a 4.390% discount rate
+    has a bond-equivalent investment rate of 4.552% — use the investment rate, which is what market screens and this tool expect.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>After-tax comparison</h2>
+        <p>Enter the APY your bank advertises and the bill's investment rate. The tool does the tax work.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Amount to park</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="amount" class="num" type="number" inputmode="numeric" min="0" step="1000" value="50000" aria-label="Amount to park"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Savings account APY</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="apy" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.05" value="4.00" aria-label="Savings APY"><span class="unit">%</span></div></div>
+          <p class="note">As advertised, after compounding. The best nationally available accounts were 4.30%–4.40% on December 9, 2026; the FDIC national average was 0.39%.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">T-bill investment rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="bill" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.01" value="4.54" aria-label="T-bill investment rate"><span class="unit">%</span></div></div>
+          <p class="note">Bond-equivalent yield. Six-month bills: 4.54%; three-month: 4.38%; one-year: 4.70% (December 9, 2026 par yields).</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Holding period</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="months" class="num" type="number" inputmode="numeric" min="1" max="52" step="1" value="6" aria-label="Holding period in months"><span class="unit">months</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Federal marginal rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="fed" class="num" type="number" inputmode="decimal" min="0" max="50" step="1" value="22" aria-label="Federal marginal rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">State income tax rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="state" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="5" aria-label="State tax rate"><span class="unit">%</span></div></div>
+          <p class="note">0 for Florida, Texas, Nevada, Washington, Wyoming, South Dakota, Tennessee, New Hampshire and Alaska.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Local income tax</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="local" class="num" type="number" inputmode="decimal" min="0" max="5" step="0.1" value="0" aria-label="Local income tax rate"><span class="unit">%</span></div></div>
+          <p class="note">New York City and a few Ohio, Pennsylvania and Maryland localities tax interest; most do not.</p>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Advantage over the period</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">Savings: after-tax yield</span><span class="v" id="hysa">–</span></div>
+            <div class="rrow"><span class="l">T-bill: after-tax yield</span><span class="v" id="billv">–</span></div>
+            <div class="rrow"><span class="l">Savings: interest after tax</span><span class="v" id="hysaD">–</span></div>
+            <div class="rrow"><span class="l">T-bill: interest after tax</span><span class="v" id="billD">–</span></div>
+            <div class="rrow"><span class="l">Federal tax on the bill</span><span class="v" id="billFed">–</span></div>
+            <div class="rrow"><span class="l">State tax avoided on the bill</span><span class="v" id="billState">–</span></div>
+            <div class="rrow strong"><span class="l">Difference</span><span class="v" id="diff">–</span></div>
+            <div class="rrow"><span class="l">Savings APY needed to match</span><span class="v" id="be">–</span></div>
+            <div class="rrow"><span class="l">Annualised difference</span><span class="v" id="annual">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Estimate only.</b> Assumes you hold to maturity, that the state follows the federal exemption for Treasury interest (all states do),
+  and that savings rates stay put for the period. Does not model compounding inside the bill, which is issued at a discount and pays no interim interest.</p>
+
+  <section class="sec">
+    <h2>The formula, and why it works</h2>
+    <ol class="steps">
+      <li><b>Savings interest is taxed twice.</b> At 4.00% with 22% federal and 5% state, you keep 4.00 × (1 − 0.27) = <b>2.92%</b>.</li>
+      <li><b>Bill interest is taxed once.</b> 4.54 × (1 − 0.22) = <b>3.54%</b>. The state exemption is worth 22 basis points on its own at these rates.</li>
+      <li><b>Break-even APY = bill × (1 − federal) ÷ (1 − federal − state).</b> 4.54 × 0.78 ÷ 0.73 = <b>4.85%</b>. Any savings account paying less loses after tax.</li>
+      <li><b>Multiply by the amount and the period.</b> $50,000 for six months: the bill earns about $885 after federal tax, savings about $730. The difference is roughly $155 — small per account, meaningful at scale.</li>
+    </ol>
+
+    <h3>What a 4.54% bill is worth against different tax situations</h3>
+    <div class="tw"><table>
+      <caption>Savings APY required to match a 4.54% T-bill after federal and state tax</caption>
+      <thead><tr><th class="num">Federal rate</th><th class="num">State 0%</th><th class="num">State 5%</th><th class="num">State 9.3%</th></tr></thead>
+      <tbody>
+        <tr><td class="num">12%</td><td class="num">4.54%</td><td class="num">4.81%</td><td class="num">5.08%</td></tr>
+        <tr class="hi"><td class="num">22%</td><td class="num">4.54%</td><td class="num">4.85%</td><td class="num">5.15%</td></tr>
+        <tr><td class="num">24%</td><td class="num">4.54%</td><td class="num">4.86%</td><td class="num">5.17%</td></tr>
+        <tr><td class="num">32%</td><td class="num">4.54%</td><td class="num">4.90%</td><td class="num">5.26%</td></tr>
+        <tr><td class="num">35%</td><td class="num">4.54%</td><td class="num">4.92%</td><td class="num">5.30%</td></tr>
+      </tbody>
+    </table></div>
+    <p>In a no-income-tax state the two are identical before fees, and the savings account wins on convenience. In California, New York or Oregon
+    the bill's advantage is real: a 4.4% savings account cannot match it.</p>
+
+    <h3>Auction mechanics in one example</h3>
+    <p>The 26-week bill auctioned on December 7, 2026 cleared at a 4.390% discount rate. Price = 100 × (1 − 0.04390 × 182 ÷ 360) = <b>$97.7806 per $100</b> of face value.
+    Buy $50,000 of face for $48,890.30 and receive $50,000 at maturity on June 10, 2027 — $1,109.70 of interest in 182 days, an annualised investment rate of 4.552%.
+    The discount rate understates the return; the investment rate is the one to compare with an APY.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>Where T-bills win</h3>
+        <p>High state tax, large balances, a known date you need the money, and accounts above the $250,000 FDIC limit. Buying at auction through TreasuryDirect
+        or on the secondary market at a broker costs nothing in fees, and the state tax saving is automatic.</p></div>
+      <div class="card"><h3>Where savings wins</h3>
+        <p>Small balances, no state income tax, money you might need this week, and anyone who will not bother with a ladder. A savings account is also easier to
+        use for direct deposits, bill pay and the emergency fund you actually want to reach in an hour.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Is T-bill interest really exempt from state tax?</summary><div class="a"><p>Yes. Interest on direct obligations of the US government is exempt from state and local income tax under federal law (31 U.S.C. §3124).
+    Every state follows it. Note that Treasury <em>bond</em> and <em>note</em> interest gets the same treatment; only the federal tax applies.</p></div></details>
+    <details class="faq"><summary>How do I actually buy a T-bill?</summary><div class="a"><p>Either through TreasuryDirect (no fees, auctions only, cannot sell before maturity) or at a broker such as Fidelity, Schwab or Vanguard
+    (secondary market, easy to sell, no commission on Treasuries at the major brokers). Minimums are $100 of face value; auctions run weekly.</p></div></details>
+    <details class="faq"><summary>What is a T-bill ladder?</summary><div class="a"><p>Four bills staggered by maturity — 4, 8, 13, 17 weeks, or monthly rungs out to a year — so something matures every few weeks and can be reinvested
+    or spent. It gives most of the yield of a longer bill with the liquidity of a shorter one.</p></div></details>
+    <details class="faq"><summary>Can I lose money in a T-bill?</summary><div class="a"><p>Not if you hold to maturity; the government pays face value. You can lose money by selling before maturity if rates rose after you bought,
+    because the market price falls. That is a liquidity risk, not a credit risk.</p></div></details>
+    <details class="faq"><summary>Does the Fed's December 2026 hike change this?</summary><div class="a"><p>Short rates rose with the target range moving to 4.00%–4.25% on December 9, 2026, which lifts both bill yields and savings rates over the following weeks.
+    Bills reprice at each auction; savings accounts usually lag. In a rising-rate stretch, short bills tend to keep up faster.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="emergency-fund-runway-calculator.html">Emergency fund<span>How much cash you need first</span></a>
+      <a href="us-capital-gains-tax-2027.html">Capital gains<span>Tax on the rest of the portfolio</span></a>
+      <a href="mortgage-refinance-breakeven.html">Refinance break-even<span>Cash versus prepaying debt</span></a>
+      <a href="remote-salary-purchasing-power.html">Salary buying power<span>State tax differences by metro</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>U.S. Treasury daily par yield curve, December 9, 2026 — 1M 4.30%, 3M 4.38%, 6M 4.54%, 1Y 4.70%</li>
+      <li>Treasury auction results, 26-week bill auctioned December 7, 2026 — 4.390% discount rate, price $97.7806, investment rate 4.552%</li>
+      <li>31 U.S.C. §3124 — state and local tax exemption for US obligations</li>
+      <li>FDIC — $250,000 deposit insurance limit per depositor, per institution, per ownership category</li>
+    </ul>
+    <p>Compiled December 10, 2026. Yields change weekly; re-check before you buy.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+function calc() {
+  var amount = Math.max(0, N('amount'));
+  var apy = clamp(N('apy'), 0, 15);
+  var bill = clamp(N('bill'), 0, 15);
+  var months = clamp(N('months'), 1, 52);
+  var fed = clamp(N('fed'), 0, 50);
+  var state = clamp(N('state'), 0, 15);
+  var local = clamp(N('local'), 0, 5);
+
+  var sRate = fed + state + local;
+  var hysaAt = apy * (1 - sRate / 100);
+  var billAt = bill * (1 - fed / 100);
+  var years = months / 12;
+
+  var hysaD = amount * hysaAt / 100 * years;
+  var billD = amount * billAt / 100 * years;
+  var billFed = amount * bill / 100 * fed / 100 * years;
+  var billState = amount * bill / 100 * (state + local) / 100 * years;
+  var diff = billD - hysaD;
+  var be = sRate < 100 ? bill * (1 - fed / 100) / (1 - sRate / 100) : bill;
+
+  T('big', (diff >= 0 ? '+' : '−') + usd(Math.abs(diff)));
+  T('sub', 'T-bill ' + pct(billAt) + ' vs savings ' + pct(hysaAt) + ' after tax');
+  T('hysa', pct(hysaAt));
+  T('billv', pct(billAt));
+  T('hysaD', usd(hysaD));
+  T('billD', usd(billD));
+  T('billFed', usd(billFed));
+  T('billState', usd(billState));
+  T('diff', (diff >= 0 ? '+' : '−') + usd(Math.abs(diff)));
+  T('be', pct(be) + ' APY');
+  T('annual', (diff >= 0 ? '+' : '−') + usd(Math.abs(diff / years)) + ' per year');
+
+  var msg;
+  if (state + local === 0) {
+    msg = 'No state income tax, so the exemption is worth nothing here. ' + (bill > apy ? 'The bill still pays slightly more.' : 'The savings account is competitive on convenience.');
+  } else if (billAt > hysaAt) {
+    msg = 'The bill wins by ' + pct(billAt - hysaAt) + '. A savings account would need ' + pct(be) + ' APY to match it.';
+  } else {
+    var billNeed = apy * (1 - sRate / 100) / (1 - fed / 100);
+    msg = 'Savings wins here: ' + pct(hysaAt) + ' after tax beats ' + pct(billAt) + '. A bill would need to yield ' + pct(billNeed) + ' to match this account.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

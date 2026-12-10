@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>HELOC Calculator — How Much Equity You Can Borrow &amp; What It Costs</title>
+<meta name="description" content="Calculate your available home equity and maximum HELOC line from a combined loan-to-value limit, then compare the interest-only draw payment with the fully amortising one that follows.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/home-equity-heloc-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="HELOC Calculator — Equity, Limit and Payments">
+<meta property="og:description" content="Combined LTV limit, draw-period interest, and the payment jump when repayment starts.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/home-equity-heloc-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"HELOC calculator","item":"https://alsgud1030.github.io/en/home-equity-heloc-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much can I borrow with a HELOC?","acceptedAnswer":{"@type":"Answer","text":"Most lenders cap the combined loan-to-value ratio of the first mortgage plus the line at 80% to 85% of the home's appraised value. On a $550,000 home with a $320,000 mortgage, an 80% limit allows a $120,000 line. Credit score, income and debt-to-income ratio can lower that further."}},
+{"@type":"Question","name":"What happens when the HELOC draw period ends?","acceptedAnswer":{"@type":"Answer","text":"The line stops being available and the outstanding balance begins amortising over the repayment period, typically 10 to 20 years. A $60,000 balance at 7.75% goes from about $388 a month of interest-only to $493 a month fully amortising over 20 years."}},
+{"@type":"Question","name":"Is HELOC interest tax deductible?","acceptedAnswer":{"@type":"Answer","text":"Only if the money is used to buy, build or substantially improve the home that secures the loan, and only if you itemise. The combined acquisition debt covered by the deduction is capped at $750,000. Using the line to pay off credit cards or buy a car makes the interest personal and non-deductible."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html" aria-current="page">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">HELOC calculator</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>December 2026</span><i></i><span>Home equity</span><i></i><span>Draw &amp; repay</span></div>
+    <h1>Equity is not<br>a <em>credit limit</em>.</h1>
+    <p class="lede">Lenders do not let you borrow the difference between your home's value and your mortgage. They cap the combined loan-to-value at 80%–85%,
+    price the line off prime, and shift the payment when the draw period ends. Here is all three at once.</p>
+    <div class="tagrow"><span class="tag">Average HELOC 7.66%</span><span class="tag blue">CLTV 80%</span><span class="tag">Interest-only draw</span></div>
+  </section>
+
+  <section class="notice"><b>The rate is variable.</b> Most HELOCs are priced at prime plus a margin. The Fed raised its target range a quarter point to 4.00%–4.25%
+    on December 9, 2026 — its second increase this year — so lines tied to prime will follow within a statement cycle. Budget for the rate rising, not just today's.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>How much, and what it costs</h2>
+        <p>Figures are for the line itself; your first mortgage is unaffected.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Home value</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="value" class="num" type="number" inputmode="numeric" min="0" step="10000" value="550000" aria-label="Home value"><span class="unit">USD</span></div></div>
+          <p class="note">Use a conservative appraisal, not last spring's Zestimate. A low appraisal shrinks the line.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">First mortgage balance</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="mortgage" class="num" type="number" inputmode="numeric" min="0" step="5000" value="320000" aria-label="Mortgage balance"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Maximum combined LTV</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cltv" class="num" type="number" inputmode="decimal" min="50" max="100" step="5" value="80" aria-label="Maximum combined LTV"><span class="unit">%</span></div></div>
+          <p class="note">80% is standard; 85% is available from some lenders at a worse rate; 90% is rare and expensive.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">HELOC rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" max="20" step="0.05" value="7.75" aria-label="HELOC rate"><span class="unit">%</span></div></div>
+          <p class="note">Bankrate's national average was 7.66% on December 9, 2026; Curinos put the average adjustable rate at 7.83%. Best advertised rates run 6.2%–7.2%.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Draw period</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="drawYears" class="num" type="number" inputmode="numeric" min="1" max="20" step="1" value="10" aria-label="Draw period years"><span class="unit">years</span></div></div>
+          <p class="note">Interest-only in most agreements, which is why the payment looks small.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Repayment period</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="repayYears" class="num" type="number" inputmode="numeric" min="5" max="30" step="1" value="20" aria-label="Repayment period years"><span class="unit">years</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Amount you would draw</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="draw" class="num" type="number" inputmode="numeric" min="0" step="5000" value="60000" aria-label="Amount drawn"><span class="unit">USD</span></div></div>
+          <p class="note">Capped at the maximum line. Draw what you need, not what is approved — unused capacity is not free if it tempts you.</p>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Maximum line</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">Equity on paper</span><span class="v" id="equity">–</span></div>
+            <div class="rrow"><span class="l">First-lien LTV</span><span class="v" id="ltv">–</span></div>
+            <div class="rrow"><span class="l">Line you can actually draw</span><span class="v" id="amt">–</span></div>
+            <div class="rrow"><span class="l">Combined LTV after the draw</span><span class="v" id="cltvNow">–</span></div>
+            <div class="rrow"><span class="l">Interest-only payment (draw period)</span><span class="v" id="io">–</span></div>
+            <div class="rrow"><span class="l">Fully amortising payment</span><span class="v" id="amort">–</span></div>
+            <div class="rrow"><span class="l">Payment increase at repayment</span><span class="v" id="shock">–</span></div>
+            <div class="rrow"><span class="l">Interest during the draw period</span><span class="v" id="drawInt">–</span></div>
+            <div class="rrow"><span class="l">Interest during repayment</span><span class="v" id="repayInt">–</span></div>
+            <div class="rrow strong"><span class="l">Total interest if held to term</span><span class="v" id="totalInt">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Estimate only.</b> Assumes the full draw is taken at closing, the rate never changes, and the balance is repaid exactly over the repayment term.
+  Excludes annual fees, early-closure fees, appraisal and recording costs, and any interest-only extension. A variable rate will change all of these numbers.</p>
+
+  <section class="sec">
+    <h2>How the limit is set</h2>
+    <ol class="steps">
+      <li><b>Combined LTV, not equity.</b> Lenders add the first mortgage to the line and divide by the home's value. At 80% on a $550,000 home, total debt can be $440,000.</li>
+      <li><b>Subtract what you already owe.</b> $440,000 − $320,000 of mortgage = a $120,000 line, even though "equity" looks like $230,000.</li>
+      <li><b>Then underwrite you.</b> Debt-to-income, credit score and reserves can shrink the line further; a 700 FICO and 45% DTI often caps it below the LTV maximum.</li>
+      <li><b>Price it off prime.</b> Prime plus a margin of 0%–2%, variable, with a floor. The Fed's December 9, 2026 hike moves every prime-linked line within a statement cycle.</li>
+    </ol>
+
+    <h3>The same home at different LTV caps</h3>
+    <div class="tw"><table>
+      <caption>$550,000 home, $320,000 first mortgage</caption>
+      <thead><tr><th class="num">Max CLTV</th><th class="num">Total debt allowed</th><th class="num">Maximum line</th><th>Typical availability</th></tr></thead>
+      <tbody>
+        <tr><td class="num">75%</td><td class="num">$412,500</td><td class="num">$92,500</td><td>Best pricing, not always offered</td></tr>
+        <tr class="hi"><td class="num">80%</td><td class="num">$440,000</td><td class="num">$120,000</td><td>Standard at banks and credit unions</td></tr>
+        <tr><td class="num">85%</td><td class="num">$467,500</td><td class="num">$147,500</td><td>Some lenders, rate premium</td></tr>
+        <tr><td class="num">90%</td><td class="num">$495,000</td><td class="num">$175,000</td><td>Rare; usually a home equity loan instead</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>What the payments look like at 7.75%</h3>
+    <div class="tw"><table>
+      <caption>10-year interest-only draw, then 20-year repayment</caption>
+      <thead><tr><th class="num">Balance</th><th class="num">Interest-only</th><th class="num">Amortising</th><th class="num">Jump</th></tr></thead>
+      <tbody>
+        <tr><td class="num">$30,000</td><td class="num">$194</td><td class="num">$246</td><td class="num">+$52</td></tr>
+        <tr class="hi"><td class="num">$60,000</td><td class="num">$388</td><td class="num">$493</td><td class="num">+$105</td></tr>
+        <tr><td class="num">$90,000</td><td class="num">$581</td><td class="num">$739</td><td class="num">+$158</td></tr>
+        <tr><td class="num">$120,000</td><td class="num">$775</td><td class="num">$985</td><td class="num">+$210</td></tr>
+      </tbody>
+    </table></div>
+    <p>The jump looks manageable in percentage terms because the repayment period is long. Keep the line for 20 years at 7.75% and you will pay roughly
+    $104,700 of interest on a $60,000 balance — 1.7 times the amount borrowed. Paying it down during the draw period, when the payment is interest-only,
+    is the single most effective way to cut that.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>HELOC vs cash-out refinance</h3>
+        <p>A cash-out refinance replaces your whole mortgage at today's rate — expensive if your first loan is at 4%. A HELOC leaves the first mortgage alone
+        and prices only the new money, which is why it is the default choice for a homeowner with a cheap existing loan.</p></div>
+      <div class="card warn"><h3>The risk the brochure leaves out</h3>
+        <p>The line is secured by your home. A rate rise, a job loss and a draw-period end can arrive together, and a lender can freeze or reduce an unused line
+        if home values fall. Borrow for something that produces a return or removes a worse debt, not for a lifestyle upgrade.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>How is the maximum line calculated?</summary><div class="a"><p>Home value × maximum CLTV − first mortgage balance. On $550,000 at 80% with a $320,000 mortgage, that is $440,000 − $320,000 = $120,000.
+    Lenders then apply their own credit and income rules, which can reduce it.</p></div></details>
+    <details class="faq"><summary>What happens when the draw period ends?</summary><div class="a"><p>The line closes to new draws and the balance amortises over the repayment period. A $60,000 balance at 7.75% moves from about $388 interest-only
+    to about $493 over 20 years. Some lenders offer a renewed draw period at a fee; others require full repayment at the end if the term is a balloon.</p></div></details>
+    <details class="faq"><summary>Can the interest be deducted?</summary><div class="a"><p>Only when the funds buy, build or substantially improve the home securing the loan, and only if you itemise. The $750,000 cap covers the first mortgage
+    plus the line combined. Using a HELOC to consolidate credit cards makes the interest personal interest — not deductible.</p></div></details>
+    <details class="faq"><summary>What does a HELOC cost to open?</summary><div class="a"><p>Many lenders waive closing costs, then charge an early-closure fee of $300–$500 if you pay off and close within two to three years.
+    Expect an appraisal or automated valuation, a title search, and an annual fee of $0–$100 on some products. Read the fee table, not the headline rate.</p></div></details>
+    <details class="faq"><summary>Should I take the whole line or just what I need?</summary><div class="a"><p>Just what you need. Interest accrues on the drawn balance, and a larger available limit invites spending. If the purpose is an emergency backstop,
+    leaving it undrawn is fine — but a line can be reduced or frozen, so it is not a substitute for an emergency fund.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="mortgage-refinance-breakeven.html">Refinance break-even<span>Compare with a cash-out refi</span></a>
+      <a href="emergency-fund-runway-calculator.html">Emergency fund<span>The buffer before borrowing</span></a>
+      <a href="high-yield-savings-vs-tbill.html">HYSA vs T-bill<span>Where idle equity should sit</span></a>
+      <a href="us-capital-gains-tax-2027.html">Capital gains<span>Tax on investments bought with the line</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>Bankrate national HELOC survey — 7.66% average as of December 9, 2026 (range 3.99%–12.05%)</li>
+      <li>Curinos via Yahoo Finance — 7.83% average adjustable HELOC rate on December 9, 2026; fixed home equity loan 7.50%</li>
+      <li>Federal Reserve — FOMC raised the target range to 4.00%–4.25% on December 9, 2026; prime rate 7.00% through December 7, 2026</li>
+      <li>CFPB — HELOC disclosure rules, draw and repayment periods, and variable-rate terms</li>
+      <li>IRC §163(h)(3) — $750,000 acquisition indebtedness limit for deductible home-mortgage interest</li>
+    </ul>
+    <p>Compiled December 10, 2026. Rates are national averages; the rate you are offered depends on credit, CLTV, income and lender.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+function calc() {
+  var value = Math.max(0, N('value'));
+  var mortgage = Math.max(0, N('mortgage'));
+  var cltv = clamp(N('cltv'), 50, 100);
+  var rate = clamp(N('rate'), 0, 20) / 100;
+  var drawYears = clamp(N('drawYears'), 1, 20);
+  var repayYears = clamp(N('repayYears'), 5, 30);
+  var want = Math.max(0, N('draw'));
+
+  var maxLine = Math.max(0, value * cltv / 100 - mortgage);
+  var equity = Math.max(0, value - mortgage);
+  var amt = Math.min(want, maxLine);
+  var io = amt * rate / 12;
+  var amort = pmt(amt, rate / 12, repayYears * 12);
+  var drawInt = io * drawYears * 12;
+  var repayInt = amort * repayYears * 12 - amt;
+  var totalInt = drawInt + repayInt;
+
+  T('big', usd(maxLine));
+  T('sub', 'at ' + pct(cltv, 0) + ' combined LTV on ' + usd(value) + ' of value');
+  T('equity', usd(equity));
+  T('ltv', value > 0 ? pct(mortgage / value * 100, 1) : '—');
+  T('amt', usd(amt) + (want > maxLine ? ' (capped)' : ''));
+  T('cltvNow', value > 0 ? pct((mortgage + amt) / value * 100, 1) : '—');
+  T('io', usd(io) + '/mo');
+  T('amort', usd(amort) + '/mo');
+  T('shock', '+' + usd(amort - io) + '/mo');
+  T('drawInt', usd(drawInt));
+  T('repayInt', usd(repayInt));
+  T('totalInt', usd(totalInt));
+
+  var msg;
+  if (maxLine <= 0) {
+    msg = 'No room under a ' + pct(cltv, 0) + ' CLTV: the first mortgage already uses it. A lower LTV cap or a higher balance leaves nothing to borrow.';
+  } else if (amt === 0) {
+    msg = 'Enter an amount to draw. The line tops out at ' + usd(maxLine) + '.';
+  } else {
+    msg = 'Interest on ' + usd(amt) + ' is ' + usd(io) + ' a month during the draw, then ' + usd(amort) + ' once repayment starts. Total interest over ' + (drawYears + repayYears) + ' years: ' + usd(totalInt) + '.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

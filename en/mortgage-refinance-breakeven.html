@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Mortgage Refinance Break-Even Calculator (December 2026 Rates)</title>
+<meta name="description" content="Find how many months a refinance takes to pay back its closing costs, compare a same-term refinance with a 30-year reset, and see the interest you actually save.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/mortgage-refinance-breakeven.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Mortgage Refinance Break-Even Calculator">
+<meta property="og:description" content="Closing costs divided by monthly savings — and why a 30-year reset can look better than it is.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/mortgage-refinance-breakeven.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Refinance break-even","item":"https://alsgud1030.github.io/en/mortgage-refinance-breakeven.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do you calculate a refinance break-even point?","acceptedAnswer":{"@type":"Answer","text":"Divide the total closing costs by the monthly payment reduction. If closing costs are $8,000 and the new payment is $408 lower, the break-even is 19.6 months. If you sell or refinance again before that point, the refinance lost money."}},
+{"@type":"Question","name":"Is a refinance worth it if the rate drop is only half a point?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. On a $400,000 loan at 7.21%, dropping to 6.71% saves about $222 a month; with $8,000 of closing costs that is a 36-month break-even. The same rate drop with $2,000 of costs breaks even in 9 months, so the cost of the loan matters as much as the rate."}},
+{"@type":"Question","name":"Does refinancing to a new 30-year term cost more in total interest?","acceptedAnswer":{"@type":"Answer","text":"Usually yes, even at a lower rate, because you restart the clock. On a $400,000 balance with 27 years left, moving from 7.21% to 6.00% over a fresh 30 years saves $408 a month but adds about $84,000 of interest over the full term compared with the same rate on the remaining 27 years."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html" aria-current="page">Housing</a><a href="./">All 10</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Refinance break-even</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>December 2026 rates</span><i></i><span>Mortgage</span><i></i><span>Break-even</span></div>
+    <h1>A lower rate<br>is not the same as a <em>cheaper loan</em>.</h1>
+    <p class="lede">With the 30-year average at 7.21% and the Fed's December hike pushing borrowing costs up, plenty of homeowners are still sitting
+    on 2024–2025 loans above 7%. Whether refinancing pays depends on three numbers: the rate drop, the closing costs, and how long you stay.</p>
+    <div class="tagrow"><span class="tag">Closing costs ÷ monthly saving</span><span class="tag blue">Same-term vs 30-year reset</span><span class="tag gray">Cash-out included</span></div>
+  </section>
+
+  <section class="notice"><b>Watch the term, not just the payment.</b> Refinancing a loan with 27 years left into a new 30-year loan lowers the payment
+    partly because the rate fell and partly because you just added three years of payments. This page separates the two so the "savings" is not an illusion.
+  </section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Refinance break-even</h2>
+        <p>Current loan on the left, proposed loan on the right. All figures are for a fixed-rate, fully amortising mortgage.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Current balance</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="bal" class="num" type="number" inputmode="numeric" min="0" step="5000" value="400000" aria-label="Current balance"><span class="unit">USD</span></div></div>
+          <p class="note">The payoff figure from your servicer, not the original loan amount.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Current rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="curRate" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.01" value="7.21" aria-label="Current rate"><span class="unit">%</span></div></div>
+          <p class="note">Freddie Mac's 30-year average was 7.21% on December 3, 2026.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Years left on the current loan</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="curYears" class="num" type="number" inputmode="numeric" min="1" max="40" step="1" value="27" aria-label="Years remaining"><span class="unit">years</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">New rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="newRate" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.01" value="6.00" aria-label="New rate"><span class="unit">%</span></div></div>
+          <p class="note">Ask for the note rate and the APR separately; the APR folds in fees and makes comparisons honest.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">New term</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="newYears" class="num" type="number" inputmode="numeric" min="5" max="40" step="1" value="30" aria-label="New term"><span class="unit">years</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Closing costs</span></div>
+          <div class="inrow">
+            <div class="moneyrow"><input id="closingPct" class="num" type="number" inputmode="decimal" min="0" max="10" step="0.25" value="2" aria-label="Closing costs percent"><span class="unit">% of loan</span></div>
+            <div class="moneyrow"><input id="closingFix" class="num" type="number" inputmode="numeric" min="0" step="100" value="0" aria-label="Fixed closing costs"><span class="unit">+ USD</span></div>
+          </div>
+          <p class="note">Origination, appraisal, title, recording and lender fees. Typically 2%–5% of the loan; a no-cost refinance trades a higher rate for zero fees.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Cash out</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cashOut" class="num" type="number" inputmode="numeric" min="0" step="1000" value="0" aria-label="Cash out"><span class="unit">USD</span></div></div>
+          <p class="note">Added to the new loan. Keep the total at or below 80% of the home's value to avoid pricing penalties.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">08</span><span class="txt">Years you plan to stay</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="stay" class="num" type="number" inputmode="numeric" min="0" max="40" step="1" value="7" aria-label="Years you plan to stay"><span class="unit">years</span></div></div>
+        </div>
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Break-even</div>
+            <div class="big"><span id="big">–</span><small>months</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">Current payment (P&amp;I)</span><span class="v" id="pCur">–</span></div>
+            <div class="rrow"><span class="l">New payment (P&amp;I)</span><span class="v" id="pNew">–</span></div>
+            <div class="rrow"><span class="l">Monthly saving</span><span class="v" id="save">–</span></div>
+            <div class="rrow"><span class="l">Closing costs</span><span class="v" id="cc">–</span></div>
+            <div class="rrow"><span class="l">Same-rate payment on remaining term</span><span class="v" id="pSame">–</span></div>
+            <div class="rrow"><span class="l">Same-term break-even</span><span class="v" id="beSame">–</span></div>
+            <div class="rrow"><span class="l">Interest left on current loan</span><span class="v" id="iCur">–</span></div>
+            <div class="rrow"><span class="l">Interest on the new loan</span><span class="v" id="iNew">–</span></div>
+            <div class="rrow strong"><span class="l">Net gain over your stay</span><span class="v" id="stayGain">–</span></div>
+            <div class="rrow"><span class="l">Term change</span><span class="v" id="term">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="disclaim"><b>Estimate only.</b> Excludes taxes and insurance (which change with escrow), HOA dues, mortgage insurance, prepaid interest, and any prepayment penalty.
+  Payment figures are principal and interest on a fixed-rate loan.</p>
+
+  <section class="sec">
+    <h2>Three numbers, one decision</h2>
+    <ol class="steps">
+      <li><b>Rate drop × balance = interest saved.</b> A 1.21-point drop on $400,000 is worth roughly $4,840 a year in the first year, less as the balance falls.</li>
+      <li><b>Costs ÷ monthly saving = break-even.</b> $8,000 of closing costs against a $408 saving per month is 19.6 months. That is the point where you have your money back.</li>
+      <li><b>Stay longer than the break-even.</b> Sell at month 18 and the $8,000 was a loss. This is the single most common way a refinance goes wrong in a market where people move every 7–8 years.</li>
+    </ol>
+
+    <h3>What a rate drop is worth on a $400,000 balance</h3>
+    <div class="tw"><table>
+      <caption>27 years remaining, 2% closing costs, 30-year new term</caption>
+      <thead><tr><th class="num">New rate</th><th class="num">Payment</th><th class="num">Saving / mo</th><th class="num">Break-even</th><th class="num">Gain if you stay 7 years</th></tr></thead>
+      <tbody>
+        <tr><td class="num">6.71%</td><td class="num">$2,584</td><td class="num">$222</td><td class="num">36 months</td><td class="num">$10,689</td></tr>
+        <tr><td class="num">6.50%</td><td class="num">$2,529</td><td class="num">$278</td><td class="num">29 months</td><td class="num">$15,350</td></tr>
+        <tr class="hi"><td class="num">6.00%</td><td class="num">$2,398</td><td class="num">$408</td><td class="num">20 months</td><td class="num">$26,276</td></tr>
+        <tr><td class="num">5.50%</td><td class="num">$2,271</td><td class="num">$535</td><td class="num">15 months</td><td class="num">$36,948</td></tr>
+      </tbody>
+    </table></div>
+    <p>All four are the same loan size, and all four are worth doing if you stay put — the difference is how much cushion you have if you do not.
+    At a 36-month break-even, moving in year two turns a "saving" into a $5,400 loss.</p>
+
+    <h3>The same-term comparison</h3>
+    <p>At 6.00% over the <em>remaining 27 years</em> instead of a fresh 30, the payment is $2,496 — a saving of $310 a month rather than $408.
+    The extra $98 of "savings" in the 30-year version is not the rate; it is the three years of payments you added back.
+    Asked the other way: the 27-year loan pays off in 2053 and total interest is $409,000; the 30-year loan pays off in 2056 with $463,000 of interest.
+    If the plan is to invest the difference, that can still be the right call — but decide it knowingly.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>When a refinance clearly pays</h3>
+        <p>Rate down 0.75 points or more, closing costs under 2%, staying five years or more, and no change to the payoff date you actually want.
+        Keeping the same payment and shortening the term is the strongest version: it converts a lower rate into a real interest saving rather than a smaller obligation.</p></div>
+      <div class="card warn"><h3>When it does not</h3>
+        <p>Break-even longer than your expected stay; rolling closing costs into the loan so the balance never really falls; taking cash out to pay off
+        credit cards without closing the accounts (the balances come back); or refinancing to a slightly lower rate just before a planned sale.</p></div>
+    </div>
+
+    <h3>Points and no-cost refinances</h3>
+    <p>One discount point costs 1% of the loan and typically trims the rate by 0.25%, saving about $60 a month on $400,000 — a 67-month payback on $4,000.
+    A no-cost refinance instead raises the rate by roughly 0.25%–0.5% and pays the closing costs from the lender's margin: break-even becomes immediate,
+    which is the right choice if you might move or refinance again within a few years.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>How is the break-even point calculated?</summary><div class="a"><p>Total closing costs divided by the monthly payment reduction, in months. It ignores the interest you would save after the break-even,
+    which is why a long break-even is only fatal if you leave early. This page also shows a same-term break-even, which isolates the rate benefit from a term reset.</p></div></details>
+    <details class="faq"><summary>Is a half-point drop worth refinancing for?</summary><div class="a"><p>On $400,000 at 7.21% down to 6.71%, the payment falls about $222 a month. With $8,000 of costs that is a 36-month break-even; with $2,000 of
+    costs it is 9 months. The rate is half the story — the other half is what the loan costs to arrange.</p></div></details>
+    <details class="faq"><summary>Can I refinance with less than 20% equity?</summary><div class="a"><p>Yes, but expect mortgage insurance or a higher rate. Conventional refinances generally price best at 80% loan-to-value or below;
+    FHA and VA refinances have their own rules. If your equity is thin, a home equity line (see the HELOC tool) may be a cheaper way to reach cash than a cash-out refinance.</p></div></details>
+    <details class="faq"><summary>What does the Fed's December 2026 hike mean for me?</summary><div class="a"><p>The Fed raised its target range a quarter point to 4.00%–4.25% on December 9, 2026, its second increase of the year.
+    Fixed mortgage rates track the 10-year Treasury more than the fed funds rate, but the direction is not helpful: waiting for a big drop is a bet, not a plan.
+    Run the numbers at the rate you can actually lock today.</p></div></details>
+    <details class="faq"><summary>Are closing costs tax deductible?</summary><div class="a"><p>Mostly no. Points on a purchase loan are deductible over the loan's life; points on a refinance must be spread over the term.
+    Origination, appraisal and title fees are not deductible, though they add to your cost basis. Mortgage interest itself is deductible if you itemise,
+    on acquisition debt up to $750,000.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel">
+      <a href="home-equity-heloc-calculator.html">HELOC calculator<span>Borrow against equity without resetting the first mortgage</span></a>
+      <a href="high-yield-savings-vs-tbill.html">HYSA vs T-bill<span>Where the payment savings should sit</span></a>
+      <a href="emergency-fund-runway-calculator.html">Emergency fund<span>Before you take on a bigger payment</span></a>
+      <a href="remote-salary-purchasing-power.html">Salary buying power<span>Housing cost by metro</span></a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul>
+      <li>Freddie Mac Primary Mortgage Market Survey — 30-year fixed average 7.21% as of December 3, 2026</li>
+      <li>Federal Reserve H.15 — prime rate 7.00% through December 7, 2026; FOMC raised the target range to 4.00%–4.25% on December 9, 2026</li>
+      <li>CFPB — closing cost ranges and the Loan Estimate/Closing Disclosure requirement</li>
+      <li>IRC §163(h) — $750,000 acquisition indebtedness limit for mortgage interest deduction (itemisers)</li>
+    </ul>
+    <p>Compiled December 10, 2026. Payments exclude escrow. Cash-out refinances above 80% LTV typically price worse than the rates shown.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+function calc() {
+  var bal = Math.max(0, N('bal'));
+  var curRate = clamp(N('curRate'), 0, 15) / 100;
+  var curYears = clamp(N('curYears'), 1, 40);
+  var newRate = clamp(N('newRate'), 0, 15) / 100;
+  var newYears = clamp(N('newYears'), 5, 40);
+  var cc = bal * clamp(N('closingPct'), 0, 10) / 100 + Math.max(0, N('closingFix'));
+  var cashOut = Math.max(0, N('cashOut'));
+  var stay = clamp(N('stay'), 0, 40);
+
+  var nCur = curYears * 12, nNew = newYears * 12;
+  var newLoan = bal + cashOut;
+
+  var pCur = pmt(bal, curRate / 12, nCur);
+  var pNew = pmt(newLoan, newRate / 12, nNew);
+  var pSame = pmt(newLoan, newRate / 12, nCur);
+
+  var save = pCur - pNew;
+  var saveSame = pCur - pSame;
+  var be = save > 0 ? cc / save : Infinity;
+  var beSame = saveSame > 0 ? cc / saveSame : Infinity;
+
+  var iCur = pCur * nCur - bal;
+  var iNew = pNew * nNew - newLoan;
+  var stayGain = save * (stay * 12) - cc;
+
+  T('big', isFinite(be) ? Math.round(be) : '—');
+  T('sub', isFinite(be) ? 'costs ' + usd(cc) + ' ÷ saving ' + usd(save) + '/mo' : 'no monthly saving at this rate');
+  T('pCur', usd(pCur) + '/mo');
+  T('pNew', usd(pNew) + '/mo');
+  T('save', usd(save) + '/mo');
+  T('cc', usd(cc));
+  T('pSame', usd(pSame) + '/mo (saves ' + usd(saveSame) + ')');
+  T('beSame', isFinite(beSame) ? Math.round(beSame) + ' months' : '—');
+  T('iCur', usd(iCur));
+  T('iNew', usd(iNew));
+  T('stayGain', (stayGain >= 0 ? '+' : '-') + usd(Math.abs(stayGain)));
+  T('term', (nNew - nCur) > 0 ? '(+' + ((nNew - nCur) / 12).toFixed(1) + ' years)' : ((nNew - nCur) < 0 ? '(' + ((nNew - nCur) / 12).toFixed(1) + ' years)' : 'unchanged'));
+
+  var msg;
+  if (save <= 0) {
+    msg = 'The new rate does not lower the payment. Nothing to break even — a refinance here only adds costs.';
+  } else if (be > stay * 12) {
+    msg = 'Break-even at ' + Math.round(be) + ' months is beyond the ' + stay + ' years you plan to stay. On this plan the refinance loses ' + usd(cc - save * stay * 12) + '.';
+  } else {
+    msg = 'You are past break-even at month ' + Math.round(be) + ' and ahead ' + usd(stayGain) + ' after ' + stay + ' years. Interest over the full new term: ' + usd(iNew) + '.';
+  }
+  T('detail', msg);
+}
+
+initCalc(calc);
+</script>
+</body>
+</html>

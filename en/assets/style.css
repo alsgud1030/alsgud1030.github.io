@@ -386,3 +386,42 @@ select.sel{height:44px}
 /* The generic .bar progress-meter rule (height/overflow) must not constrain the
    header bar: at <=640px the nav wraps to a second line and was being clipped. */
 .site-head .bar{height:auto;overflow:visible}
+
+/* =========================================================================
+   /en/ — product recommendation card (paid download, Gumroad)
+   Sits directly under a calculator's result + disclaimer. Single column by
+   default so nothing can overflow at 320-375px; two cards side by side from
+   720px. No fixed widths, no images, no external fonts.
+   ========================================================================= */
+.promo{
+  margin:18px 0 0;min-width:0;background:var(--paper-2);border:1px solid var(--line);
+  border-left:4px solid var(--green);border-radius:12px;padding:13px 15px 14px;
+  box-shadow:var(--shadow-sm);
+}
+.promo-tag{
+  display:inline-block;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--green);background:var(--green-soft);
+  border:1px solid color-mix(in srgb,var(--green) 22%,transparent);
+  border-radius:999px;padding:2px 8px;line-height:1.6;
+}
+.promo h2,.promo h3{
+  font-family:var(--serif);font-size:16.5px;line-height:1.42;letter-spacing:-.01em;
+  margin:8px 0 6px;
+}
+.promo p{font-size:12.6px;color:var(--ink-soft);line-height:1.62;margin:0 0 11px;max-width:66ch}
+.promo p b{color:var(--ink)}
+.promo-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;max-width:100%;
+  background:var(--green);color:var(--green-ink);font-size:13px;font-weight:800;
+  line-height:1.25;text-align:center;padding:10px 15px;border-radius:9px;min-height:42px;
+}
+.promo-btn:hover{text-decoration:none;background:color-mix(in srgb,var(--green) 86%,black)}
+.promo-btn .arw{font-weight:800;opacity:.8}
+.promo-note{font-size:11px;line-height:1.6;color:var(--ink-soft);margin:9px 0 0;max-width:66ch}
+.promo-duo{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+.promo-duo .promo{margin:0}
+.promo-duo > .promo-note{grid-column:1/-1;margin:0}
+@media (min-width:720px){.promo-duo{grid-template-columns:1fr 1fr;gap:14px}}
+@media (prefers-color-scheme: dark){
+  .promo{box-shadow:none}
+}

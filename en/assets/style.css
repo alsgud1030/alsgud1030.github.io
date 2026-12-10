@@ -382,3 +382,7 @@ select.sel{height:44px}
 @media (max-width:400px){
   .hub-hero h1{font-size:clamp(24px,7.6vw,30px)}
 }
+
+/* The generic .bar progress-meter rule (height/overflow) must not constrain the
+   header bar: at <=640px the nav wraps to a second line and was being clipped. */
+.site-head .bar{height:auto;overflow:visible}

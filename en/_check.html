@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>mobile render self-check</title>
+<style>
+  body{margin:0;padding:8px;background:#ddd;font:12px/1.4 monospace}
+  .row{display:flex;flex-wrap:wrap;gap:8px}
+  .cell{width:375px;background:#fff;border:1px solid #999}
+  .cell b{display:block;padding:3px 5px;background:#eee}
+  iframe{width:375px;height:900px;border:0;display:block}
+</style>
+</head>
+<body>
+<div class="row" id="rows"></div>
+<script>
+var pages = ["index.html","us-capital-gains-tax-2027.html","freelance-quarterly-tax-calculator.html","401k-roth-ira-calculator.html","llc-vs-scorp-tax-savings.html","saas-unit-economics-calculator.html","mortgage-refinance-breakeven.html","home-equity-heloc-calculator.html","emergency-fund-runway-calculator.html","high-yield-savings-vs-tbill.html","remote-salary-purchasing-power.html"];
+var rows = document.getElementById('rows');
+pages.forEach(function (p, i) {
+  var d = document.createElement('div');
+  d.className = 'cell';
+  d.innerHTML = '<b>' + p + '</b><iframe id="f' + i + '" src="./' + p + '"></iframe>';
+  rows.appendChild(d);
+});
+</script>
+</body>
+</html>

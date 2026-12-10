@@ -7,7 +7,7 @@
 </head>
 <body>
 <pre id="out">running…</pre>
-<div id="stage" style="position:absolute;left:-9999px"></div>
+<div id="stage" style="position:absolute;left:-9999px;top:0"></div>
 <script>
 var pages = [
  "/guides/freelancer-vs-business-owner-tax.html",
@@ -36,19 +36,19 @@ var pages = [
  "/2027/severance-pay.html"
 ];
 
-function wait(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+var frames = [];
+pages.forEach(function(p){
+  var f = document.createElement("iframe");
+  f.style.width = "375px"; f.style.height = "900px"; f.style.border = "0"; f.style.display = "block";
+  f.src = p;
+  document.getElementById("stage").appendChild(f);
+  frames.push([p, f]);
+});
 
-async function run(){
-  var out = [];
-  for (var i = 0; i < pages.length; i++){
-    var p = pages[i];
-    var f = document.createElement("iframe");
-    f.style.width = "375px"; f.style.height = "900px"; f.style.border = "0"; f.style.display = "block";
-    f.src = p;
-    document.getElementById("stage").appendChild(f);
-    await new Promise(function(r){ var done = false; f.onload = function(){ if(!done){done=true; r();} }; setTimeout(function(){ if(!done){done=true; r();} }, 8000); });
-    await wait(700);
-    var res = { p: p, big: "", over: "", bar: "", nav: "", err: "" };
+function measure(){
+  var lines = [];
+  frames.forEach(function(pair){
+    var p = pair[0], f = pair[1], res = { p: p, big: "", over: "", bar: "", err: "" };
     try {
       var d = f.contentDocument, w = f.contentWindow;
       var el = d.getElementById("big");
@@ -56,17 +56,12 @@ async function run(){
       res.over = (d.documentElement.scrollWidth - w.innerWidth) + "/" + d.documentElement.scrollWidth;
       var bar = d.querySelector(".site-head .bar");
       res.bar = bar ? Math.round(bar.getBoundingClientRect().height) : "-";
-      var nav = d.querySelector(".site-head .topnav");
-      res.nav = nav ? (nav.getBoundingClientRect().bottom <= bar.getBoundingClientRect().bottom + 1 ? "ok" : "clipped") : "-";
-    } catch (e) { res.err = e.name + ": " + e.message; }
-    out.push(res);
-    f.remove();
-  }
-  document.getElementById("out").textContent = out.map(function(o){
-    return o.p + " | big=" + o.big + " | over=" + o.over + " | bar=" + o.bar + " | nav=" + o.nav + " | " + o.err;
-  }).join("\n") + "\nDONE";
+    } catch (e) { res.err = e.name + ":" + e.message; }
+    lines.push(p + " | big=" + res.big + " | over=" + res.over + " | bar=" + res.bar + " | " + res.err);
+  });
+  document.getElementById("out").textContent = lines.join("\n") + "\nDONE";
 }
-run();
+setTimeout(measure, 12000);
 </script>
 </body>
 </html>

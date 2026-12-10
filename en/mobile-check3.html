@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>mobile render self-check</title>
+<title>mobile render self-check 3</title>
 <style>
   body{margin:0;padding:8px;background:#ddd;font:12px/1.4 monospace}
   .row{display:flex;flex-wrap:wrap;gap:8px}
@@ -21,7 +21,11 @@ var rows = document.getElementById('rows');
 pages.forEach(function (p, i) {
   var d = document.createElement('div');
   d.className = 'cell';
-  d.innerHTML = '<b>' + p + '</b><iframe id="f' + i + '" src="./" + p + "?cb=202612101405"></iframe>';
+  var f = document.createElement('iframe');
+  f.id = 'f' + i;
+  f.src = './' + p + '?cb=20261210a';
+  d.innerHTML = '<b>' + p + '</b>';
+  d.appendChild(f);
   rows.appendChild(d);
 });
 </script>

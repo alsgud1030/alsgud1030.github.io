@@ -40,7 +40,7 @@ var frames = [];
 pages.forEach(function(p){
   var f = document.createElement("iframe");
   f.style.width = "375px"; f.style.height = "900px"; f.style.border = "0"; f.style.display = "block";
-  f.src = p;
+  f.src = p + "?v=" + Date.now();
   document.getElementById("stage").appendChild(f);
   frames.push([p, f]);
 });

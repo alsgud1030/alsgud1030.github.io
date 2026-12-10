@@ -21,7 +21,7 @@ var rows = document.getElementById('rows');
 pages.forEach(function (p, i) {
   var d = document.createElement('div');
   d.className = 'cell';
-  d.innerHTML = '<b>' + p + '</b><iframe id="f' + i + '" src="./' + p + '"></iframe>';
+  d.innerHTML = '<b>' + p + '</b><iframe id="f' + i + '" src="./' + p + '?v=' + Date.now() + '"></iframe>';
   rows.appendChild(d);
 });
 </script>

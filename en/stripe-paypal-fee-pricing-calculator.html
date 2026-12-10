@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Stripe vs PayPal Fee Calculator 2027 | Price for a Target Net</title>
+<meta name="description" content="Work out the real processing fee on a sale, your effective rate, the margin left after product cost, and the price you need to charge to net a target amount. Compares Stripe, PayPal and international cards.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/stripe-paypal-fee-pricing-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="What the processor takes — and the price that leaves you the number you wanted">
+<meta property="og:description" content="Work out the real processing fee on a sale, your effective rate, the margin left after product cost, and the price you need to charge to net a target amount. Compares Stripe, PayPal and international cards.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/stripe-paypal-fee-pricing-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Processor fees","item":"https://alsgud1030.github.io/en/stripe-paypal-fee-pricing-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"What the processor takes — and the price that leaves you the number you wanted","description":"Work out the real processing fee on a sale, your effective rate, the margin left after product cost, and the price you need to charge to net a target amount. Compares Stripe, PayPal and international cards.","datePublished":"2026-12-10","dateModified":"2026-12-10","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/stripe-paypal-fee-pricing-calculator.html"}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="index.html">All 20</a><a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Processor fees</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 rates</span><i></i><span>Stripe 2.9%+30¢</span><i></i><span>PayPal 3.49%+49¢</span><i></i><span>Reverse pricing</span></div>
+    <h1>A $100 sale<br>is not <em>$100</em></h1>
+    <p class="lede">Percentage fees scale, fixed fees do not — which is why small tickets hurt and why the price you need for a given net is not the net plus a few percent. This tool does the reverse calculation properly.</p>
+    <div class="tagrow"><span class="tag ">Effective rate</span><span class="tag blue">Fixed fee drag</span><span class="tag ">Reverse pricing</span><span class="tag gray">US rates</span></div>
+  </section>
+<section class="notice"><b>Fees are charged on the gross, including tax and shipping.</b> If you collect sales tax through the same checkout, you pay processing on money that was never yours. On a 3% rate and an 8% sales tax rate, that is about a quarter of a percent of revenue lost.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">$</span>
+    <div>
+      <h2>Fee, net and the price you need</h2>
+      <p>Pick a processor or enter your own rate; the reverse calculation solves for price.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">Processor</span></div>
+  <div class="inrow"><div class="chips" data-group="proc"><button class="chip" type="button" data-v="stripe" aria-pressed="true">Stripe 2.9%+30¢</button><button class="chip" type="button" data-v="paypal" aria-pressed="false">PayPal 3.49%+49¢</button><button class="chip" type="button" data-v="intl" aria-pressed="false">Stripe +1.5% intl</button><button class="chip" type="button" data-v="custom" aria-pressed="false">Custom</button></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">Price you charge</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="price" class="num" type="number" inputmode="numeric" min="0" step="5" value="100" aria-label="Price"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">Product / delivery cost</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="cost" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="Product cost"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">Custom rate (%)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="cpct" class="num" type="number" inputmode="numeric" min="0" step="0.1" value="3.9" aria-label="Custom percent"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">Custom fixed fee</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="cfix" class="num" type="number" inputmode="numeric" min="0" step="0.05" value="0.35" aria-label="Custom fixed fee"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">Target net per sale</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="target" class="num" type="number" inputmode="numeric" min="0" step="1" value="70" aria-label="Target net"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">07</span><span class="txt">Sales per month</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="vol" class="num" type="number" inputmode="numeric" min="0" step="5" value="80" aria-label="Monthly sales"><span class="unit">sales</span></div></div>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">USD</div>
+    <div class="big"><span id="big">–</span><small>Net per sale</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">Processing fee</span><span class="v" id="fee">–</span></div><div class="rrow"><span class="l">Effective fee rate</span><span class="v" id="pctEff">–</span></div><div class="rrow strong"><span class="l">Net after fee and cost</span><span class="v" id="net">–</span></div><div class="rrow"><span class="l">Margin</span><span class="v" id="margin">–</span></div><div class="rrow"><span class="l">Price for target net</span><span class="v" id="needPrice">–</span></div><div class="rrow"><span class="l">Monthly gross</span><span class="v" id="monthGross">–</span></div><div class="rrow"><span class="l">Monthly fees</span><span class="v" id="monthFee">–</span></div><div class="rrow"><span class="l">Annual fees</span><span class="v" id="yearFee">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>US published rates as of December 2026.</b> Negotiated rates, ACH, invoicing, subscriptions and in-person rates differ. Chargeback fees ($15–$20) and refund handling are not included.</p>
+<aside class="promo" aria-label="Paid download">
+  <span class="promo-tag">Excel template · US$14</span>
+  <h2>Price the whole month, not one sale</h2>
+  <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> keeps a revenue ledger with the fee column already in it, so the number that reaches your tax estimate is the net — not the gross you invoiced.</p>
+  <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">→</span></a>
+  <p class="promo-note">Paid download, same publisher as this site. Every calculator here stays free.</p>
+</aside>
+<section class="sec">
+  <h2>What the rates really cost</h2>
+  <div class="tw"><table><caption>Fee on different ticket sizes (Stripe 2.9% + 30¢)</caption>
+  <thead><tr><th class="num">Price</th><th class="num">Fee</th><th class="num">Effective rate</th></tr></thead>
+  <tbody>
+  <tr><td class="num">$10</td><td class="num">$0.59</td><td class="num">5.9%</td></tr>
+  <tr><td class="num">$25</td><td class="num">$1.03</td><td class="num">4.1%</td></tr>
+  <tr class="hi"><td class="num">$100</td><td class="num">$3.20</td><td class="num">3.2%</td></tr>
+  <tr><td class="num">$500</td><td class="num">$14.80</td><td class="num">3.0%</td></tr>
+  <tr><td class="num">$2,000</td><td class="num">$58.30</td><td class="num">2.9%</td></tr>
+  </tbody></table></div>
+  <p>The fixed 30 cents is why a $10 product loses 5.9%. Either raise the ticket, bundle, or absorb it deliberately — but price with the number in front of you.</p>
+</section>
+<section class="sec">
+  <h2>Stripe versus PayPal in practice</h2>
+  <div class="grid2">
+    <div class="card"><h3>Stripe</h3><p>2.9% + 30¢ for domestic cards, +1.5% for international, +1% for currency conversion. Better for custom checkout, subscriptions and invoicing. Payouts in 2 days by default.</p></div>
+    <div class="card"><h3>PayPal</h3><p>3.49% + 49¢ for goods and services in the US. Buyers trust the badge, but the rate is about 0.6 points higher and disputes are frequent. Micro-payments pricing exists for small tickets.</p></div>
+  </div>
+  <p>At $100 a sale the difference is about 59 cents — roughly 0.6% of revenue. On $8,000 a month that is $50, or $600 a year. Worth comparing, not worth migrating a checkout over.</p>
+</section>
+<section class="sec">
+  <h2>Passing the fee on</h2>
+  <p>Card surcharging is legal in most US states but restricted in Connecticut, Massachusetts and Puerto Rico, and the card networks require disclosure at the point of sale and a cap at the actual cost of acceptance. In practice, a cleaner route is to raise the list price by the effective rate and stop thinking about it.</p>
+  <p>Refunds keep the original processing fee in almost every case: refund a $100 sale and you are out $3.20 and the product. Build that into a returns allowance rather than discovering it in the statement.</p>
+</section>
+<section class="sec">
+  <h2>Frequently asked</h2>
+<details class="faq"><summary>What is the Stripe fee in 2027?</summary><div class="a"><p>2.9% + 30¢ for US domestic cards, plus 1.5% for international cards and 1% for currency conversion. Invoicing and ACH are priced separately.</p></div></details><details class="faq"><summary>Is PayPal more expensive than Stripe?</summary><div class="a"><p>Slightly — 3.49% + 49¢ versus 2.9% + 30¢ for goods and services. On a $100 sale the gap is 59 cents.</p></div></details><details class="faq"><summary>How do I price to net a specific amount?</summary><div class="a"><p>Divide (target + fixed fee + cost) by (1 − percentage rate). Adding the percentage to the target instead under-prices every sale.</p></div></details><details class="faq"><summary>Do I pay fees on sales tax?</summary><div class="a"><p>Yes, if it runs through the same transaction. The processor charges on the total you capture.</p></div></details><details class="faq"><summary>Are refunds free?</summary><div class="a"><p>No. The original processing fee is generally not returned, so a refunded sale costs you the fee and the shipping.</p></div></details>
+</section>
+<section class="sec">
+  <h2>Related tools</h2>
+  <div class="rel"><a href="saas-unit-economics-calculator.html">SaaS unit economics<span>Fees inside LTV</span></a><a href="freelance-quarterly-tax-calculator.html">Quarterly taxes<span>Net revenue is what is taxed</span></a><a href="w2-vs-1099-take-home-calculator.html">W-2 vs 1099<span>Expenses that offset</span></a><a href="llc-vs-scorp-tax-savings.html">LLC vs S-corp<span>Keeping more of the net</span></a></div>
+</section>
+<section class="sec">
+  <h2>Sources and assumptions</h2>
+  <div class="src"><ul><li>Stripe — US pricing, December 2026</li><li>PayPal — merchant rate schedule, December 2026</li><li>Visa/Mastercard surcharging rules and state restrictions</li><li>IRS Publication 334 — business expenses and gross receipts</li></ul>
+  <p>Compiled December 10, 2026. Rates are published list prices; negotiated and interchange-plus pricing differ.</p></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+
+var getProc = group('proc', calc);
+var RATES = {
+  stripe: { pct: 0.029, fix: 0.30, name: 'Stripe' },
+  paypal: { pct: 0.0349, fix: 0.49, name: 'PayPal' },
+  intl:   { pct: 0.044, fix: 0.30, name: 'Stripe + international' },
+  custom: { pct: 0, fix: 0, name: 'Custom' }
+};
+
+function calc(){
+  var key = getProc() || 'stripe';
+  var r = RATES[key] || RATES.stripe;
+  var pct = key === 'custom' ? clamp(N('cpct'), 0, 20) / 100 : r.pct;
+  var fix = key === 'custom' ? Math.max(0, N('cfix')) : r.fix;
+  var price = Math.max(0, N('price'));
+  var cost = Math.max(0, N('cost'));
+  var target = Math.max(0, N('target'));
+  var vol = Math.max(0, N('vol'));
+
+  var fee = price * pct + fix;
+  var net = price - fee - cost;
+  var eff = price > 0 ? fee / price * 100 : 0;
+  var margin = price > 0 ? net / price * 100 : 0;
+  var need = pct < 1 ? (target + cost + fix) / (1 - pct) : 0;
+
+  T('big', usd(net));
+  T('bigk', 'Net per sale (' + r.name + ')');
+  T('sub', usd(price) + ' sale · ' + usd(cost) + ' cost · ' + vol + ' sales/month');
+  T('fee', usd(fee));
+  T('pctEff', eff.toFixed(2) + '%');
+  T('net', usd(net));
+  T('margin', margin.toFixed(1) + '%');
+  T('needPrice', target > 0 ? usd(need, 2) : '—');
+  T('monthGross', usd(price * vol));
+  T('monthFee', usd(fee * vol));
+  T('yearFee', usd(fee * vol * 12));
+  T('detail', target > 0
+    ? 'To net ' + usd(target) + ' after a ' + usd(cost) + ' cost, charge ' + usd(need, 2) + ' — not ' + usd(target + cost + fee) + ', which leaves you short by the fee on the fee.'
+    : 'Enter a target net to see the price that gets you there.');
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

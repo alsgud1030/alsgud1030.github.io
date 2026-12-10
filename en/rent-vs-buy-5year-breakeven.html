@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Rent vs Buy Calculator 2027 | 5-Year and 10-Year Break-Even</title>
+<meta name="description" content="Compare buying and renting the same house year by year: mortgage payment, taxes, insurance, maintenance, appreciation, selling costs, and what the down payment would have earned invested.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/rent-vs-buy-5year-breakeven.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Rent or buy — the year it flips, not the monthly payment">
+<meta property="og:description" content="Compare buying and renting the same house year by year: mortgage payment, taxes, insurance, maintenance, appreciation, selling costs, and what the down payment would have earned invested.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/rent-vs-buy-5year-breakeven.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Rent vs buy","item":"https://alsgud1030.github.io/en/rent-vs-buy-5year-breakeven.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Rent or buy — the year it flips, not the monthly payment","description":"Compare buying and renting the same house year by year: mortgage payment, taxes, insurance, maintenance, appreciation, selling costs, and what the down payment would have earned invested.","datePublished":"2026-12-10","dateModified":"2026-12-10","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/rent-vs-buy-5year-breakeven.html"}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="index.html">All 20</a><a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Rent vs buy</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 rates</span><i></i><span>6% selling cost</span><i></i><span>Opportunity cost of cash</span><i></i><span>Year-by-year</span></div>
+    <h1>Buying usually wins.<br>Just not in <em>year three</em></h1>
+    <p class="lede">A mortgage payment builds equity; rent buys nothing. But closing costs, selling costs and maintenance mean the first few years can leave you behind — even when the monthly numbers look close. This shows the crossing point to ten years out.</p>
+    <div class="tagrow"><span class="tag ">Down payment at 6%</span><span class="tag blue">6% to sell</span><span class="tag ">Maintenance 0.8%</span><span class="tag gray">Estimate</span></div>
+  </section>
+<section class="notice"><b>Rent is not thrown away, and a mortgage is not an investment.</b> The fair comparison credits the down payment with the return it would have earned, and charges the house with taxes, insurance, maintenance and the cost of selling it later.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">$</span>
+    <div>
+      <h2>Year-by-year comparison</h2>
+      <p>Same house, same city, ten years of cash flows.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">Home price</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="price" class="num" type="number" inputmode="numeric" min="0" step="5000" value="450000" aria-label="Home price"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">Down payment (%)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="downp" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="Down payment percent"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">Mortgage rate (%)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="numeric" min="0" step="0.1" value="6.5" aria-label="Mortgage rate"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">Property tax (% of price)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="taxp" class="num" type="number" inputmode="numeric" min="0" step="0.1" value="1.1" aria-label="Property tax rate"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">Insurance + maintenance (% of price)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="carry" class="num" type="number" inputmode="numeric" min="0" step="0.1" value="1.3" aria-label="Insurance and maintenance"><span class="unit">%</span></div></div><p class="note">Insurance about 0.5%, maintenance 0.8% a year is a common planning number.</p>
+</div><div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">Home appreciation (%/yr)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="app" class="num" type="number" inputmode="numeric" min="0" step="0.5" value="3" aria-label="Home appreciation"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">07</span><span class="txt">Monthly rent for the same house</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="rent" class="num" type="number" inputmode="numeric" min="0" step="50" value="2200" aria-label="Monthly rent"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">08</span><span class="txt">Rent growth (%/yr)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="rgr" class="num" type="number" inputmode="numeric" min="0" step="0.5" value="3" aria-label="Rent growth"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">09</span><span class="txt">Investment return on cash not used (%)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="inv" class="num" type="number" inputmode="numeric" min="0" step="0.5" value="6" aria-label="Investment return"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">10</span><span class="txt">Selling costs (%)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="sellc" class="num" type="number" inputmode="numeric" min="0" step="0.5" value="6" aria-label="Selling costs"><span class="unit">%</span></div></div>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">years</div>
+    <div class="big"><span id="big">–</span><small>Break-even</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">Buy: net cost over 5 years</span><span class="v" id="buy5">–</span></div><div class="rrow strong"><span class="l">Rent: net cost over 5 years</span><span class="v" id="rent5">–</span></div><div class="rrow"><span class="l">Buy: net cost over 10 years</span><span class="v" id="buy10">–</span></div><div class="rrow"><span class="l">Rent: net cost over 10 years</span><span class="v" id="rent10">–</span></div><div class="rrow"><span class="l">Buy: monthly carrying cost</span><span class="v" id="monthly">–</span></div><div class="rrow"><span class="l">Cash needed to close</span><span class="v" id="cash">–</span></div><div class="rrow"><span class="l">Break-even year</span><span class="v" id="be">–</span></div><div class="rrow"><span class="l">5-year verdict</span><span class="v" id="verdict">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <h2>The crossing point</h2>
+  <div class="tw"><table><caption>Net cost of each path, cumulative (positive = money gone)</caption>
+  <thead><tr><th>Year</th><th class="num">Buy</th><th class="num">Rent</th><th>Ahead</th></tr></thead>
+  <tbody id="yrb"><tr><td colspan="4">calculating…</td></tr></tbody></table></div>
+  <p>The shape is always the same: buying starts behind (closing costs, no equity yet), catches up as the loan amortises and the house appreciates, and pulls ahead permanently once the transaction costs are absorbed. In 2027's rate environment with 3% appreciation, the crossing point lands around <b>year 4 to 6</b> for a 20% down payment.</p>
+</section>
+<p class="disclaim"><b>Estimate only.</b> No HOA, PMI, closing-cost detail, mortgage interest deduction, capital gains exclusion, or local market variation. Appreciation and investment return are assumptions — changing either by 1% moves the break-even by a year or more.</p>
+<aside class="promo" aria-label="Paid download">
+  <span class="promo-tag">Excel template · US$14</span>
+  <h2>Keep the housing numbers where you can see them</h2>
+  <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> has a 13-week cash forecast tab that already handles a mortgage-sized fixed outflow — useful when the house payment is the largest line in a variable income year.</p>
+  <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">→</span></a>
+  <p class="promo-note">Paid download, same publisher as this site. Every calculator here stays free.</p>
+</aside>
+<section class="sec">
+  <h2>What the decision really turns on</h2>
+  <div class="grid2">
+    <div class="card"><h3>How long you stay</h3><p>Under three years, transaction costs usually dominate: 3% to buy, 6% to sell. Over seven, the mortgage's forced savings and the appreciation compounding take over.</p></div>
+    <div class="card"><h3>What else the cash could do</h3><p>A $90,000 down payment at 6% becomes $120,000 in five years. The house has to beat that, after taxes and maintenance, before it is a better use of the money.</p></div>
+    <div class="card"><h3>The rate you locked</h3><p>A 6.5% mortgage is also a 6.5% risk-free return on every extra dollar prepaid. In a 4% savings market, that changes the math for anyone with spare cash.</p></div>
+    <div class="card warn"><h3>What this ignores</h3><p>Rent can be raised or the lease not renewed; a fixed mortgage cannot. Against that, a house ties up capital and can lose value. Neither risk is in the table.</p></div>
+  </div>
+</section>
+<section class="sec">
+  <h2>Reading the output honestly</h2>
+  <p>The table gives you a <b>crossing year</b>, not a verdict. If the break-even is year 5 and you might move in year 4, renting is the rational choice even though buying wins over ten years. If you are certain you will stay a decade, the later years of the table are the ones that matter.</p>
+  <p>Run it twice: once with 3% appreciation and once with 1%. If the answer flips, the decision is a bet on the housing market, not on arithmetic — and should be treated that way.</p>
+</section>
+<section class="sec">
+  <h2>Frequently asked</h2>
+<details class="faq"><summary>Is it better to rent or buy in 2027?</summary><div class="a"><p>It depends on how long you stay. With 6.5% mortgage rates and 3% appreciation, buying typically breaks even around year 4–6 and wins clearly over ten years; under three years, renting usually wins.</p></div></details><details class="faq"><summary>What costs do buyers underestimate?</summary><div class="a"><p>Maintenance (0.8–1% of value a year), the cost of selling (6%), and the opportunity cost of the down payment. Closing costs are visible; these three are not.</p></div></details><details class="faq"><summary>Does the mortgage interest deduction change this?</summary><div class="a"><p>For most buyers the standard deduction is larger than itemised mortgage interest, so the tax benefit is smaller than the sticker suggests. The calculator excludes it deliberately.</p></div></details><details class="faq"><summary>Should I count my home as an investment?</summary><div class="a"><p>Count it as forced savings with a hedge against rent inflation. It is undiversified, illiquid, and carries costs you cannot defer.</p></div></details><details class="faq"><summary>What if I put less than 20% down?</summary><div class="a"><p>You add PMI, usually 0.3–1.5% of the loan a year, and the break-even moves later. Set the down payment lower in the tool to see the effect.</p></div></details>
+</section>
+<section class="sec">
+  <h2>Related tools</h2>
+  <div class="rel"><a href="home-equity-heloc-calculator.html">HELOC capacity<span>Tapping the equity later</span></a><a href="mortgage-refinance-breakeven.html">Refinance break-even<span>When the rate drops</span></a><a href="emergency-fund-runway-calculator.html">Emergency fund<span>Before the down payment</span></a><a href="remote-salary-purchasing-power.html">Purchasing power<span>Choosing the city first</span></a></div>
+</section>
+<section class="sec">
+  <h2>Sources and assumptions</h2>
+  <div class="src"><ul><li>Freddie Mac PMMS — 30-year fixed rate, December 2026</li><li>Census Bureau — median new home sale price and tenure</li><li>IRS Publication 523 — capital gains exclusion on a primary home ($250k/$500k after 2 of 5 years)</li><li>National Association of Realtors — median selling costs and commission</li></ul>
+  <p>Compiled December 10, 2026. Appreciation, rent growth and investment return are inputs; the defaults reflect long-run national averages, not any one market.</p></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+
+function calc(){
+  var price = Math.max(1, N('price'));
+  var downP = clamp(N('downp'), 0, 100) / 100;
+  var rate = clamp(N('rate'), 0, 20) / 100;
+  var taxP = clamp(N('taxp'), 0, 5) / 100;
+  var carryP = clamp(N('carry'), 0, 5) / 100;
+  var app = clamp(N('app'), -10, 20) / 100;
+  var rent = Math.max(0, N('rent'));
+  var rgr = clamp(N('rgr'), 0, 20) / 100;
+  var inv = clamp(N('inv'), 0, 20) / 100;
+  var sell = clamp(N('sellc'), 0, 15) / 100;
+
+  var down = price * downP;
+  var closing = price * 0.03;
+  var loan = price - down;
+  var i = rate / 12;
+  var n = 360;
+  var pay = pmt(loan, i, n);
+  var carryY = price * (taxP + carryP);
+  var cashIn = down + closing;
+
+  var rows = '', be = 0, cumBuy = 0, cumRent = 0;
+  var balance = loan;
+  var buy5 = 0, rent5 = 0, buy10 = 0, rent10 = 0;
+
+  for (var y = 1; y <= 10; y++) {
+    /* amortisation for the year */
+    for (var m = 0; m < 12; m++) {
+      var interest = balance * i;
+      var principal = Math.min(balance, pay - interest);
+      balance = Math.max(0, balance - principal);
+    }
+    var paid = pay * 12 * y;
+    var carry = carryY * y;
+    var value = price * Math.pow(1 + app, y);
+    var equity = value * (1 - sell) - balance;
+    var buyCost = cashIn + paid + carry - equity;
+
+    var rentPaid = 0;
+    for (var k = 0; k < y; k++) rentPaid += rent * Math.pow(1 + rgr, k) * 12;
+    var opp = cashIn * (Math.pow(1 + inv, y) - 1);
+    var rentCost = rentPaid - opp;
+
+    if (be === 0 && buyCost < rentCost) be = y;
+    if (y === 5) { buy5 = buyCost; rent5 = rentCost; }
+    if (y === 10) { buy10 = buyCost; rent10 = rentCost; }
+
+    var ahead = buyCost < rentCost ? 'Buy' : 'Rent';
+    rows += '<tr><td>' + y + '</td><td class="num">' + usd(buyCost) + '</td><td class="num">' + usd(rentCost) +
+            '</td><td>' + ahead + '</td></tr>';
+  }
+  var yrb = document.getElementById('yrb');
+  if (yrb) yrb.innerHTML = rows;
+
+  var monthly = pay + carryY / 12;
+  T('big', be > 0 ? be : '10+');
+  T('bigk', be > 0 ? 'Break-even year' : 'Not within 10 years');
+  T('sub', usd(price) + ' home · ' + (downP * 100).toFixed(0) + '% down · ' + usd(rent) + '/mo rent');
+  T('buy5', usd(buy5));
+  T('rent5', usd(rent5));
+  T('buy10', usd(buy10));
+  T('rent10', usd(rent10));
+  T('monthly', usd(monthly));
+  T('cash', usd(cashIn));
+  T('be', be > 0 ? 'year ' + be : 'beyond 10 years');
+  T('verdict', buy5 < rent5 ? 'Buy ahead by ' + usd(rent5 - buy5) : 'Rent ahead by ' + usd(buy5 - rent5));
+  T('detail', be > 0
+    ? 'Buying pulls ahead in year ' + be + ' under these assumptions. Over five years the difference is ' + usd(Math.abs(buy5 - rent5)) + '.'
+    : 'Under these assumptions renting stays cheaper for ten years. Raise appreciation or lower the investment return to see what would have to be true for buying to win.');
+}
+initCalc(calc);
+
+</script>
+</body>
+</html>

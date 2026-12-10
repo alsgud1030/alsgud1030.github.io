@@ -353,3 +353,7 @@ details.faq .a p:last-child{margin-bottom:0}
   .calc-head h2{font-size:16.5px}
   .res-top .big{font-size:clamp(24px,7.4vw,30px)}
 }
+
+/* The generic .bar progress-meter rule (height/overflow) must not constrain the
+   site header nav. This rule wins by specificity on narrow screens. */
+.site-head .bar{height:auto;overflow:visible}

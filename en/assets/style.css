@@ -424,6 +424,8 @@ select.sel{height:44px}
 .promo-duo .promo .promo-btn{margin-top:auto;align-self:flex-start}
 .promo-duo > .promo-note{grid-column:1/-1;margin:0}
 @media (min-width:720px){.promo-duo{grid-template-columns:1fr 1fr;gap:14px}}
+.promo-duo .promo.wide{grid-column:1/-1}
+.promo-duo .promo.wide h3{font-size:17px}
 @media (prefers-color-scheme: dark){
   .promo{box-shadow:none}
 }

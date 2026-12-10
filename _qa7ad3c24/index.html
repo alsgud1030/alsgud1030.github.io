@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<title>qa</title>
+</head>
+<body>
+<pre id="out">running…</pre>
+<div id="stage" style="position:absolute;left:-9999px"></div>
+<script>
+var pages = [
+ "/guides/freelancer-vs-business-owner-tax.html",
+ "/guides/dividend-comprehensive-vs-separate-tax.html",
+ "/guides/jeonse-loan-limit-2027.html",
+ "/guides/jeonse-vs-monthly-opportunity-cost.html",
+ "/guides/severance-lump-vs-pension.html",
+ "/guides/local-health-insurance-premium-2027.html",
+ "/guides/multi-home-capital-gains-2027.html",
+ "/guides/car-lease-vs-rent-vs-loan-tco.html",
+ "/guides/self-employed-industrial-accident-insurance.html",
+ "/guides/youth-savings-vs-deposit.html",
+ "/en/w2-vs-1099-take-home-calculator.html",
+ "/en/backdoor-roth-ira-tax-calculator.html",
+ "/en/auto-loan-vs-lease-calculator.html",
+ "/en/rent-vs-buy-5year-breakeven.html",
+ "/en/crypto-capital-gains-tax-2027.html",
+ "/en/solo-401k-vs-sep-ira-calculator.html",
+ "/en/student-loan-save-vs-refinance.html",
+ "/en/stripe-paypal-fee-pricing-calculator.html",
+ "/en/airbnb-short-term-rental-roi.html",
+ "/en/side-hustle-llc-breakeven.html",
+ "/guides/index.html",
+ "/en/index.html",
+ "/finance/mortgage-calc.html",
+ "/2027/severance-pay.html"
+];
+
+function wait(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+
+async function run(){
+  var out = [];
+  for (var i = 0; i < pages.length; i++){
+    var p = pages[i];
+    var f = document.createElement("iframe");
+    f.style.width = "375px"; f.style.height = "900px"; f.style.border = "0"; f.style.display = "block";
+    f.src = p;
+    document.getElementById("stage").appendChild(f);
+    await new Promise(function(r){ var done = false; f.onload = function(){ if(!done){done=true; r();} }; setTimeout(function(){ if(!done){done=true; r();} }, 8000); });
+    await wait(700);
+    var res = { p: p, big: "", over: "", bar: "", nav: "", err: "" };
+    try {
+      var d = f.contentDocument, w = f.contentWindow;
+      var el = d.getElementById("big");
+      res.big = el ? el.textContent.replace(/\s+/g, "") : "(no #big)";
+      res.over = (d.documentElement.scrollWidth - w.innerWidth) + "/" + d.documentElement.scrollWidth;
+      var bar = d.querySelector(".site-head .bar");
+      res.bar = bar ? Math.round(bar.getBoundingClientRect().height) : "-";
+      var nav = d.querySelector(".site-head .topnav");
+      res.nav = nav ? (nav.getBoundingClientRect().bottom <= bar.getBoundingClientRect().bottom + 1 ? "ok" : "clipped") : "-";
+    } catch (e) { res.err = e.name + ": " + e.message; }
+    out.push(res);
+    f.remove();
+  }
+  document.getElementById("out").textContent = out.map(function(o){
+    return o.p + " | big=" + o.big + " | over=" + o.over + " | bar=" + o.bar + " | nav=" + o.nav + " | " + o.err;
+  }).join("\n") + "\nDONE";
+}
+run();
+</script>
+</body>
+</html>

@@ -213,7 +213,7 @@ function calc(){
   var second = [loanCost, leaseCost, rentCost].sort(function (a, b) { return a - b; })[1];
 
   T('big', num(best));
-  T('bigk', bestName + '이 가장 저렴');
+  T('bigk', bestName + ' 가장 저렴');
   T('sub', m + '개월 보유 · 차량가 ' + num(price) + '원');
   T('loan', num(loanCost) + '원');
   T('lease2', num(leaseCost) + '원');

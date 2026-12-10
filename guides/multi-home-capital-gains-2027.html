@@ -65,7 +65,7 @@
     <div>
 <div class="field">
   <div class="flabel"><span class="num">01</span><span class="txt">주택 수</span></div>
-  <div class="inrow"><div class="chips" data-group="homes"><button class="chip" type="button" data-v="1" aria-pressed="true">1주택</button><button class="chip" type="button" data-v="2" aria-pressed="false">2주택</button><button class="chip" type="button" data-v="3" aria-pressed="false">3주택 이상</button></div></div>
+  <div class="inrow"><div class="chips" data-group="homes"><button class="chip" type="button" data-v="1" aria-pressed="false">1주택</button><button class="chip" type="button" data-v="2" aria-pressed="true">2주택</button><button class="chip" type="button" data-v="3" aria-pressed="false">3주택 이상</button></div></div>
 </div><div class="field">
   <div class="flabel"><span class="num">02</span><span class="txt">취득가액</span></div>
   <div class="inrow"><div class="moneyrow"><input id="buy" class="num" type="number" inputmode="numeric" min="0" step="10000000" value="500000000" aria-label="취득가액"><span class="unit">원</span></div></div>
@@ -192,7 +192,7 @@ function calc(){
   else lthdRate = Math.min(hold, 15) * 0.02;
 
   var lthd = gainTaxable * lthdRate;
-  var base = Math.max(0, gainTaxable - lthd - 2500000);
+  var base = exempt ? 0 : Math.max(0, gainTaxable - lthd - 2500000);
   var add = heavy && homes >= 2 ? (homes === 2 ? 0.20 : 0.30) : 0;
   var tax = 0;
   if (!exempt && base > 0) {
@@ -208,7 +208,7 @@ function calc(){
   T('bigk', exempt ? '1주택 비과세 (세금 없음)' : '총 양도세');
   T('sub', homes + '주택 · 보유 ' + hold + '년 · 거주 ' + live + '년' + (heavy ? ' · 중과 적용' : ''));
   T('gain', num(gain) + '원');
-  T('lthd', num(lthd) + '원 (' + (lthdRate * 100).toFixed(0) + '%)');
+  T('lthd', exempt ? '해당 없음 (비과세)' : num(lthd) + '원 (' + (lthdRate * 100).toFixed(0) + '%)');
   T('base', num(base) + '원');
   T('rate', (exempt ? '비과세' : (base > 0 ? (add > 0 ? '기본세율 +' + (add * 100) + '%p' : '기본세율') : '–')));
   T('tax', num(tax) + '원');

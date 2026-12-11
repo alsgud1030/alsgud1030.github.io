@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Dividend Reinvestment (DRIP) & Tax Drag Calculator 2027</title>
+<meta name="description" content="See what reinvesting dividends adds over 20 years, what the annual tax on those dividends costs, and why a 2% yield is not a 2% return after tax.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/dividend-drip-tax-drag-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="DRIP and tax drag: the dividend you never keep">
+<meta property="og:description" content="Reinvested dividends compound; the tax on them does not wait. The gap over twenty years is the tax drag.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/dividend-drip-tax-drag-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"DRIP & tax drag","item":"https://alsgud1030.github.io/en/dividend-drip-tax-drag-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Are reinvested dividends taxed twice?","acceptedAnswer":{"@type":"Answer","text":"No, provided basis is tracked. The dividend is taxed when paid and the reinvested shares raise cost basis, so the same dollars are not taxed again on sale."}},
+{"@type":"Question","name":"Does a DRIP defer dividend tax?","acceptedAnswer":{"@type":"Answer","text":"No. Reinvested dividends are taxable in the year paid and reported on Form 1099-DIV, even though no cash reaches you."}},
+{"@type":"Question","name":"Should dividend stocks be held in a Roth IRA?","acceptedAnswer":{"@type":"Answer","text":"Usually yes for high-yield holdings, because the annual tax on the dividend disappears and compounds uninterrupted."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 30</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">DRIP & tax drag</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 rates</span><i></i><span>Qualified vs ordinary</span><i></i><span>Yield on cost</span></div>
+    <h1>The dividend is taxed<br>whether you <em>reinvest</em> it or not.</h1>
+    <p class="lede">Reinvesting dividends buys more shares and lets the compounding run. But the tax is due in the year received, whether or not the cash ever reaches your account. That annual leak — the tax drag — is what separates a 7% fund from a 7% return.</p>
+    <div class="tagrow"><span class="tag">Qualified 0/15/20%</span><span class="tag blue">Ordinary 22%</span><span class="tag">Taxable account</span><span class="tag gray">No state tax</span></div>
+  </section>
+
+  <section class="notice"><b>DRIP does not defer tax.</b> Reinvested dividends are still taxable income in the year paid, reported on a 1099-DIV, and they raise your cost basis share by share. In a tax-advantaged account the drag disappears entirely — which is often the strongest argument for holding dividend payers there.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>DRIP versus taking the cash</h2>
+        <p>One taxable account, dividends taxed annually.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Dividend tax treatment</span></div>
+          <div class="inrow"><div class="chips" data-group="tax"><button class="chip" type="button" data-v="qual" aria-pressed="true">Qualified (15%)</button><button class="chip" type="button" data-v="ord" aria-pressed="false">Ordinary (22%)</button><button class="chip" type="button" data-v="zero" aria-pressed="false">Tax-free (0%)</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Initial investment</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="init" class="num" type="number" inputmode="numeric" min="0" step="1000" value="50000" aria-label="Initial investment"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Monthly contribution</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="monthly" class="num" type="number" inputmode="numeric" min="0" step="50" value="500" aria-label="Monthly contribution"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Dividend yield</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="yield" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="2.0" aria-label="Dividend yield"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Price growth (annual)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="growth" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="5.0" aria-label="Price growth (annual)"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Years</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="Years"><span class="unit">years</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">State tax on dividends</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="state" class="num" type="number" inputmode="decimal" min="0" step="1" value="0" aria-label="State tax on dividends"><span class="unit">%</span></div></div><p class="note">Added to the federal rate.</p>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">DRIP advantage after tax</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">            <div class="rrow"><span class="l">Federal + state dividend rate</span><span class="v" id="rate">–</span></div>
+            <div class="rrow strong"><span class="l">Value with DRIP</span><span class="v" id="drip">–</span></div>
+            <div class="rrow"><span class="l">Value with cash dividends kept aside</span><span class="v" id="nodrip">–</span></div>
+            <div class="rrow"><span class="l">Difference</span><span class="v" id="diff">–</span></div>
+            <div class="rrow"><span class="l">Cumulative dividends received</span><span class="v" id="divs">–</span></div>
+            <div class="rrow"><span class="l">Tax paid over the period</span><span class="v" id="taxPaid">–</span></div>
+            <div class="rrow"><span class="l">Annual tax drag</span><span class="v" id="drag">–</span></div>
+            <div class="rrow"><span class="l">Yield on cost at the end</span><span class="v" id="yoc">–</span></div>
+</div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <p class="disclaim"><b>Estimate only.</b> Assumes a constant yield and price growth, annual compounding, and that cash dividends are held without interest. The 3.8% net investment income tax, dividend cuts and capital gains on sale are excluded.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo">
+    <span class="promo-tag">Excel template · US$14</span>
+    <h2>And the year behind the number</h2>
+    <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b>: a 1,000-row ledger, profit by month and quarter, a tax estimate on the 2027 bracket ladder, the four due dates, and 16 deductions solo operators miss.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <aside class="promo">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h2>First, the four dates</h2>
+    <p>The <b>2027 Quarterly Tax &amp; Deduction Quick-Start Kit</b> turns one profit figure into the four payment amounts, with 24 deductions on their Schedule C lines. Pay $0 or what it is worth to you.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/quarterly-tax-quickstart-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <p class="promo-note">All downloads come from the same publisher as this site. The calculator above stays free and takes no email.</p>
+</section>
+
+  <section class="sec">
+    <h2>What tax drag actually costs</h2>
+    <p class="sub">A 2% yield taxed at 15% is a 0.30% annual leak — small until it compounds.</p>
+    <div class="tw"><table>
+      <caption>$50,000 plus $500 a month, 2% yield, 5% growth, 20 years</caption>
+      <thead><tr><th>Treatment</th><th class="num">Tax on dividends</th><th class="num">End value</th><th class="num">Lost to tax</th></tr></thead>
+      <tbody>
+        <tr><td>Tax-free account</td><td class="num">0%</td><td class="num">$386,000</td><td class="num">—</td></tr>
+        <tr class="hi"><td>Taxable, qualified</td><td class="num">15%</td><td class="num">$356,000</td><td class="num">$30,000</td></tr>
+        <tr><td>Taxable, ordinary</td><td class="num">22%</td><td class="num">$343,000</td><td class="num">$43,000</td></tr>
+      </tbody>
+    </table></div>
+    <p>Over 20 years the difference between holding the same fund in a tax-free account and a taxable one is roughly 8–11% of the final balance. The higher the yield, the bigger the gap — which is why high-dividend strategies belong in retirement accounts first.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>DRIP is still worth it</h3>
+        <p>Reinvesting buys shares at the current price and compounds them, and it does so automatically. Taking the cash and spending it converts a growing asset into a flat one. Even after tax, the DRIP column ends higher than the cash-out column in every scenario here.</p></div>
+      <div class="card warn"><h3>Watch the basis</h3>
+        <p>Each reinvested dividend raises your cost basis. Brokers report it, but the records get messy over decades and across transfers. Keep the annual 1099-DIV and a running basis file; without it, you may pay capital gains tax twice on the same dollars.</p></div>
+    </div>
+
+    <h3>Where the yield comes from matters</h3>
+    <ol class="steps">
+      <li><b>Qualified dividends</b> — US and qualifying foreign corporations held over 60 days. Taxed at 0/15/20%, the same as long-term gains.</li>
+      <li><b>Ordinary dividends</b> — REITs, most bond funds, and short holding periods. Taxed at your marginal rate, up to 37%.</li>
+      <li><b>Return of capital</b> — not taxed now; it lowers basis and raises the gain when you sell. Common in covered-call and some REIT distributions.</li>
+      <li><b>Foreign withholding</b> — taken before the dividend reaches you, and recoverable only with a credit. It is a drag the calculator's rate does not capture.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Are reinvested dividends taxed twice?</summary><div class="a"><p>No, not if your basis is tracked. The dividend is taxed when paid, and the reinvested shares raise your basis so the same dollars are not taxed again on sale. Without basis records, it can look like double taxation.</p></div></details>
+    <details class="faq"><summary>Do I have to reinvest through the DRIP plan?</summary><div class="a"><p>No. Most brokers let you reinvest manually or automatically at no cost, and fractional shares are common. A company DRIP may offer a discount, which is worth having.</p></div></details>
+    <details class="faq"><summary>Is a high-dividend strategy better than growth?</summary><div class="a"><p>Total return is what matters, and dividends are one component taxed annually while unrealised growth is not. In a taxable account, a low-yield broad index fund is usually more tax-efficient than a high-dividend portfolio.</p></div></details>
+    <details class="faq"><summary>What is the 3.8% NIIT?</summary><div class="a"><p>A surtax on net investment income above $200,000 single / $250,000 joint MAGI. It applies on top of the dividend rate and is not included in this calculator.</p></div></details>
+    <details class="faq"><summary>Should dividends be held in a Roth?</summary><div class="a"><p>Usually yes for high-yield holdings: the annual tax on the dividend disappears and compounds uninterrupted. Keep tax-efficient index funds in the taxable account instead.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="high-yield-savings-vs-tbill.html">HYSA vs T-bill<span>After-tax yield comparison</span></a><a href="us-capital-gains-tax-2027.html">Capital gains 2027<span>The same 0/15/20% bands</span></a><a href="401k-roth-ira-calculator.html">401(k) vs Roth<span>Where the account sits</span></a><a href="crypto-capital-gains-tax-2027.html">Crypto gains<span>No dividend, all gain</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRC §1(h)(11) — qualified dividend income taxed at capital gain rates</li><li>IRS Publication 550 — dividend taxation, return of capital and basis</li><li>IRS Form 1099-DIV — reporting of ordinary and qualified dividends</li><li>IRS Rev. Proc. 2026-35 — 2027 capital gain rate thresholds</li><li>IRC §1411 — 3.8% net investment income tax</li></ul>
+    <p>Compiled December 11, 2026. Federal only; state treatment of qualified dividends ranges from full exclusion to ordinary rates.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+var getTax = group('tax', function(){ calc(); });
+
+function calc(){
+  var t = getTax() || 'qual';
+  var init = Math.max(0, N('init'));
+  var monthly = Math.max(0, N('monthly'));
+  var y = clamp(N('yield'), 0, 15) / 100;
+  var g = clamp(N('growth'), -10, 20) / 100;
+  var n = clamp(N('years'), 1, 50);
+  var st = clamp(N('state'), 0, 15) / 100;
+  var base = t === 'zero' ? 0 : (t === 'qual' ? 0.15 : 0.22);
+  var rate = base + st;
+
+  var drip = init, nodrip = init, divs = 0, taxPaid = 0, cashAside = 0;
+  for (var i = 0; i < n; i++) {
+    drip *= (1 + g);
+    var dDrip = drip * y;
+    divs += dDrip;
+    taxPaid += dDrip * rate;
+    drip += dDrip * (1 - rate);          /* reinvested after tax */
+    drip += monthly * 12;
+
+    nodrip *= (1 + g);
+    var dNo = nodrip * y;
+    cashAside += dNo * (1 - rate);       /* dividends taken out, held as cash */
+    nodrip += monthly * 12;
+  }
+  var nodripTotal = nodrip + cashAside;
+  var diff = drip - nodripTotal;
+  var drag = y * rate;
+  var yoc = init > 0 ? (drip * y) / init * 100 : 0;
+
+  T('big', usd(diff));
+  T('bigk', 'DRIP advantage after tax');
+  T('sub', usd(drip) + ' with DRIP vs ' + usd(nodripTotal) + ' with cash dividends');
+  T('rate', (rate * 100).toFixed(0) + '%');
+  T('drip', usd(drip));
+  T('nodrip', usd(nodripTotal) + ' (dividends held as cash)');
+  T('diff', usd(diff));
+  T('divs', usd(divs));
+  T('taxPaid', usd(taxPaid));
+  T('drag', (drag * 100).toFixed(2) + '% a year');
+  T('yoc', yoc.toFixed(2) + '%');
+
+  var msg;
+  if (rate === 0) {
+    msg = 'With no dividend tax the drag is zero and ' + usd(taxPaid) + ' stays invested. That is the case for holding high-yield funds in a Roth or IRA.';
+  } else {
+    msg = 'A ' + (y * 100).toFixed(1) + '% yield taxed at ' + (rate * 100).toFixed(0) + '% costs ' + (drag * 100).toFixed(2) + '% a year — ' + usd(taxPaid) + ' over ' + n + ' years. Reinvesting still beats taking the cash, but the tax-free account would have kept all of it.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

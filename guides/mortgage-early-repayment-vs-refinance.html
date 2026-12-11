@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>주담대 중도상환수수료 vs 대환대출 손익 계산 2027</title>
+<meta name="description" content="중도상환수수료를 내고 원금을 갚는 것과 더 낮은 금리로 대환하는 것 중 어느 쪽이 이득인지 계산합니다. 이자 절감액, 수수료, 대환 비용, 손익분기 개월을 한 번에 비교합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/guides/mortgage-early-repayment-vs-refinance.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='28' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B0%80%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활·금융 가이드">
+<meta property="og:title" content="중도상환수수료 vs 대환, 어느 쪽이 이득일까">
+<meta property="og:description" content="중도상환수수료를 내고 원금을 갚는 것과 더 낮은 금리로 대환하는 것 중 어느 쪽이 이득인지 계산합니다. 이자 절감액, 수수료, 대환 비용, 손익분기 개월을 한 번에 비교합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/guides/mortgage-early-repayment-vs-refinance.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"생활·금융 가이드","item":"https://alsgud1030.github.io/guides/"},
+{"@type":"ListItem","position":2,"name":"중도상환 vs 대환","item":"https://alsgud1030.github.io/guides/mortgage-early-repayment-vs-refinance.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"중도상환수수료 vs 대환, 어느 쪽이 이득일까","description":"중도상환수수료를 내고 원금을 갚는 것과 더 낮은 금리로 대환하는 것 중 어느 쪽이 이득인지 계산합니다. 이자 절감액, 수수료, 대환 비용, 손익분기 개월을 한 번에 비교합니다.","datePublished":"2026-12-11","dateModified":"2026-12-11","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"생활·금융 가이드"},"mainEntityOfPage":"https://alsgud1030.github.io/guides/mortgage-early-repayment-vs-refinance.html"}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">가</span><span>생활·금융 가이드</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="index.html">전체 40개</a><a href="../finance/">금융 계산기</a><a href="../2027/">2027 계산기</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">가이드</a><span class="sep">›</span><span class="here">중도상환 vs 대환</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 대출</span><i></i><span>중도상환수수료</span><i></i><span>대환 손익분기</span></div>
+    <h1>원금을 갚을까,<br><em>금리를</em> 바꿀까</h1>
+    <p class="lede">여윳돈이 생겼을 때 중도상환수수료를 물고 원금을 줄이는 방법과, 더 낮은 금리로 갈아타는 방법이 있습니다. 둘 다 "이자 절감"이 목적이지만 드는 비용과 효과가 달라서, 금액과 남은 기간에 따라 답이 뒤집힙니다.</p>
+    <div class="tagrow"><span class="tag">2026년 12월 금리</span><span class="tag blue">수수료 1.2% 가정</span><span class="tag">손익분기 개월</span><span class="tag gray">참고용</span></div>
+  </section>
+<section class="notice"><b>중도상환수수료는 3년이 지나면 없어지는 경우가 많습니다.</b> 대출 실행 후 3년까지 수수료를 받고 매년 면제 한도(보통 잔액의 10%)를 두는 상품이 일반적입니다. 대환은 새 대출을 실행하는 것이라 근저당 설정·말소, 인지세, 중도상환수수료가 함께 발생합니다.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">대</span>
+    <div>
+      <h2>중도상환과 대환, 같은 잔액으로 비교</h2>
+      <p>지금 갚는 경우와 갈아타는 경우의 순이익을 각각 계산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">대출 잔액</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="bal" class="num" type="number" inputmode="numeric" min="0" step="10000000" value="300000000" aria-label="대출 잔액"><span class="unit">원</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">현재 금리 (연)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="rateNow" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="4.5" aria-label="현재 금리 (연)"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">남은 기간</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="남은 기간"><span class="unit">년</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">중도상환할 금액</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="pre" class="num" type="number" inputmode="numeric" min="0" step="10000000" value="50000000" aria-label="중도상환할 금액"><span class="unit">원</span></div></div><p class="note">여윳돈으로 먼저 갚을 금액.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">중도상환수수료율</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="fee" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="1.2" aria-label="중도상환수수료율"><span class="unit">%</span></div></div><p class="note">3년 경과·면제 한도 안이면 0으로 두세요.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">대환 금리 (연)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="rateNew" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="3.6" aria-label="대환 금리 (연)"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">대환 비용 합계</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cost" class="num" type="number" inputmode="numeric" min="0" step="100000" value="1200000" aria-label="대환 비용 합계"><span class="unit">원</span></div></div><p class="note">중도상환수수료+인지세+근저당 설정·말소+감정료 등.</p>
+        </div>
+
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">더 유리한 쪽</div>
+    <div class="big"><span id="big">–</span><small>원</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body">            <div class="rrow"><span class="l">현재 월 상환액</span><span class="v" id="payNow">–</span></div>
+            <div class="rrow"><span class="l">중도상환 후 월 상환액</span><span class="v" id="payPre">–</span></div>
+            <div class="rrow"><span class="l">중도상환 이자 절감(총)</span><span class="v" id="savePre">–</span></div>
+            <div class="rrow"><span class="l">중도상환수수료</span><span class="v" id="feeAmt">–</span></div>
+            <div class="rrow strong"><span class="l">중도상환 순이익</span><span class="v" id="netPre">–</span></div>
+            <div class="rrow"><span class="l">대환 후 월 상환액</span><span class="v" id="payRefi">–</span></div>
+            <div class="rrow"><span class="l">대환 이자 절감(총)</span><span class="v" id="saveRefi">–</span></div>
+            <div class="rrow strong"><span class="l">대환 순이익</span><span class="v" id="netRefi">–</span></div>
+            <div class="rrow"><span class="l">대환 손익분기</span><span class="v" id="breakeven">–</span></div>
+            <div class="rrow"><span class="l">둘의 차액</span><span class="v" id="gap">–</span></div>
+</div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<p class="disclaim"><b>참고용 자료입니다.</b> 실제 수수료율·면제 한도·대환 비용은 금융회사와 상품마다 다릅니다. 대환은 신용점수·소득 심사를 다시 거치고, 기존 대출의 우대금리가 사라질 수 있습니다. 실행 전 두 금융회사의 상환 예정표를 받아 비교하세요.</p>
+<section class="sec">
+  <h2>중도상환수수료는 어떻게 계산되나</h2>
+  <div class="tw"><table><caption>중도상환수수료 구조</caption>
+  <thead><tr><th>요소</th><th>내용</th></tr></thead>
+  <tbody>
+  <tr><td>부과 기간</td><td>대출 실행일부터 3년. 3년이 지나면 대부분 0원</td></tr>
+  <tr><td>면제 한도</td><td>연간 잔액의 10~30%까지 수수료 없이 상환(상품별)</td></tr>
+  <tr><td>계산식</td><td>상환금액 × 수수료율 × (남은 일수 ÷ 3년)</td></tr>
+  <tr class="hi"><td>예시</td><td>5,000만 원 × 1.2% = 60만 원(3년 남았을 때). 1년 남았으면 20만 원</td></tr>
+  </tbody></table></div>
+  <p>계산기의 수수료율에 상품의 실제 요율을 넣으면 됩니다. 3년이 지났거나 면제 한도 안이라면 0으로 두고 이자 절감만 비교하세요.</p>
+</section>
+<section class="sec">
+  <h2>대환은 '금리 차 × 남은 기간'이 전부가 아닙니다</h2>
+  <ul>
+    <li><b>비용이 먼저 나갑니다.</b> 중도상환수수료, 인지세(대출액의 0.1~0.2% 구간), 근저당 설정·말소 등기 비용(각 15만~30만 원), 감정료가 붙습니다.</li>
+    <li><b>기간이 리셋됩니다.</b> 20년 남았던 대출을 30년으로 늘리면 월 상환액은 줄지만 총이자는 늘어납니다. 계산은 같은 기간으로 비교하는 게 정확합니다.</li>
+    <li><b>우대금리가 사라질 수 있습니다.</b> 급여이체·카드 실적·주거래 은행 우대가 기존 대출에 붙어 있었다면 대환 후 금리가 계산보다 높아집니다.</li>
+    <li><b>심사가 다시 있습니다.</b> 소득·신용점수·DSR 규제가 그대로 적용됩니다. 대환을 알아보는 사이 금리가 오르면 기회를 잃습니다.</li>
+  </ul>
+  <div class="card warn"><h3>이럴 때는 중도상환이 낫습니다</h3><p>남은 기간이 짧거나(5년 이내), 여윳돈이 이미 있고, 수수료가 면제되는 시점이라면 대환 비용을 들일 이유가 없습니다. 반대로 잔액이 크고 남은 기간이 10년 이상이면 0.5%포인트 차이도 수백만 원이 됩니다.</p></div>
+</section>
+<section class="sec">
+  <h2>결론을 바꾸는 세 가지 변수</h2>
+  <div class="tw"><table><caption>상황별 판단</caption>
+  <thead><tr><th>변수</th><th>중도상환에 유리</th><th>대환에 유리</th></tr></thead>
+  <tbody>
+  <tr><td>금리 차</td><td>1%p 미만</td><td>1%p 이상</td></tr>
+  <tr><td>남은 기간</td><td>5년 이내</td><td>10년 이상</td></tr>
+  <tr><td>여윳돈</td><td>이미 확보</td><td>없음(대환으로 월 부담만 낮춤)</td></tr>
+  <tr class="hi"><td>수수료</td><td>면제 시점</td><td>비용을 감수해도 이득일 만큼 금리 차가 큼</td></tr>
+  </tbody></table></div>
+</section>
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+<details class="faq"><summary>중도상환수수료를 아예 안 내는 방법이 있나요?</summary><div class="a"><p>대출 실행 후 3년이 지나면 대부분 면제됩니다. 3년 이내라면 연간 면제 한도(잔액의 10~30%) 안에서 나눠 갚는 방법이 있습니다.</p></div></details>
+<details class="faq"><summary>대환대출도 중도상환수수료가 있나요?</summary><div class="a"><p>대환으로 기존 대출을 갚는 행위 자체에 기존 대출의 중도상환수수료가 붙습니다. 새 대출에는 새 대출의 수수료 규정이 적용됩니다.</p></div></details>
+<details class="faq"><summary>월 상환액만 낮추고 싶으면?</summary><div class="a"><p>기간을 늘리는 대환이 답이지만 총이자는 늘어납니다. 계산기에서 남은 기간을 늘려 월 상환액과 총이자를 함께 확인하세요.</p></div></details>
+<details class="faq"><summary>고정금리에서 변동금리로 갈아타도 되나요?</summary><div class="a"><p>가능하지만 금리 상승 위험을 떠안습니다. 반대로 변동에서 고정으로 갈아탈 때는 고정금리가 더 높아 당장은 손해로 보일 수 있습니다.</p></div></details>
+<details class="faq"><summary>대환 비용은 얼마나 되나요?</summary><div class="a"><p>3억 원 기준 중도상환수수료(1.2%) 360만 원, 인지세 15만 원, 근저당 설정·말소 30만~60만 원, 감정료 20만 원 안팎으로 총 400만~500만 원이 드는 경우가 있습니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 자료</h2>
+  <div class="rel"><a href="../finance/refinance-calc.html">리파이낸스 계산<span>금리 변경 손익</span></a><a href="../finance/mortgage-calc.html">주담대 계산<span>월 상환액·총이자</span></a><a href="jeonse-loan-limit-2027.html">전세자금대출 한도<span>버팀목·시중은행</span></a><a href="minus-vs-credit-loan.html">마통 vs 신용대출<span>DSR 반영 비교</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>은행연합회 「대출 중도상환수수료 산정 기준」</li><li>금융감독원 대환대출 인프라 안내(2026)</li><li>주택금융공사·시중은행 주담대 상품 설명서(2026년 12월 금리)</li></ul>
+  <p>2026년 12월 11일 확인 기준입니다. 금리와 수수료율은 매일 바뀌므로 실제 조건은 금융회사 상담으로 확인하세요.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 생활·금융 가이드</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+function calc(){
+  var bal = Math.max(0, N('bal'));
+  var rNow = clamp(N('rateNow'), 0, 30) / 100;
+  var years = clamp(N('years'), 1, 40);
+  var pre = Math.min(Math.max(0, N('pre')), bal);
+  var feeRate = clamp(N('fee'), 0, 5) / 100;
+  var rNew = clamp(N('rateNew'), 0, 30) / 100;
+  var cost = Math.max(0, N('cost'));
+
+  var mNow = pmt(bal, rNow / 12, years * 12);
+  var intNow = mNow * years * 12 - bal;
+
+  /* 중도상환: 잔액 감소, 기간 유지 */
+  var balAfter = bal - pre;
+  var mPre = pmt(balAfter, rNow / 12, years * 12);
+  var intPre = mPre * years * 12 - balAfter;
+  var savePre = intNow - intPre;   /* prepaid principal is equity, not a cost */
+  var feeAmt = pre * feeRate;
+  var netPre = savePre - feeAmt;
+
+  /* 대환: 같은 기간, 새 금리, 비용 발생 */
+  var mRefi = pmt(bal, rNew / 12, years * 12);
+  var intRefi = mRefi * years * 12 - bal;
+  var saveRefi = intNow - intRefi;
+  var netRefi = saveRefi - cost;
+  var monthlySave = mNow - mRefi;
+  var breakeven = monthlySave > 0 ? cost / monthlySave : 0;
+
+  var gap = netRefi - netPre;
+  T('big', Math.abs(gap) > 1000 ? (gap > 0 ? '대환이 유리' : '중도상환이 유리') : '차이 거의 없음');
+  T('bigk', '더 유리한 쪽');
+  T('sub', '금리 ' + (rNow * 100).toFixed(2) + '% → ' + (rNew * 100).toFixed(2) + '% · 차액 ' + num(Math.abs(gap)) + '원');
+  T('payNow', num(mNow) + '원');
+  T('payPre', num(mPre) + '원');
+  T('savePre', num(savePre) + '원');
+  T('feeAmt', num(feeAmt) + '원');
+  T('netPre', num(netPre) + '원');
+  T('payRefi', num(mRefi) + '원');
+  T('saveRefi', num(saveRefi) + '원');
+  T('netRefi', num(netRefi) + '원');
+  T('breakeven', monthlySave > 0 ? Math.ceil(breakeven) + '개월' : '해당 없음(월 상환액 증가)');
+  T('gap', (gap >= 0 ? '대환이 ' : '중도상환이 ') + num(Math.abs(gap)) + '원 더 이득');
+
+  var msg;
+  if (gap > 0) {
+    msg = '대환이 ' + num(gap) + '원 더 남습니다. 비용 ' + num(cost) + '원을 ' + Math.ceil(breakeven) + '개월 만에 회수합니다. 다만 기간이 리셋되지 않았는지, 우대금리가 유지되는지 확인하세요.';
+  } else if (gap < 0) {
+    msg = '중도상환이 ' + num(-gap) + '원 더 남습니다. 수수료 ' + num(feeAmt) + '원을 내더라도 대환 비용과 금리 차를 합친 것보다 적습니다.';
+  } else {
+    msg = '두 방법의 순이익이 거의 같습니다. 절차가 간단한 중도상환을 택하는 편이 낫습니다.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

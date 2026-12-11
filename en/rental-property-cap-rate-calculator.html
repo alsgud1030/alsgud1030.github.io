@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Rental Property Cap Rate & Cash-on-Cash Calculator 2027</title>
+<meta name="description" content="Price a rental on the numbers that matter: NOI and cap rate, cash-on-cash after debt service, DSCR, and the occupancy at which the property stops covering its mortgage.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/rental-property-cap-rate-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Cap rate, cash-on-cash and DSCR on one screen">
+<meta property="og:description" content="What the property yields unlevered, what your cash yields levered, and where break-even occupancy sits.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/rental-property-cap-rate-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Rental cap rate & cash-on-cash","item":"https://alsgud1030.github.io/en/rental-property-cap-rate-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a good cap rate for a rental property in 2027?","acceptedAnswer":{"@type":"Answer","text":"Roughly 4 to 5 percent for core multifamily in expensive metros, 6 to 8 percent for secondary markets and small commercial, and higher for older or management-intensive property."}},
+{"@type":"Question","name":"Does cash-on-cash return include principal paydown?","acceptedAnswer":{"@type":"Answer","text":"No, cash-on-cash measures cash flow only. Total return adds principal amortisation and appreciation."}},
+{"@type":"Question","name":"What DSCR do rental property lenders require?","acceptedAnswer":{"@type":"Answer","text":"Usually 1.20 to 1.25 for agency loans and 1.25 or more for many banks. Below 1.0 the property cannot cover its own debt service."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 30</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Rental cap rate & cash-on-cash</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 rates</span><i></i><span>NOI & cap rate</span><i></i><span>Cash-on-cash & DSCR</span></div>
+    <h1>A 6% cap rate<br>is a <em>different</em> number levered.</h1>
+    <p class="lede">Cap rate measures the property: net operating income over price, before the loan. Cash-on-cash measures your money: cash flow after debt service over the cash you put in. A property can show a 6% cap rate and an 11% cash-on-cash return — or a 6% cap and negative cash flow.</p>
+    <div class="tagrow"><span class="tag">NOI</span><span class="tag blue">Cash-on-cash</span><span class="tag">DSCR 1.25</span><span class="tag gray">Before tax</span></div>
+  </section>
+
+  <section class="notice"><b>NOI excludes the mortgage.</b> That is the point: it lets you compare properties regardless of financing. Debt service, income tax and depreciation sit below the line. This tool prices the property and the loan, not the tax return.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Property and cash returns</h2>
+        <p>Annual figures, before income tax.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Purchase price</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="price" class="num" type="number" inputmode="numeric" min="0" step="5000" value="400000" aria-label="Purchase price"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Closing costs</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="closing" class="num" type="number" inputmode="numeric" min="0" step="500" value="12000" aria-label="Closing costs"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Monthly rent</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="rent" class="num" type="number" inputmode="numeric" min="0" step="50" value="3200" aria-label="Monthly rent"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Vacancy and credit loss</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="vac" class="num" type="number" inputmode="decimal" min="0" step="1" value="6" aria-label="Vacancy and credit loss"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Operating expenses (annual)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="opex" class="num" type="number" inputmode="numeric" min="0" step="500" value="14400" aria-label="Operating expenses (annual)"><span class="unit">USD</span></div></div><p class="note">Taxes, insurance, maintenance, management, HOA. Not the mortgage.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Down payment</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="down" class="num" type="number" inputmode="decimal" min="0" step="1" value="25" aria-label="Down payment"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Loan rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" step="0.05" value="6.75" aria-label="Loan rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">08</span><span class="txt">Loan term</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="term" class="num" type="number" inputmode="numeric" min="0" step="5" value="30" aria-label="Loan term"><span class="unit">years</span></div></div>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Cash-on-cash return</div>
+            <div class="big"><span id="big">–</span><small>%</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">            <div class="rrow"><span class="l">Gross rent (annual)</span><span class="v" id="gross">–</span></div>
+            <div class="rrow"><span class="l">Effective gross income</span><span class="v" id="egi">–</span></div>
+            <div class="rrow"><span class="l">Net operating income</span><span class="v" id="noi">–</span></div>
+            <div class="rrow strong"><span class="l">Cap rate</span><span class="v" id="cap">–</span></div>
+            <div class="rrow"><span class="l">Loan amount</span><span class="v" id="loan">–</span></div>
+            <div class="rrow"><span class="l">Annual debt service</span><span class="v" id="ds">–</span></div>
+            <div class="rrow"><span class="l">Cash invested</span><span class="v" id="cash">–</span></div>
+            <div class="rrow"><span class="l">Annual cash flow</span><span class="v" id="cf">–</span></div>
+            <div class="rrow strong"><span class="l">Cash-on-cash</span><span class="v" id="coc">–</span></div>
+            <div class="rrow"><span class="l">DSCR</span><span class="v" id="dscr">–</span></div>
+            <div class="rrow"><span class="l">Break-even occupancy</span><span class="v" id="beo">–</span></div>
+</div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <p class="disclaim"><b>Before-tax estimate.</b> Excludes depreciation, mortgage interest deductibility, capital expenditures beyond the expense line, and closing-cost financing. A DSCR below 1.20 will fail most agency loans.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo">
+    <span class="promo-tag">Excel + 6-page guide · US$15</span>
+    <h2>When the property carries a loan</h2>
+    <p>The <b>Mortgage Refinance &amp; HELOC Break-Even Calculator</b> prices a refinance against your balance, and puts a HELOC and a cash-out refinance side by side over ten years.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/mortgage-refi-heloc-breakeven" target="_blank" rel="noopener noreferrer">Download the calculator — $15 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <aside class="promo">
+    <span class="promo-tag">Excel template · US$14</span>
+    <h2>And the year behind the number</h2>
+    <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b>: a 1,000-row ledger, profit by month and quarter, a tax estimate on the 2027 bracket ladder, the four due dates, and 16 deductions solo operators miss.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <p class="promo-note">All downloads come from the same publisher as this site. The calculator above stays free and takes no email.</p>
+</section>
+
+  <section class="sec">
+    <h2>The three numbers, defined</h2>
+    <div class="tw"><table>
+      <caption>What each metric answers</caption>
+      <thead><tr><th>Metric</th><th>Formula</th><th>What it tells you</th></tr></thead>
+      <tbody>
+        <tr><td>Cap rate</td><td>NOI ÷ purchase price</td><td>The property's yield if bought with cash</td></tr>
+        <tr class="hi"><td>Cash-on-cash</td><td>Annual cash flow ÷ cash invested</td><td>Your yield on the money you actually put in</td></tr>
+        <tr><td>DSCR</td><td>NOI ÷ annual debt service</td><td>How much room before the loan is at risk</td></tr>
+        <tr><td>Break-even occupancy</td><td>(OpEx + debt service) ÷ gross rent</td><td>Occupancy below which you feed the property</td></tr>
+      </tbody>
+    </table></div>
+    <p>On a $400,000 property with $38,400 gross rent, 6% vacancy and $14,400 of expenses, NOI is $21,696 — a 5.4% cap rate. With 25% down at 6.75%, debt service is about $23,340 a year, so cash flow is negative $1,644. The cap rate looked fine; the leverage does not.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>Why leverage flips the answer</h3>
+        <p>Borrowing at 6.75% to buy a 5.4% cap rate loses money on every borrowed dollar before tax. That is negative leverage, and it is the single most common reason a "good cap rate" property produces no cash. Positive leverage needs the cap rate above the loan constant — roughly the mortgage rate plus a bit for amortisation.</p></div>
+      <div class="card warn"><h3>What the expense line misses</h3>
+        <p>A real operating statement carries a capital reserve of 5–10% of gross rent for roof, HVAC and turnover. Add it to opex before trusting cash-on-cash: on this property that is another $1,900–$3,800 a year, which turns a small negative into a clear one.</p></div>
+    </div>
+
+    <h3>What lenders look at</h3>
+    <ol class="steps">
+      <li><b>DSCR at 1.20–1.25 minimum</b> for agency and bank loans. Below that, expect a higher rate or a larger down payment.</li>
+      <li><b>Loan constant</b> — annual debt service divided by loan amount. At 6.75% over 30 years it is about 7.8%, well above the 5.4% cap rate.</li>
+      <li><b>Reserves</b> — six months of payments is common, and it is cash you cannot invest.</li>
+      <li><b>Appraisal rent</b>, not your rent, sets the loan. A below-market lease caps the loan amount.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>What is a good cap rate in 2027?</summary><div class="a"><p>It depends on the market and asset class: 4–5% for core multifamily in expensive metros, 6–8% for secondary markets and small commercial, higher for older or management-intensive property. Compare within a market, not across the country.</p></div></details>
+    <details class="faq"><summary>Does cash-on-cash include principal paydown?</summary><div class="a"><p>No. It measures cash flow only. Total return adds principal amortisation and appreciation, which is why a property with thin cash flow can still build equity.</p></div></details>
+    <details class="faq"><summary>What DSCR will a lender require?</summary><div class="a"><p>Usually 1.20–1.25 for agency loans and 1.25+ for many banks. Below 1.0 the property cannot cover its own debt service from operations.</p></div></details>
+    <details class="faq"><summary>Should I include property management?</summary><div class="a"><p>Yes, even if you self-manage. You are giving up your time, and a buyer will price the management cost in. 8–10% of collected rent is the usual allowance.</p></div></details>
+    <details class="faq"><summary>How does depreciation change the return?</summary><div class="a"><p>It reduces taxable income without reducing cash flow, which improves the after-tax return — but it is recaptured at 25% on sale. The pre-tax numbers here are the right starting point.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="airbnb-short-term-rental-roi.html">Airbnb ROI<span>Short-term rent, same metrics</span></a><a href="rent-vs-buy-5year-breakeven.html">Rent vs buy<span>If you live in it</span></a><a href="mortgage-refinance-breakeven.html">Refinance break-even<span>Lowering the loan constant</span></a><a href="home-equity-heloc-calculator.html">HELOC capacity<span>Funding the down payment</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRS Publication 527 — residential rental income and expenses, depreciation</li><li>Fannie Mae Selling Guide B3-4.2 — DSCR and reserve requirements for investment property</li><li>Freddie Mac PMMS — 2026 mortgage rate environment</li><li>NAHB / CBRE cap rate surveys, 2026</li></ul>
+    <p>Compiled December 11, 2026. Market cap rates and loan terms vary by metro, property type and borrower.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+function calc(){
+  var price = Math.max(0, N('price'));
+  var closing = Math.max(0, N('closing'));
+  var rent = Math.max(0, N('rent'));
+  var vac = clamp(N('vac'), 0, 50) / 100;
+  var opex = Math.max(0, N('opex'));
+  var downPct = clamp(N('down'), 0, 100) / 100;
+  var rate = clamp(N('rate'), 0, 20) / 100;
+  var term = clamp(N('term'), 1, 40);
+
+  var gross = rent * 12;
+  var egi = gross * (1 - vac);
+  var noi = egi - opex;
+  var cap = price > 0 ? noi / price : 0;
+  var loan = Math.max(0, (price + closing) * (1 - downPct));
+  var ds = pmt(loan, rate / 12, term * 12) * 12;
+  var cash = (price + closing) * downPct;
+  var cf = noi - ds;
+  var coc = cash > 0 ? cf / cash : 0;
+  var dscr = ds > 0 ? noi / ds : 0;
+  var beo = gross > 0 ? (opex + ds) / gross : 0;
+
+  T('big', (coc * 100).toFixed(2));
+  T('bigk', 'Cash-on-cash return');
+  T('sub', usd(cf) + ' a year on ' + usd(cash) + ' invested');
+  T('gross', usd(gross));
+  T('egi', usd(egi));
+  T('noi', usd(noi));
+  T('cap', (cap * 100).toFixed(2) + '%');
+  T('loan', usd(loan));
+  T('ds', usd(ds));
+  T('cash', usd(cash));
+  T('cf', usd(cf));
+  T('coc', (coc * 100).toFixed(2) + '%');
+  T('dscr', dscr.toFixed(2));
+  T('beo', (beo * 100).toFixed(1) + '%');
+
+  var msg;
+  if (cf < 0) {
+    msg = 'The property does not cover its debt: negative ' + usd(-cf) + ' a year. The cap rate is ' + (cap * 100).toFixed(2) + '% against a loan constant above ' + (ds / loan * 100).toFixed(1) + '% — negative leverage. A larger down payment or a lower price is needed.';
+  } else if (dscr < 1.2) {
+    msg = 'Cash flow is positive but DSCR is ' + dscr.toFixed(2) + ', below the 1.20 most lenders require. Expect a larger down payment or a smaller loan.';
+  } else {
+    msg = 'Positive leverage: a ' + (cap * 100).toFixed(2) + '% cap rate against a ' + (ds / loan * 100).toFixed(1) + '% loan constant, DSCR ' + dscr.toFixed(2) + '. Break-even occupancy is ' + (beo * 100).toFixed(1) + '%.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

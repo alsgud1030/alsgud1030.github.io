@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Social Security Claiming Age Calculator 2027 | 62 vs 67 vs 70</title>
+<meta name="description" content="See the monthly benefit at every claiming age from 62 to 70, the reduction or credit applied, the break-even age against claiming at full retirement age, and the lifetime total by life expectancy.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/social-security-claiming-age-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Claim at 62, 67 or 70? The break-even age">
+<meta property="og:description" content="A 30% cut at 62, an 8% credit per year to 70, and the age at which waiting pays off.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/social-security-claiming-age-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Social Security claiming age","item":"https://alsgud1030.github.io/en/social-security-claiming-age-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Can I claim Social Security at 62 and switch to a higher benefit later?","acceptedAnswer":{"@type":"Answer","text":"Not on your own record. Once claimed, the amount is fixed except for cost-of-living adjustments. Only a larger survivor or spousal benefit can replace it."}},
+{"@type":"Question","name":"How much is the Social Security reduction at 62?","acceptedAnswer":{"@type":"Answer","text":"With a full retirement age of 67, claiming at 62 pays 70% of the full amount, permanently."}},
+{"@type":"Question","name":"Is it better to claim Social Security at 67 or 70?","acceptedAnswer":{"@type":"Answer","text":"Claiming at 70 breaks even against 67 around age 82. It pays if you live longer than that and do not need the money earlier; survivor benefits also favour the higher earner delaying."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 30</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Social Security claiming age</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 rules</span><i></i><span>FRA 67</span><i></i><span>8% per year to 70</span></div>
+    <h1>Claiming at 62 costs<br><em>30%</em> for life.</h1>
+    <p class="lede">Claim at 62 and the benefit is 70% of your full retirement amount, permanently. Wait to 70 and it is 124%. The break-even against claiming at 67 is around 80 — which means the decision is mostly a bet on how long you live, and on what the money would earn if you took it early.</p>
+    <div class="tagrow"><span class="tag">FRA 67</span><span class="tag blue">Reduction 5/9% + 5/12%</span><span class="tag">Credit 8%/yr</span><span class="tag gray">Before tax</span></div>
+  </section>
+
+  <section class="notice"><b>Claiming early also reduces survivor benefits.</b> A surviving spouse receives the larger of the two benefits, so a lower claiming age can cut the household income for the rest of the survivor's life. If your spouse has the higher benefit, delaying that one protects both.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Benefit by claiming age</h2>
+        <p>Monthly amounts in today's dollars, before Medicare and tax.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Full retirement age benefit (PIA)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="pia" class="num" type="number" inputmode="numeric" min="0" step="50" value="2400" aria-label="Full retirement age benefit (PIA)"><span class="unit">USD / month</span></div></div><p class="note">The amount at your full retirement age — from your Social Security statement.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Claiming age</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="age" class="num" type="number" inputmode="numeric" min="0" step="1" value="67" aria-label="Claiming age"><span class="unit">years</span></div></div><p class="note">62 to 70. Fractional ages use whole months in the official calculation.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Life expectancy</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="life" class="num" type="number" inputmode="numeric" min="0" step="1" value="85" aria-label="Life expectancy"><span class="unit">years</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Discount rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="disc" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="2.0" aria-label="Discount rate"><span class="unit">%</span></div></div><p class="note">What the money would earn if invested. Real returns of 1–3% are typical.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Full retirement age</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="fra" class="num" type="number" inputmode="numeric" min="0" step="1" value="67" aria-label="Full retirement age"><span class="unit">years</span></div></div><p class="note">67 for anyone born in 1960 or later.</p>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Monthly benefit at this age</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">            <div class="rrow"><span class="l">Adjustment vs FRA</span><span class="v" id="adj">–</span></div>
+            <div class="rrow strong"><span class="l">Monthly benefit</span><span class="v" id="monthly">–</span></div>
+            <div class="rrow"><span class="l">Annual benefit</span><span class="v" id="annual">–</span></div>
+            <div class="rrow"><span class="l">Break-even age vs FRA</span><span class="v" id="be">–</span></div>
+            <div class="rrow strong"><span class="l">Total by life expectancy</span><span class="v" id="total">–</span></div>
+            <div class="rrow"><span class="l">Present value</span><span class="v" id="pv">–</span></div>
+            <div class="rrow"><span class="l">Difference vs claiming at FRA</span><span class="v" id="diff">–</span></div>
+            <div class="rrow"><span class="l">Years of payments</span><span class="v" id="years">–</span></div>
+</div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <p class="disclaim"><b>Estimate only.</b> Assumes a single claimant, no earnings test, no spousal or survivor benefit, and no cost-of-living adjustment (amounts are in today's dollars). Taxes on benefits and IRMAA Medicare premiums are excluded. Use your actual statement from ssa.gov.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo">
+    <span class="promo-tag">Excel template · US$14</span>
+    <h2>And the year behind the number</h2>
+    <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b>: a 1,000-row ledger, profit by month and quarter, a tax estimate on the 2027 bracket ladder, the four due dates, and 16 deductions solo operators miss.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <aside class="promo">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h2>First, the four dates</h2>
+    <p>The <b>2027 Quarterly Tax &amp; Deduction Quick-Start Kit</b> turns one profit figure into the four payment amounts, with 24 deductions on their Schedule C lines. Pay $0 or what it is worth to you.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/quarterly-tax-quickstart-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <p class="promo-note">All downloads come from the same publisher as this site. The calculator above stays free and takes no email.</p>
+</section>
+
+  <section class="sec">
+    <h2>The adjustment formula</h2>
+    <div class="tw"><table>
+      <caption>Benefit as a percentage of the full retirement amount (FRA 67)</caption>
+      <thead><tr><th>Claim age</th><th class="num">Percent of PIA</th><th>How it is derived</th></tr></thead>
+      <tbody>
+        <tr><td>62</td><td class="num">70.0%</td><td>−5/9% per month for 36, then −5/12%</td></tr>
+        <tr><td>64</td><td class="num">80.0%</td><td>−20% over 36 months</td></tr>
+        <tr class="hi"><td>67 (FRA)</td><td class="num">100%</td><td>No adjustment</td></tr>
+        <tr><td>68</td><td class="num">108%</td><td>+8% delayed credit</td></tr>
+        <tr><td>70</td><td class="num">124%</td><td>+8% × 3 years, the maximum</td></tr>
+      </tbody>
+    </table></div>
+    <p>The early reduction is front-loaded: the first 36 months cost 5/9 of 1% each (6.67% a year), and any month beyond 36 costs 5/12 of 1% (5% a year). Delayed credits accrue at 2/3 of 1% per month, or 8% a year, and stop at 70 — there is no benefit to waiting past 70.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>Break-even, stated honestly</h3>
+        <p>Claiming at 62 versus 67 breaks even around age 78; claiming at 70 versus 67 breaks even around 82. Those are the ages at which cumulative dollars cross. With a 2% discount rate the break-even moves later, and with a 4% rate it moves earlier, because early money compounds.</p></div>
+      <div class="card warn"><h3>What the calculator leaves out</h3>
+        <p>The earnings test: before FRA, $1 of benefit is withheld for every $2 earned above $24,480 (2027). Taxes on benefits — up to 85% becomes taxable above the provisional income thresholds. And survivor benefits, which follow the higher earner's claiming decision.</p></div>
+    </div>
+
+    <h3>How to decide</h3>
+    <ol class="steps">
+      <li><b>Health and family history</b> are the biggest input. A serious diagnosis argues for claiming early; parents who lived into their nineties argue for waiting.</li>
+      <li><b>Cash needs.</b> If the portfolio cannot fund the gap, claiming early may be the only route — but price the cost first.</li>
+      <li><b>The higher earner should usually wait.</b> Survivor benefits follow the larger benefit, so delaying it protects the surviving spouse.</li>
+      <li><b>Coordinate with taxes.</b> A Roth conversion window before claiming is often worth more than the benefit difference; claiming early closes that window.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Can I claim at 62 and switch to a higher benefit later?</summary><div class="a"><p>No, not on your own record. Once you claim, the amount is fixed except for cost-of-living adjustments. Only a survivor benefit or a spouse's benefit can replace it, and only if it is larger.</p></div></details>
+    <details class="faq"><summary>Does working after claiming reduce my benefit?</summary><div class="a"><p>Before full retirement age, yes: $1 withheld for every $2 above $24,480 of earnings in 2027, and $1 for every $3 above $65,160 in the year you reach FRA. After FRA there is no earnings test.</p></div></details>
+    <details class="faq"><summary>Is waiting to 70 always better?</summary><div class="a"><p>Only if you live past the break-even, around 82, and do not need the money earlier. For many people claiming in the late 60s is the practical compromise.</p></div></details>
+    <details class="faq"><summary>How are benefits taxed?</summary><div class="a"><p>Up to 85% of benefits are taxable once provisional income exceeds $25,000 single / $32,000 joint. Twelve states also tax them.</p></div></details>
+    <details class="faq"><summary>What about the trust fund shortfall?</summary><div class="a"><p>Current projections show the trust fund depleted in the mid-2030s, after which about 75–80% of scheduled benefits could be paid. A benefit cut would reduce every claiming age proportionally, which does not change the break-even reasoning much.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="401k-roth-ira-calculator.html">401(k) vs Roth<span>The bridge before claiming</span></a><a href="roth-conversion-ladder-calculator.html">Roth conversion ladder<span>The window before benefits</span></a><a href="emergency-fund-runway-calculator.html">Emergency fund<span>Funding the gap years</span></a><a href="high-yield-savings-vs-tbill.html">HYSA vs T-bill<span>Where the bridge money sits</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>Social Security Act §202(q) — early retirement reduction (5/9 of 1% for 36 months, 5/12 beyond)</li><li>Social Security Act §202(w) — delayed retirement credits, 2/3 of 1% per month to age 70</li><li>SSA 2027 fact sheet — earnings test thresholds and COLA</li><li>SSA Office of the Chief Actuary — 2026 Trustees Report projections</li><li>IRS Publication 915 — taxation of Social Security benefits</li></ul>
+    <p>Compiled December 11, 2026. Amounts are in today's dollars and exclude cost-of-living adjustments.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+function factorFor(age, fra){
+  var months = Math.round((age - fra) * 12);
+  if (months < 0) {
+    var m = -months;
+    if (m <= 36) return 1 - 0.0055556 * m;
+    return 1 - 0.20 - 0.0041667 * (m - 36);
+  }
+  if (months > 0) return 1 + Math.min(0.0066667 * months, 0.24);
+  return 1;
+}
+function calc(){
+  var pia = Math.max(0, N('pia'));
+  var age = clamp(N('age'), 62, 70);
+  var life = clamp(N('life'), 62, 105);
+  var d = clamp(N('disc'), 0, 10) / 100;
+  var fra = clamp(N('fra'), 65, 67);
+
+  var f = factorFor(age, fra);
+  var monthly = pia * f;
+  var total = 0, pvSum = 0;
+  for (var a = age; a < life; a++) {
+    total += monthly * 12;
+    pvSum += monthly * 12 / Math.pow(1 + d, a - age);
+  }
+  var fraTotal = 0, fraPv = 0;
+  for (var b = fra; b < life; b++) {
+    fraTotal += pia * 12;
+    fraPv += pia * 12 / Math.pow(1 + d, b - age);
+  }
+  var be;
+  if (Math.abs(f - 1) < 1e-9) be = fra;
+  else be = (f * age - fra) / (f - 1);
+
+  T('big', usd(monthly));
+  T('bigk', 'Monthly benefit at this age');
+  T('sub', (f * 100).toFixed(1) + '% of the full amount, claimed at ' + age);
+  T('adj', ((f - 1) * 100 >= 0 ? '+' : '') + ((f - 1) * 100).toFixed(1) + '%');
+  T('monthly', usd(monthly));
+  T('annual', usd(monthly * 12));
+  T('be', (be > 0 && isFinite(be)) ? be.toFixed(1) + ' years' : 'n/a');
+  T('total', usd(total));
+  T('pv', usd(pvSum));
+  T('diff', (pvSum - fraPv >= 0 ? '+' : '−') + usd(Math.abs(pvSum - fraPv)));
+  T('years', Math.max(0, life - age) + ' years');
+
+  var msg;
+  if (Math.abs(f - 1) < 1e-9) {
+    msg = 'Claiming at full retirement age pays ' + usd(pia) + ' a month. Every year earlier cuts it by about 6.7%, every year later adds 8%.';
+  } else if (f < 1) {
+    msg = 'Claiming at ' + age + ' pays ' + usd(monthly) + ' — ' + ((1 - f) * 100).toFixed(1) + '% less for life. It catches up with claiming at ' + fra + ' around age ' + be.toFixed(1) + '; living past that favours waiting.';
+  } else {
+    msg = 'Waiting to ' + age + ' pays ' + usd(monthly) + ' — ' + ((f - 1) * 100).toFixed(1) + '% more for life. It beats claiming at ' + fra + ' only after about age ' + be.toFixed(1) + '.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

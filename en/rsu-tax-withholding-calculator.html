@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>RSU Tax Withholding Calculator 2027 | Why You Owe at Filing</title>
+<meta name="description" content="RSUs are withheld at a flat 22% federal rate — often below your real marginal rate. See the shortfall on a vest, the extra shares you need to sell, and how to avoid the April surprise.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/rsu-tax-withholding-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="RSU withholding: the 22% that is not enough">
+<meta property="og:description" content="Flat supplemental withholding against your real marginal rate, and the gap you fund in April.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/rsu-tax-withholding-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"RSU withholding","item":"https://alsgud1030.github.io/en/rsu-tax-withholding-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Why is RSU withholding only 22 percent?","acceptedAnswer":{"@type":"Answer","text":"Federal law allows employers to withhold supplemental wages at a flat 22 percent up to $1 million a year, regardless of the employee's marginal bracket. It is a convenience rate, not a calculation of the tax due."}},
+{"@type":"Question","name":"Do I pay tax twice on RSUs?","acceptedAnswer":{"@type":"Answer","text":"No. The vest value is taxed as ordinary income and becomes your cost basis; only the price change after vest is a capital gain or loss."}},
+{"@type":"Question","name":"What is the withholding rate on RSUs above $1 million?","acceptedAnswer":{"@type":"Answer","text":"Supplemental wages above $1 million in a calendar year are withheld at 37 percent, the top federal rate."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 30</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">RSU withholding</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 federal</span><i></i><span>22% flat rate</span><i></i><span>37% over $1M</span></div>
+    <h1>Your RSUs were taxed<br>at <em>22%</em>. You are not in the 22% bracket.</h1>
+    <p class="lede">Employers withhold federal tax on vested RSUs at a flat 22% — 37% only above $1 million in a year. If your marginal rate is 24%, 32% or 35%, every vest creates a gap that comes due in April. The fix is arithmetic, not a surprise.</p>
+    <div class="tagrow"><span class="tag">22% supplemental rate</span><span class="tag blue">Marginal rate gap</span><span class="tag">Sell-to-cover</span><span class="tag gray">Federal only</span></div>
+  </section>
+
+  <section class="notice"><b>The 22% is withholding, not the tax.</b> Your actual tax is computed on the vest value as ordinary income at your marginal rate. The difference is settled on your return. State withholding is separate and just as likely to be short.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Withholding gap on a vest</h2>
+        <p>Federal withholding against the marginal rate that applies.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Filing status</span></div>
+          <div class="inrow"><div class="chips" data-group="status"><button class="chip" type="button" data-v="single" aria-pressed="true">Single</button><button class="chip" type="button" data-v="mfj" aria-pressed="false">Married, joint</button><button class="chip" type="button" data-v="hoh" aria-pressed="false">Head of household</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">RSU value vesting this year</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="vest" class="num" type="number" inputmode="numeric" min="0" step="1000" value="120000" aria-label="RSU value vesting this year"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Other taxable income</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="other" class="num" type="number" inputmode="numeric" min="0" step="1000" value="150000" aria-label="Other taxable income"><span class="unit">USD</span></div></div><p class="note">Salary and bonus after deductions. Sets the marginal rate.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">State tax rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="state" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="5.0" aria-label="State tax rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">State withholding rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="statewh" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="5.0" aria-label="State withholding rate"><span class="unit">%</span></div></div><p class="note">Many states withhold at a flat supplemental rate too.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Share sold to cover</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cover" class="num" type="number" inputmode="numeric" min="0" step="1" value="22" aria-label="Share sold to cover"><span class="unit">%</span></div></div><p class="note">What the broker sold at vest to pay the withholding.</p>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Federal shortfall at filing</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">            <div class="rrow"><span class="l">Marginal federal rate</span><span class="v" id="marg">–</span></div>
+            <div class="rrow"><span class="l">Federal withheld at 22%</span><span class="v" id="wh">–</span></div>
+            <div class="rrow"><span class="l">Federal tax actually due</span><span class="v" id="due">–</span></div>
+            <div class="rrow strong"><span class="l">Federal shortfall</span><span class="v" id="gap">–</span></div>
+            <div class="rrow"><span class="l">State withheld vs due</span><span class="v" id="stateGap">–</span></div>
+            <div class="rrow strong"><span class="l">Total shortfall</span><span class="v" id="total">–</span></div>
+            <div class="rrow"><span class="l">Extra shares to sell</span><span class="v" id="shares">–</span></div>
+            <div class="rrow"><span class="l">Net shares you keep</span><span class="v" id="keep">–</span></div>
+</div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <p class="disclaim"><b>Federal estimate only.</b> Assumes the vest is ordinary compensation, no ISO/ESPP treatment, no 83(b) election, and a marginal rate from the 2027 brackets. The additional Medicare tax of 0.9% above $200,000/$250,000 and the 3.8% NIIT on investment income are excluded.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo">
+    <span class="promo-tag">Excel template · US$14</span>
+    <h2>And the year behind the number</h2>
+    <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b>: a 1,000-row ledger, profit by month and quarter, a tax estimate on the 2027 bracket ladder, the four due dates, and 16 deductions solo operators miss.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <aside class="promo">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h2>First, the four dates</h2>
+    <p>The <b>2027 Quarterly Tax &amp; Deduction Quick-Start Kit</b> turns one profit figure into the four payment amounts, with 24 deductions on their Schedule C lines. Pay $0 or what it is worth to you.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/quarterly-tax-quickstart-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <p class="promo-note">All downloads come from the same publisher as this site. The calculator above stays free and takes no email.</p>
+</section>
+
+  <section class="sec">
+    <h2>Why the gap exists</h2>
+    <p class="sub">Two different rates apply to the same dollars.</p>
+    <div class="tw"><table>
+      <caption>$120,000 of RSUs on top of $150,000 of other income, single filer</caption>
+      <thead><tr><th>Item</th><th class="num">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>RSU value at vest</td><td class="num">$120,000</td></tr>
+        <tr style="background:transparent"><td>Federal withheld at flat 22%</td><td class="num">$26,400</td></tr>
+        <tr class="hi"><td>Federal tax at a 32% marginal rate</td><td class="num">$38,400</td></tr>
+        <tr><td>Shortfall on the federal return</td><td class="num">$12,000</td></tr>
+      </tbody>
+    </table></div>
+    <p>The gap is the difference between the flat supplemental rate and your real marginal rate, multiplied by the vest value. At a 24% marginal rate it is 2 points; at 35% it is 13 points — $15,600 on a $120,000 vest.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>The 37% threshold</h3>
+        <p>Supplemental wages above $1 million in a calendar year are withheld at 37%, the top rate. Below that, 22% is the flat rate regardless of your bracket. If you expect a large vest that pushes you over, the withholding catches up only on the amount above $1 million.</p></div>
+      <div class="card warn"><h3>Sell-to-cover is not a tax plan</h3>
+        <p>A 22% sell-to-cover leaves you holding shares worth 78% of the vest and a tax bill sized for a higher rate. If the marginal rate is 32%, sell enough to cover 32% plus state, or set the difference aside in cash. Holding the shares does not defer the tax — it was due at vest.</p></div>
+    </div>
+
+    <h3>Three ways to close the gap</h3>
+    <ol class="steps">
+      <li><b>Raise the withholding rate</b> with payroll, where the plan allows it, or make an estimated payment in the quarter of the vest.</li>
+      <li><b>Sell additional shares</b> at vest and hold the cash for the April bill. The basis on those shares is the vest price, so there is little gain to tax.</li>
+      <li><b>Withhold more from salary</b> using a new W-4 with additional withholding — the simplest route if the gap is predictable.</li>
+    </ol>
+    <p>Whichever route, the vest date fixes the income and the price fixes the basis. A falling share price after vest does not reduce the tax — it creates a capital loss you can only use against other gains.</p>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Why is my RSU withholding only 22%?</summary><div class="a"><p>Federal law lets employers withhold supplemental wages at a flat 22% up to $1 million a year, regardless of the employee's bracket. It is a convenience rate, not a calculation of your tax.</p></div></details>
+    <details class="faq"><summary>Do I pay tax twice on RSUs?</summary><div class="a"><p>No. The vest value is taxed as ordinary income and becomes your cost basis. When you sell, only the change in price from the vest date is a capital gain or loss.</p></div></details>
+    <details class="faq"><summary>Should I sell at vest or hold?</summary><div class="a"><p>Selling at vest turns the RSU into cash and diversifies away from your employer. Holding concentrates both your salary and your savings in one stock. The tax is the same either way at vest; only future gains differ.</p></div></details>
+    <details class="faq"><summary>What if the share price falls before I sell?</summary><div class="a"><p>The tax was fixed at the vest price, so a fall creates a capital loss on the difference. That loss can offset other capital gains, and up to $3,000 of ordinary income a year.</p></div></details>
+    <details class="faq"><summary>Does the 3.8% NIIT apply to RSUs?</summary><div class="a"><p>Not to the vest itself, which is wages. It can apply to gains when you sell if your MAGI exceeds $200,000 single / $250,000 joint.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="w2-vs-1099-take-home-calculator.html">W-2 vs 1099<span>The other side of equity pay</span></a><a href="roth-conversion-ladder-calculator.html">Roth conversion ladder<span>A high-income year and conversions</span></a><a href="us-capital-gains-tax-2027.html">Capital gains 2027<span>When you sell the shares</span></a><a href="freelance-quarterly-tax-calculator.html">Quarterly taxes<span>Paying as you go</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRC §3402(g) — flat 22% supplemental wage withholding, 37% above $1 million</li><li>IRC §83 — property transferred for services, ordinary income at vest</li><li>IRS Publication 15 (Circular E) — supplemental wages and withholding</li><li>IRS Rev. Proc. 2026-35 — 2027 brackets and marginal rates</li><li>IRC §1411 — net investment income tax; §3101(b)(2) — additional Medicare tax</li></ul>
+    <p>Compiled December 11, 2026. Federal only; state supplemental withholding rates vary from 0% to over 10%.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+var getStatus = group('status', function(){ calc(); });
+
+function calc(){
+  var st = getStatus() || 'single';
+  var vest = Math.max(0, N('vest'));
+  var other = Math.max(0, N('other'));
+  var sRate = clamp(N('state'), 0, 20) / 100;
+  var sWh = clamp(N('statewh'), 0, 20) / 100;
+  var cover = clamp(N('cover'), 0, 100) / 100;
+
+  var m = margB(other, BR27[st]);
+  var whRate = vest > 0 ? 0.22 : 0;
+  var wh = vest * whRate;
+  var due = vest * m;
+  var gap = due - wh;
+  var stateGap = vest * (sRate - sWh);
+  var total = gap + stateGap;
+  var shares = vest > 0 ? total / vest * 100 : 0;
+  var keep = Math.max(0, 100 - cover * 100 - shares);
+
+  T('big', usd(Math.max(0, total)));
+  T('bigk', 'Total shortfall at filing');
+  T('sub', usd(vest) + ' vested · marginal ' + (m * 100).toFixed(0) + '% vs 22% withheld');
+  T('marg', (m * 100).toFixed(0) + '%');
+  T('wh', usd(wh));
+  T('due', usd(due));
+  T('gap', usd(gap));
+  T('stateGap', usd(stateGap));
+  T('total', usd(total));
+  T('shares', shares.toFixed(1) + '% of the vest');
+  T('keep', keep.toFixed(1) + '% of the shares');
+
+  var msg;
+  if (gap <= 0) {
+    msg = 'Withholding at 22% covers the federal bill at your marginal rate. Any excess comes back as a refund; the state line is ' + usd(stateGap) + '.';
+  } else {
+    msg = 'At a ' + (m * 100).toFixed(0) + '% marginal rate the vest is under-withheld by ' + usd(gap) + ' federally and ' + usd(stateGap) + ' at the state level. Selling ' + shares.toFixed(1) + '% of the shares at vest covers it; or set the cash aside now.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

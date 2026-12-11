@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Roth Conversion Ladder Calculator 2027 | Fill the 12% and 22% Brackets</title>
+<meta name="description" content="Convert pre-tax IRA money at 2027 brackets and see the federal tax, the room left in the 12% and 22% brackets, and the retirement rate at which the conversion stops paying.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://alsgud1030.github.io/en/roth-conversion-ladder-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Roth Conversion Ladder — fill the bracket, not the guess">
+<meta property="og:description" content="2027 federal brackets, the room left in each one, and the future rate that decides whether converting pays.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/roth-conversion-ladder-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Roth conversion ladder","item":"https://alsgud1030.github.io/en/roth-conversion-ladder-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is there an income limit on Roth conversions?","acceptedAnswer":{"@type":"Answer","text":"No. Income limits apply to Roth contributions, not conversions. The constraints are the tax bill and, when a pre-tax IRA balance exists on December 31, the pro-rata rule."}},
+{"@type":"Question","name":"Can I undo a Roth conversion?","acceptedAnswer":{"@type":"Answer","text":"Not since 2018. Recharacterisation of conversions was repealed, so the tax is locked in once the year ends. Convert in tranches or after a market decline instead."}},
+{"@type":"Question","name":"What is the five-year rule for a Roth conversion?","acceptedAnswer":{"@type":"Answer","text":"Each conversion has its own five-year clock before the converted principal can be withdrawn penalty-free before age 59½, measured from January 1 of the conversion year. The account also has a five-year clock before earnings are tax-free."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 30</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Roth conversion ladder</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 federal</span><i></i><span>Bracket filling</span><i></i><span>Five-year rule</span></div>
+    <h1>Convert while the<br>bracket is <em>cheap</em>.</h1>
+    <p class="lede">A Roth conversion is taxed as ordinary income today. Done in the years between retiring and claiming Social Security, it can fill the 10% and 12% brackets that would otherwise go unused — and every dollar converted leaves the pre-tax side for good.</p>
+    <div class="tagrow"><span class="tag">2027 brackets</span><span class="tag blue">Marginal vs effective</span><span class="tag">5-year rule</span><span class="tag gray">Federal only</span></div>
+  </section>
+
+  <section class="notice"><b>The conversion itself has no income limit — the account does.</b> Anyone with a pre-tax IRA can convert any amount in any year. What limits the strategy is the tax: a large conversion can push you into 24% or 32% and make the arithmetic worse than leaving the money alone. Fill a bracket, stop at the top of it, repeat next year.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Tax on a conversion, and the bracket room left</h2>
+        <p>2027 brackets and standard deduction, single filer unless changed.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Filing status</span></div>
+          <div class="inrow"><div class="chips" data-group="status"><button class="chip" type="button" data-v="single" aria-pressed="true">Single</button><button class="chip" type="button" data-v="mfj" aria-pressed="false">Married, joint</button><button class="chip" type="button" data-v="hoh" aria-pressed="false">Head of household</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Taxable income before conversion</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="base" class="num" type="number" inputmode="numeric" min="0" step="1000" value="60000" aria-label="Taxable income before conversion"><span class="unit">USD</span></div></div><p class="note">Line 15 of last year's return is a good start; subtract the standard deduction if you are using gross income.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Amount to convert</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="conv" class="num" type="number" inputmode="numeric" min="0" step="1000" value="50000" aria-label="Amount to convert"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Expected return</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="ret" class="num" type="number" inputmode="decimal" min="0" step="0.1" value="6.0" aria-label="Expected return"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Years until withdrawal</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="years" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="Years until withdrawal"><span class="unit">years</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Expected tax rate at withdrawal</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="future" class="num" type="number" inputmode="decimal" min="0" step="1" value="22.0" aria-label="Expected tax rate at withdrawal"><span class="unit">%</span></div></div><p class="note">Your guess at the rate on the money when it comes out — often lower in retirement, not always.</p>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Federal tax on the conversion</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">            <div class="rrow"><span class="l">Top of the 10% bracket</span><span class="v" id="b10">–</span></div>
+            <div class="rrow"><span class="l">Top of the 12% bracket</span><span class="v" id="b12">–</span></div>
+            <div class="rrow"><span class="l">Room left in 12%</span><span class="v" id="room12">–</span></div>
+            <div class="rrow"><span class="l">Room left in 22%</span><span class="v" id="room22">–</span></div>
+            <div class="rrow strong"><span class="l">Federal tax on conversion</span><span class="v" id="tax">–</span></div>
+            <div class="rrow"><span class="l">Effective rate on conversion</span><span class="v" id="eff">–</span></div>
+            <div class="rrow"><span class="l">Marginal rate</span><span class="v" id="marg">–</span></div>
+            <div class="rrow"><span class="l">Value in N years, tax-free</span><span class="v" id="fvRoth">–</span></div>
+            <div class="rrow"><span class="l">Break-even withdrawal rate</span><span class="v" id="be">–</span></div>
+            <div class="rrow"><span class="l">Tax if left pre-tax</span><span class="v" id="taxLater">–</span></div>
+</div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <p class="disclaim"><b>Federal estimate only.</b> State tax, the 3.8% net investment income tax, IRMAA Medicare surcharges, the pro-rata rule when a pre-tax IRA balance exists on 31 December, and the five-year clock for each conversion are not modelled. A conversion cannot be undone — recharacterisation of conversions ended in 2018 — so confirm the numbers with a CPA before filing.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h2>First, the four dates</h2>
+    <p>The <b>2027 Quarterly Tax &amp; Deduction Quick-Start Kit</b> turns one profit figure into the four payment amounts, with 24 deductions on their Schedule C lines. Pay $0 or what it is worth to you.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/quarterly-tax-quickstart-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <aside class="promo">
+    <span class="promo-tag">Excel template · US$14</span>
+    <h2>And the year behind the number</h2>
+    <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b>: a 1,000-row ledger, profit by month and quarter, a tax estimate on the 2027 bracket ladder, the four due dates, and 16 deductions solo operators miss.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <p class="promo-note">All downloads come from the same publisher as this site. The calculator above stays free and takes no email.</p>
+</section>
+
+  <section class="sec">
+    <h2>Why filling a bracket beats converting "a lot"</h2>
+    <p class="sub">The rate on the last dollar decides the whole conversion.</p>
+    <div class="tw"><table>
+      <caption>2027 single brackets and the room above a $60,000 taxable income</caption>
+      <thead><tr><th>Bracket</th><th class="num">Top of bracket</th><th class="num">Room left</th><th class="num">Tax on the next $10,000</th></tr></thead>
+      <tbody>
+        <tr><td>10%</td><td class="num">$12,800</td><td class="num">$0</td><td class="num">$0</td></tr>
+        <tr class="hi"><td>12%</td><td class="num">$52,025</td><td class="num">$0</td><td class="num">$0</td></tr>
+        <tr><td>22%</td><td class="num">$109,125</td><td class="num">$49,125</td><td class="num">$2,200</td></tr>
+        <tr><td>24%</td><td class="num">$208,325</td><td class="num">$148,325</td><td class="num">$2,400</td></tr>
+        <tr><td>32%</td><td class="num">$264,550</td><td class="num">$204,550</td><td class="num">$3,200</td></tr>
+      </tbody>
+    </table></div>
+    <p>At $60,000 of taxable income the 12% bracket is already gone, so the first conversion dollars cost 22%. A $50,000 conversion stays entirely inside 22% and costs $11,000. Push another $49,000 and the next dollars cost 24% — a 2-point jump that rarely pays unless the alternative is a 32% retirement rate.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>The rate comparison, stated plainly</h3>
+        <p>Converting pays off when the rate you pay now is lower than the rate you would pay on the same dollars later. Pay 22% now and withdraw at 22% later and the two paths tie, before state tax and before the value of tax-free growth on the money you used to pay the tax. That last part is the real edge: paying the tax from a taxable account effectively shelters more.</p></div>
+      <div class="card warn"><h3>What breaks a ladder</h3>
+        <p>Converting while still working at a high salary, converting a year you sell a house, or converting without checking a pre-tax IRA balance on 31 December (the pro-rata rule taxes a share of the conversion) all turn a clean 22% conversion into a 30% one. Each conversion also starts its own five-year clock for penalty-free withdrawal of the converted amount before 59½.</p></div>
+    </div>
+
+    <h3>How the ladder runs in practice</h3>
+    <ol class="steps">
+      <li><b>Retire, then convert before Social Security.</b> The window between your last paycheck and your first benefit is usually the lowest-income year you will have.</li>
+      <li><b>Convert to the top of the bracket you accept.</b> Recalculate in December once the year's income is known, not in January on a guess.</li>
+      <li><b>Pay the tax from taxable savings.</b> Withholding from the conversion shrinks the amount that reaches the Roth and, before 59½, can trigger a penalty.</li>
+      <li><b>Repeat for five years, then withdraw.</b> Each conversion's five-year clock is separate from the account's own five-year clock.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Is there an income limit on Roth conversions?</summary><div class="a"><p>No. The income limits apply to Roth contributions, not conversions. A high earner can convert any amount; the constraint is the tax bill and, if a pre-tax IRA balance exists on 31 December, the pro-rata rule.</p></div></details>
+    <details class="faq"><summary>Can I undo a conversion if the market drops?</summary><div class="a"><p>Not since 2018. Recharacterisation of conversions was repealed, so the tax is locked in once the year ends. Convert in tranches through the year, or convert after a decline rather than before one.</p></div></details>
+    <details class="faq"><summary>Does a conversion affect Medicare premiums?</summary><div class="a"><p>Yes, two years later. IRMAA is based on modified adjusted gross income from two years prior, and a large conversion can raise Part B and D premiums for a year. The thresholds are not indexed generously, so check them before a big conversion.</p></div></details>
+    <details class="faq"><summary>What is the five-year rule exactly?</summary><div class="a"><p>Two rules share the name. Each conversion has its own five-year clock before the converted principal can be withdrawn penalty-free before 59½, and the account has a five-year clock before earnings come out tax-free. Both are measured from 1 January of the conversion year.</p></div></details>
+    <details class="faq"><summary>Should I convert if I expect a lower rate later?</summary><div class="a"><p>Then the conversion probably does not pay on rate alone. It can still make sense for heirs, for state-tax reasons if you plan to move, or to reduce future RMDs — but those are different arguments and should be priced separately.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="401k-roth-ira-calculator.html">401(k) vs Roth IRA<span>Tax timing on contributions</span></a><a href="backdoor-roth-ira-tax-calculator.html">Backdoor Roth pro-rata<span>The same pro-rata rule</span></a><a href="solo-401k-vs-sep-ira-calculator.html">Solo 401(k) vs SEP<span>Where the pre-tax money sits</span></a><a href="us-capital-gains-tax-2027.html">Capital gains 2027<span>Stacking gains on ordinary income</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRS Rev. Proc. 2026-35 — 2027 rate schedules and standard deduction ($16,600 single)</li><li>IRC §408A(d)(3) — conversion taxation; §408A(d)(3)(F) — no recharacterisation of conversions</li><li>IRC §408(d)(2) and Form 8606 — pro-rata rule for after-tax IRA basis</li><li>IRC §408A(d)(2) — five-year rule for qualified distributions</li><li>CMS — 2027 IRMAA thresholds (published with the 2027 Medicare premium notice)</li></ul>
+    <p>Compiled December 11, 2026. Federal only; state tax on conversions ranges from 0% to over 10% and can decide the answer.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+var getStatus = group('status', function(){ calc(); });
+
+function calc(){
+  var st = getStatus() || 'single';
+  var base = Math.max(0, N('base'));
+  var conv = Math.max(0, N('conv'));
+  var r = clamp(N('ret'), 0, 20) / 100;
+  var n = clamp(N('years'), 1, 50);
+  var future = clamp(N('future'), 0, 60) / 100;
+  var br = BR27[st];
+
+  var before = taxB(base, br);
+  var after = taxB(base + conv, br);
+  var tax = after - before;
+  var eff = conv > 0 ? tax / conv : 0;
+  var marg = margB(base, br);
+
+  var room12 = Math.max(0, br[1][0] - base);
+  var room22 = Math.max(0, br[2][0] - base);
+  var fvRoth = conv * Math.pow(1 + r, n);
+  var taxLater = fvRoth * future;
+
+  T('big', usd(tax));
+  T('bigk', 'Federal tax on the conversion');
+  T('sub', usd(conv) + ' converted at a ' + (eff * 100).toFixed(1) + '% effective rate');
+  T('b10', usd(br[0][0]));
+  T('b12', usd(br[1][0]));
+  T('room12', usd(room12));
+  T('room22', usd(room22));
+  T('tax', usd(tax));
+  T('eff', (eff * 100).toFixed(2) + '%');
+  T('marg', (marg * 100).toFixed(0) + '%');
+  T('fvRoth', usd(fvRoth));
+  T('be', (future * 100).toFixed(1) + '%');
+  T('taxLater', usd(taxLater) + ' at withdrawal');
+
+  var msg;
+  if (conv > room12 && base < br[1][0]) {
+    msg = 'The conversion starts in the 12% bracket and runs into 22%. Converting only ' + usd(room12) + ' would stay at 12% — the rest could wait a year.';
+  } else if (eff * 100 > marg * 100 + 0.5) {
+    msg = 'The effective rate (' + (eff * 100).toFixed(1) + '%) is close to the marginal rate (' + (marg * 100).toFixed(0) + '%) because the whole conversion sits in one bracket. Compare that with your expected ' + (future * 100).toFixed(0) + '% later: converting pays only if today is lower.';
+  } else {
+    msg = 'This conversion stays inside the ' + (marg * 100).toFixed(0) + '% bracket. It pays if the money would otherwise come out above ' + (eff * 100).toFixed(1) + '% — and ' + usd(fvRoth) + ' would grow tax-free for ' + n + ' years.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

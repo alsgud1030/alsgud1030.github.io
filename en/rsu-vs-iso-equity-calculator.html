@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>RSU vs ISO Calculator 2027 | After-Tax Value, AMT and Qualifying Sale</title>
+<meta name="description" content="RSUs are taxed as wages at vest; ISOs defer the spread into the AMT and can turn it into long-term capital gain. Compare both at the same share price, including the AMT bill and the credit it creates.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/rsu-vs-iso-equity-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="RSU or ISO: the same shares, three different tax bills">
+<meta property="og:description" content="Ordinary income at vest against the AMT spread and a qualifying disposition.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/rsu-vs-iso-equity-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"RSU vs ISO","item":"https://alsgud1030.github.io/en/rsu-vs-iso-equity-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@type":"FAQPage","@context":"https://schema.org","mainEntity":[
+{"@type":"Question","name":"Do I pay tax when I exercise ISOs?","acceptedAnswer":{"@type":"Answer","text":"Not for regular income tax, if you hold the shares. The bargain element is an AMT preference item in the year of exercise, so the tax can appear through the alternative minimum tax instead."}},
+{"@type":"Question","name":"What makes an ISO sale qualifying?","acceptedAnswer":{"@type":"Answer","text":"More than two years from grant and more than one year from exercise. The entire gain over the exercise price is then long-term capital gain."}},
+{"@type":"Question","name":"Is the AMT I pay lost?","acceptedAnswer":{"@type":"Answer","text":"No. It becomes a minimum tax credit that carries forward indefinitely and is used when regular tax exceeds tentative minimum tax in a later year."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 40</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">RSU vs ISO</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>2027 federal</span><i></i><span>RSU: wages at vest</span><i></i><span>ISO: AMT at exercise</span></div>
+    <h1>Same shares,<br>three <em>different</em> tax bills</h1>
+    <p class="lede">An RSU is taxed as salary the day it vests, at your ordinary rate. An ISO is not taxed at exercise — the spread goes into the alternative minimum tax instead, and if you hold long enough the whole gain becomes long-term capital gain. Sell too early and the ISO behaves like the RSU, only worse.</p>
+    <div class="tagrow"><span class="tag">AMT 26/28%</span><span class="tag blue">2 years / 1 year</span><span class="tag">Credit carryforward</span><span class="tag gray">Federal estimate</span></div>
+  </section>
+
+  <section class="notice"><b>An ISO exercise can cost cash in a year with no sale.</b> The AMT is due with that year's return even though you have not sold a share. If the stock then falls, you owe tax on a gain that no longer exists — and the credit can take years to recover. That is the risk the qualifying disposition is paid for.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>After-tax value at the same sale price</h2>
+        <p>RSU vests at today's price; ISO is exercised at the strike and sold after the holding period.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Filing status</span></div>
+          <div class="inrow"><div class="chips" data-group="status"><button class="chip" type="button" data-v="single" aria-pressed="true">Single</button><button class="chip" type="button" data-v="mfj" aria-pressed="false">Married, joint</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Shares</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="shares" class="num" type="number" inputmode="numeric" min="1" step="100" value="1000" aria-label="Shares"><span class="unit">shares</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Exercise price (ISO) / grant price</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="strike" class="num" type="number" inputmode="decimal" min="0" step="1" value="10" aria-label="Exercise price"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Price at vest / exercise</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="fmv" class="num" type="number" inputmode="decimal" min="0" step="1" value="40" aria-label="Price at exercise"><span class="unit">USD</span></div></div><p class="note">RSU income and the ISO bargain element both use this price.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Price when you sell</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="sale" class="num" type="number" inputmode="decimal" min="0" step="1" value="60" aria-label="Sale price"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Ordinary marginal rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="ord" class="num" type="number" inputmode="decimal" min="0" max="50" step="0.1" value="32" aria-label="Ordinary rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Long-term capital gain rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="ltcg" class="num" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="15" aria-label="Capital gain rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">08</span><span class="txt">State rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="state" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="5" aria-label="State rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">09</span><span class="txt">Other taxable income (for AMT)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="other" class="num" type="number" inputmode="numeric" min="0" step="1000" value="200000" aria-label="Other income"><span class="unit">USD</span></div></div>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Better after-tax outcome</div>
+            <div class="big"><span id="big">–</span><small></small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow strong"><span class="l">RSU net (sold after vest)</span><span class="v" id="rsu">–</span></div>
+            <div class="rrow"><span class="l">RSU income at vest</span><span class="v" id="rsuInc">–</span></div>
+            <div class="rrow"><span class="l">RSU tax (ordinary + gain)</span><span class="v" id="rsuTax">–</span></div>
+            <div class="rrow"><span class="l">ISO bargain element</span><span class="v" id="spread">–</span></div>
+            <div class="rrow strong"><span class="l">ISO qualifying net (held 1 yr+)</span><span class="v" id="isoQ">–</span></div>
+            <div class="rrow strong"><span class="l">ISO sold at exercise price (disqualifying)</span><span class="v" id="isoD">–</span></div>
+            <div class="rrow"><span class="l">AMT due at exercise</span><span class="v" id="amt">–</span></div>
+            <div class="rrow"><span class="l">AMT credit carried forward</span><span class="v" id="credit">–</span></div>
+            <div class="rrow"><span class="l">AMT as a share of the spread</span><span class="v" id="tie">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="disclaim"><b>Federal and state estimate.</b> Assumes a same-year RSU vest and sale, an ISO exercised and held past both holding periods for the qualifying case, no other AMT adjustments beyond the ISO spread, and no 83(b) election. The NIIT, additional Medicare tax, ISO $100,000 annual vesting limit and basis-tracking on Form 3921 are not modelled.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Excel + guide · US$12</span>
+    <h2>Where the proceeds land next</h2>
+    <p>The <b>2027 401(k) vs Roth IRA &amp; Backdoor Roth Planner</b> takes an equity year and prices the follow-on decision: the pre-tax versus Roth path on the same budget, the 2027 limits from your age, and the conversion ladder for the years after the vest.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/401k-roth-backdoor-planner-2027" target="_blank" rel="noopener noreferrer">Download the planner — $12 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+</section>
+
+  <section class="sec">
+    <h2>One table, three tax outcomes</h2>
+    <div class="tw"><table>
+      <caption>1,000 shares at $40, sold at $60, ordinary 32% + 5% state, LTCG 15% + 5%</caption>
+      <thead><tr><th>Item</th><th class="num">RSU</th><th class="num">ISO qualifying</th><th class="num">ISO sold early</th></tr></thead>
+      <tbody>
+        <tr><td>Income at vest / exercise</td><td class="num">$40,000 wages</td><td class="num">$30,000 AMT spread</td><td class="num">$30,000 wages</td></tr>
+        <tr><td>Cash to exercise</td><td class="num">$0</td><td class="num">$10,000</td><td class="num">$10,000</td></tr>
+        <tr><td>Tax on the ordinary part</td><td class="num">$14,800</td><td class="num">AMT instead</td><td class="num">$11,100</td></tr>
+        <tr><td>Tax on the gain</td><td class="num">$4,000 at 20%</td><td class="num">$10,000 at 20%</td><td class="num">$0</td></tr>
+        <tr class="hi"><td>After tax</td><td class="num">$41,200</td><td class="num">$40,000 less AMT</td><td class="num">$18,900</td></tr>
+      </tbody>
+    </table></div>
+    <p>The qualifying ISO ends up roughly level with the RSU on these numbers — the long-term rate is lower, but it applies to a larger gain and you had to fund the strike and the AMT. What makes the ISO win is a <b>long holding period with strong appreciation</b>: the larger the gain, the more the 20-point rate gap is worth.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>The AMT exemption, 2027</h3>
+        <p>$93,000 single, $144,700 joint, phasing out at 25% of AMTI above $515,950 (single) or $1,031,900 (joint). The 26% rate applies up to $252,500 of base and 28% above it. A large exercise pushes AMTI up and can also shrink the exemption.</p></div>
+      <div class="card warn"><h3>Sell early and the spread is wages</h3>
+        <p>A disqualifying sale turns the bargain element into ordinary income in the year of sale, reported on the W-2. The AMT preference reverses, so the earlier AMT becomes a credit. The net is usually worse than an RSU because you also funded the strike price.</p></div>
+    </div>
+
+    <h3>What to watch before you exercise</h3>
+    <ol class="steps">
+      <li><b>The 90% rule.</b> Only $100,000 of ISO value (at grant) can first become exercisable in any year; the excess is treated as an NSO.</li>
+      <li><b>Cash for the tax, not just the strike.</b> The AMT is due with the return even though nothing was sold. Model the AMT before the exercise date, not after.</li>
+      <li><b>Falling stock.</b> There is no do-over. A disqualifying sale in a later year can recover the AMT credit, but the loss is real.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Is the AMT money gone?</summary><div class="a"><p>No. It becomes a minimum tax credit carried forward indefinitely and used in a year when regular tax exceeds tentative minimum tax — typically after the ISO shares are sold.</p></div></details>
+    <details class="faq"><summary>Do I pay tax on the RSU twice?</summary><div class="a"><p>No. The vest value is wages and becomes your basis; only the change in price afterwards is a capital gain or loss. Selling at vest leaves almost no capital gain.</p></div></details>
+    <details class="faq"><summary>Why is the ISO tax higher than the RSU at the same price?</summary><div class="a"><p>Because the ISO gain is measured from the strike, not from the exercise price. You pay long-term rates, but on $50,000 rather than $20,000, and you funded $10,000 of strike price in cash.</p></div></details>
+    <details class="faq"><summary>Can I exercise early and hold?</summary><div class="a"><p>Yes, but the clock is two years from grant and one year from exercise. Early exercise near grant can start the clock sooner; the tax risk is that the AMT is calculated on a spread that may later disappear.</p></div></details>
+    <details class="faq"><summary>Does the state follow the federal AMT?</summary><div class="a"><p>Some states have their own AMT, and a few tax ISO spread at exercise even when the federal government does not. Check the state treatment before exercising a large block.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="rsu-tax-withholding-calculator.html">RSU withholding<span>The 22% shortfall</span></a><a href="us-capital-gains-tax-2027.html">Capital gains 2027<span>Rates on the gain</span></a><a href="roth-conversion-ladder-calculator.html">Roth conversion ladder<span>A high-income year</span></a><a href="estimated-tax-safe-harbor-calculator.html">Safe harbor<span>The AMT due date</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRC §83 — property transferred for services; ordinary income at vest</li><li>IRC §421, §422 — ISO requirements, qualifying disposition, $100,000 limit</li><li>IRC §55, §56 — AMT exemption, 26/28% rates, ISO adjustment</li><li>IRC §53 — minimum tax credit carryforward</li><li>IRS Rev. Proc. 2026-35 — 2027 AMT exemption ($93,000 / $144,700), phase-out thresholds and 28% breakpoint</li></ul>
+    <p>Compiled December 12, 2026. Federal and state estimate only; confirm with a CPA before a large exercise.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+var getStatus = group('status', function(){ calc(); });
+
+var AMT_EX = { single: 93000, mfj: 144700 };
+var AMT_PH = { single: 515950, mfj: 1031900 };
+var AMT_28 = { single: 252500, mfj: 252500 };
+
+function calc(){
+  var st = getStatus() || 'single';
+  var sh = Math.max(0, N('shares'));
+  var strike = Math.max(0, N('strike'));
+  var fmv = Math.max(0, N('fmv'));
+  var sale = Math.max(0, N('sale'));
+  var ord = clamp(N('ord'), 0, 60) / 100;
+  var ltcg = clamp(N('ltcg'), 0, 40) / 100;
+  var stR = clamp(N('state'), 0, 20) / 100;
+  var other = Math.max(0, N('other'));
+
+  var vestValue = sh * fmv;
+  var rsuOrdTax = vestValue * (ord + stR);
+  var rsuGain = Math.max(0, sh * (sale - fmv));
+  var rsuCapTax = rsuGain * (ltcg + stR);
+  var rsuNet = sh * sale - rsuOrdTax - rsuCapTax;
+
+  var spread = Math.max(0, sh * (fmv - strike));
+  var exerciseCost = sh * strike;
+
+  var std = STD27[st] || STD27.single;
+  var regTaxable = Math.max(0, other - std);
+  var regTax = taxB(regTaxable, BR27[st]);
+  var amti = other + spread;
+  var ex = Math.max(0, AMT_EX[st] - 0.25 * Math.max(0, amti - AMT_PH[st]));
+  var amtBase = Math.max(0, amti - ex);
+  var tmt = 0.26 * Math.min(amtBase, AMT_28[st]) + 0.28 * Math.max(0, amtBase - AMT_28[st]);
+  var amt = Math.max(0, tmt - regTax);
+
+  var isoGainQ = Math.max(0, sh * (sale - strike));
+  var isoQTax = isoGainQ * (ltcg + stR);
+  var isoQNet = sh * sale - exerciseCost - isoQTax - amt;
+
+  var disqOrd = spread;
+  var isoDTax = disqOrd * (ord + stR);
+  var isoDNet = sh * fmv - exerciseCost - isoDTax;
+
+  var best = Math.max(rsuNet, isoQNet, isoDNet);
+  var amtShare = spread > 0 ? amt / spread * 100 : 0;
+
+  T('big', best === rsuNet ? 'RSU' : (best === isoQNet ? 'ISO, held' : 'ISO, sold early'));
+  T('bigk', 'Highest after-tax value');
+  T('sub', 'RSU ' + usd(rsuNet) + ' · ISO held ' + usd(isoQNet) + ' · ISO early ' + usd(isoDNet));
+  T('rsu', usd(rsuNet));
+  T('rsuInc', usd(vestValue));
+  T('rsuTax', usd(rsuOrdTax + rsuCapTax));
+  T('spread', usd(spread));
+  T('isoQ', usd(isoQNet));
+  T('isoD', usd(isoDNet));
+  T('amt', usd(amt));
+  T('credit', usd(amt));
+  T('tie', amtShare.toFixed(1) + '%');
+
+  var msg;
+  if (amt > 0) {
+    msg = 'Exercising creates ' + usd(amt) + ' of AMT with no sale. The held ISO nets ' + usd(isoQNet) + ' against the RSU\'s ' + usd(rsuNet) + '; the AMT is recovered as a credit only in later years when regular tax exceeds tentative minimum tax.';
+  } else if (isoQNet >= rsuNet) {
+    msg = 'No AMT is due at this spread with ' + usd(other) + ' of other income. Holding the ISO past one year from exercise beats the RSU by ' + usd(isoQNet - rsuNet) + ', because the gain over the strike is taxed at ' + ((ltcg + stR) * 100).toFixed(0) + '% instead of ' + ((ord + stR) * 100).toFixed(0) + '%.';
+  } else {
+    msg = 'The RSU nets ' + usd(rsuNet - isoQNet) + ' more than a held ISO at this price. ISOs only pull ahead when the share price rises well beyond the exercise price, because the rate gap applies to the whole spread from the strike.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

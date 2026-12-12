@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>자동차 리스 잔존가치 계산 2027 | 월 리스료와 인수·반납 총비용</title>
+<meta name="description" content="잔존가치율을 높이면 월 리스료는 줄지만 인수 가격은 올라갑니다. 차량가·잔존가치율·기간·금리로 월 리스료와 총비용을 계산하고, 같은 조건의 할부와 비교합니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/guides/car-lease-residual-value.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='44' font-family='sans-serif' font-size='28' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%EA%B0%80%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="생활·금융 가이드">
+<meta property="og:title" content="리스 잔존가치, 월 리스료를 낮추는 대신 무엇을 사는가">
+<meta property="og:description" content="잔존가치율·기간·금리로 월 리스료와 인수·반납 총비용을 계산합니다.">
+<meta property="og:url" content="https://alsgud1030.github.io/guides/car-lease-residual-value.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"생활·금융 가이드","item":"https://alsgud1030.github.io/guides/"},
+{"@type":"ListItem","position":2,"name":"리스 잔존가치","item":"https://alsgud1030.github.io/guides/car-lease-residual-value.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"자동차 리스 잔존가치 계산","description":"잔존가치율과 기간, 금리로 월 리스료와 인수·반납 총비용을 계산합니다.","datePublished":"2026-12-12","dateModified":"2026-12-12","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"생활·금융 가이드"},"mainEntityOfPage":"https://alsgud1030.github.io/guides/car-lease-residual-value.html"}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">가</span><span>생활·금융 가이드</span></a>
+    <nav class="topnav" aria-label="주요 페이지">
+      <a href="index.html">전체 50개</a><a href="../finance/">금융 계산기</a><a href="../2027/">2027 계산기</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="현재 위치">
+    <a href="./">가이드</a><span class="sep">›</span><span class="here">리스 잔존가치</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>자동차 리스</span><i></i><span>잔존가치 40~60%</span><i></i><span>인수 vs 반납</span></div>
+    <h1>월 30만 원 낮춘 리스료,<br>마지막에 <em>한꺼번에</em> 냅니다</h1>
+    <p class="lede">리스는 차값 전체가 아니라 <b>타는 동안 줄어든 가치</b>만큼 내는 구조입니다. 잔존가치율을 높게 잡으면 월 리스료가 내려가지만, 계약 끝에 그만큼 비싼 값으로 인수하거나 반납해야 합니다. 잔존가치·기간·금리에 따라 총비용이 어떻게 달라지는지 비교하세요.</p>
+    <div class="tagrow"><span class="tag">감가상각 + 금융비용</span><span class="tag blue">인수·반납 비교</span><span class="tag">할부와 총비용</span><span class="tag gray">참고용</span></div>
+  </section>
+
+  <section class="notice"><b>리스료는 협상 대상입니다.</b> 같은 차라도 잔존가치율을 5%포인트 높이면 월 리스료가 몇만 원씩 내려갑니다. 다만 계약서의 잔존가치는 인수 가격과 같으므로, 반납할 계획이라면 높은 잔존가치가 유리하고 인수할 계획이라면 낮은 쪽이 유리합니다. 주행거리 초과·정비 상태에 따른 반납 위약금도 계약서에 함께 적혀 있습니다.</section>
+
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">차</span>
+    <div>
+      <h2>월 리스료와 총비용</h2>
+      <p>감가상각액에 평균 잔액 기준 금융비용을 더해 월 리스료를 계산합니다.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">차량 가격 (취득세 포함)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="price" class="num" type="number" inputmode="numeric" min="0" step="1000000" value="45000000" aria-label="차량 가격"><span class="unit">원</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">잔존가치율</span></div>
+          <div class="inrow"><div class="chips" data-group="res"><button class="chip" type="button" data-v="40" aria-pressed="false">40%</button><button class="chip" type="button" data-v="45" aria-pressed="true">45%</button><button class="chip" type="button" data-v="50" aria-pressed="false">50%</button><button class="chip" type="button" data-v="55" aria-pressed="false">55%</button></div></div><p class="note">국산 중형차 4년 기준 40~50%, 수입차는 모델별 편차가 큽니다.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">리스 기간</span></div>
+          <div class="inrow"><div class="chips" data-group="months"><button class="chip" type="button" data-v="36" aria-pressed="false">36개월</button><button class="chip" type="button" data-v="48" aria-pressed="true">48개월</button><button class="chip" type="button" data-v="60" aria-pressed="false">60개월</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">리스 금리 (연)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="apr" class="num" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="6.5" aria-label="리스 금리"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">보증금</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="dep" class="num" type="number" inputmode="numeric" min="0" step="1000000" value="0" aria-label="보증금"><span class="unit">원</span></div></div><p class="note">보증금을 내면 그만큼 금융비용이 줄어 월 리스료가 내려갑니다. 계약 종료 시 돌려받습니다.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">반납 시 위약금 (주행 초과·정비)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="penalty" class="num" type="number" inputmode="numeric" min="0" step="100000" value="0" aria-label="반납 위약금"><span class="unit">원</span></div></div>
+        </div>
+
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">월 리스료</div>
+    <div class="big"><span id="big">–</span><small></small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body">
+            <div class="rrow strong"><span class="l">월 리스료</span><span class="v" id="monthly">–</span></div>
+            <div class="rrow"><span class="l">감가상각분</span><span class="v" id="dep0">–</span></div>
+            <div class="rrow"><span class="l">금융비용분</span><span class="v" id="fin0">–</span></div>
+            <div class="rrow"><span class="l">기간 총 리스료</span><span class="v" id="total">–</span></div>
+            <div class="rrow strong"><span class="l">잔존가치(인수 가격)</span><span class="v" id="rv">–</span></div>
+            <div class="rrow"><span class="l">인수 시 총지출</span><span class="v" id="buy">–</span></div>
+            <div class="rrow"><span class="l">반납 시 총지출</span><span class="v" id="give">–</span></div>
+            <div class="rrow"><span class="l">할부 월 납입(같은 금리)</span><span class="v" id="loan">–</span></div>
+            <div class="rrow"><span class="l">할부 후 매각 시 순비용</span><span class="v" id="loanNet">–</span></div>
+            <div class="rrow"><span class="l">잔존가치 5%p 오르면 월</span><span class="v" id="delta">–</span></div>
+</div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+
+<p class="disclaim"><b>참고용 자료입니다.</b> 실제 리스료에는 취득세·등록비·탁송료, 보험료(별도 또는 포함), 정비 패키지, 수수료가 붙어 계산보다 높게 나옵니다. 금융비용은 평균 잔액 방식으로 단순화했고, 리스사별 산정 방식(원리금균등·잔존가치 일시상환)에 따라 차이가 있습니다.</p>
+
+<section class="sec">
+  <h2>잔존가치율이 총비용을 바꾸는 방식</h2>
+  <div class="tw"><table><caption>차량가 4,500만 원, 48개월, 금리 6.5%</caption>
+  <thead><tr><th>잔존가치율</th><th class="num">월 리스료</th><th class="num">총 리스료</th><th class="num">인수 가격</th></tr></thead>
+  <tbody>
+  <tr><td>40%</td><td class="num">약 73만 원</td><td class="num">3,519만 원</td><td class="num">1,800만 원</td></tr>
+  <tr class="hi"><td>45%</td><td class="num">약 69만 원</td><td class="num">3,322만 원</td><td class="num">2,025만 원</td></tr>
+  <tr><td>50%</td><td class="num">약 65만 원</td><td class="num">3,127만 원</td><td class="num">2,250만 원</td></tr>
+  <tr><td>55%</td><td class="num">약 61만 원</td><td class="num">2,931만 원</td><td class="num">2,475만 원</td></tr>
+  </tbody></table></div>
+  <p>잔존가치율이 5%포인트 오르면 월 리스료는 4만 원가량 내려가지만 인수 가격은 225만 원 올라갑니다. 4년을 타고 반납한다면 <b>총 리스료가 200만 원 줄어드는 효과</b>가 있고, 인수한다면 결국 차값 전부를 내는 셈이라 차이는 금융비용 차이로 줄어듭니다.</p>
+</section>
+<section class="sec">
+  <h2>리스와 할부, 무엇이 다른가</h2>
+  <ul>
+    <li><b>소유권.</b> 할부는 처음부터 내 차, 리스는 계약 기간 동안 리스사 명의입니다. 리스 중에는 차량 담보 대출이나 매각이 어렵습니다.</li>
+    <li><b>세금.</b> 개인은 리스료에 부가세가 붙고, 할부는 차량 구입 시 취득세를 냅니다. 사업자는 리스료를 비용으로 처리할 수 있어 부가세 환급과 비용 인식이 가능합니다.</li>
+    <li><b>보험·정비.</b> 리스는 보험 가입 의무와 정비 조건이 계약에 묶여 있어 자유도가 낮습니다. 그 대신 반납만 하면 처분 고민이 없습니다.</li>
+    <li><b>총비용.</b> 4년 뒤 매각가가 잔존가치보다 높다면 할부가, 낮다면 리스가 유리합니다. 중고차 시세가 잔존가치를 밑도는 모델(수입차 일부)은 리스 쪽이 안전합니다.</li>
+  </ul>
+  <div class="card warn"><h3>반납 위약금을 먼저 확인하세요</h3><p>연간 주행거리를 넘기면 ㎞당 수십~수백 원, 외판 손상은 부위당 수십만 원이 청구됩니다. 4년 4만 ㎞ 계약에 5만 ㎞를 탔다면 위약금만 수십만~백여만 원입니다. 예상 주행거리를 넉넉히 잡아 계약하는 편이 총비용 면에서 유리합니다.</p></div>
+</section>
+
+<div class="sec">
+  <h2>자주 묻는 질문</h2>
+<details class="faq"><summary>잔존가치가 높으면 무조건 유리한가요?</summary><div class="a"><p>반납할 계획이면 유리하고, 인수할 계획이면 불리합니다. 잔존가치는 곧 인수 가격이라, 높게 잡힌 차는 마지막에 더 많은 돈을 내야 합니다. 계약 전에 인수 가격과 중고 시세를 비교하세요.</p></div></details>
+<details class="faq"><summary>보증금을 내면 이득인가요?</summary><div class="a"><p>금융비용이 줄어 월 리스료가 내려가지만, 그 돈을 다른 곳에 굴릴 수 있는 수익률과 비교해야 합니다. 보증금 500만 원으로 월 3만 원을 아낀다면 연 7% 수준의 효과입니다.</p></div></details>
+<details class="faq"><summary>리스 중에 사고가 나면?</summary><div class="a"><p>수리 후 반납하면 감가상각 손해액을 청구하는 경우가 많습니다. 계약서의 사고 처리 조항을 확인하고, 렌터카 대차료와 휴차료 조건도 함께 보세요.</p></div></details>
+<details class="faq"><summary>개인사업자가 리스하면 세금이 줄어드나요?</summary><div class="a"><p>리스료 중 보험·정비 등 운행 비용은 비용으로 인정되지만, 차량 취득에 해당하는 부분은 업무 사용 비율만큼만 인정됩니다. 업무용 승용차 관련 비용 한도(연 1,500만 원 등)도 적용됩니다.</p></div></details>
+<details class="faq"><summary>중도 해지하면 어떻게 되나요?</summary><div class="a"><p>남은 리스료 전액에 중도해지 수수료가 붙습니다. 48개월 계약을 24개월에 해지하면 남은 24개월분을 한꺼번에 부담하는 구조가 많습니다. 기간을 짧게 잡고 월 리스료를 올리는 편이 나을 수 있습니다.</p></div></details>
+</div>
+
+<div class="sec">
+  <h2>함께 보면 좋은 자료</h2>
+  <div class="rel"><a href="car-lease-vs-rent-vs-loan-tco.html">리스 vs 렌트 vs 할부<span>4년 총비용 비교</span></a><a href="../2027/car-tax.html">자동차세 계산<span>배기량별 연세액</span></a><a href="auto-insurance-tips.html">자동차보험 할인<span>12개 특약</span></a><a href="minus-vs-credit-loan.html">마이너스통장 vs 신용대출<span>금융비용 비교</span></a></div>
+</div>
+
+<div class="sec">
+  <h2>자료와 기준</h2>
+  <div class="src"><ul><li>리스료 산식 — 감가상각액((차량가 − 잔존가치) ÷ 기간) + 평균 잔액 기준 금융비용</li><li>여신금융협회 자동차금융 안내 — 리스·할부 상품 구조와 중도해지 조건</li><li>국세청 — 업무용 승용차 관련 비용 한도와 리스료 손금 인정 기준</li></ul>
+  <p>2026년 12월 12일 확인 기준입니다. 실제 견적은 리스사·캐피탈사별로 다르므로 두 곳 이상 비교하세요.</p></div>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>운영 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">개인정보처리방침</a>
+    <a href="https://alsgud1030.github.io/">alsgud1030.github.io</a>
+    <span class="sp">© 2026 생활·금융 가이드</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10"></script>
+<script>
+var getRes = group('res', function(){ calc(); });
+var getMonths = group('months', function(){ calc(); });
+
+function leaseMonthly(price, rvRate, n, apr, dep){
+  var rv = price * rvRate / 100;
+  var dep0 = (price - dep - rv) / n;
+  var fin0 = ((price - dep) + rv) / 2 * (apr / 100) / 12;
+  return { rv: rv, dep0: dep0, fin0: fin0, monthly: dep0 + fin0 };
+}
+
+function calc(){
+  var price = Math.max(0, N('price'));
+  var rvRate = parseFloat(getRes() || '45');
+  var n = clamp(parseFloat(getMonths() || '48'), 12, 84);
+  var apr = clamp(N('apr'), 0, 30);
+  var dep = Math.max(0, N('dep'));
+  var penalty = Math.max(0, N('penalty'));
+
+  var a = leaseMonthly(price, rvRate, n, apr, dep);
+  var b = leaseMonthly(price, rvRate + 5, n, apr, dep);
+  var total = a.monthly * n;
+  var buy = total + a.rv;
+  var give = total + penalty;
+
+  var i = apr / 100 / 12;
+  var loanPay = pmt(price, i, n);
+  var loanTotal = loanPay * n;
+  var loanNet = loanTotal - a.rv;
+
+  T('big', num(a.monthly) + '원');
+  T('sub', num(n) + '개월 · 잔존가치 ' + rvRate + '%(' + num(a.rv) + '원) · 총 ' + num(total) + '원');
+  T('monthly', num(a.monthly) + '원');
+  T('dep0', num(a.dep0) + '원');
+  T('fin0', num(a.fin0) + '원');
+  T('total', num(total) + '원');
+  T('rv', num(a.rv) + '원');
+  T('buy', num(buy) + '원');
+  T('give', num(give) + '원');
+  T('loan', num(loanPay) + '원');
+  T('loanNet', num(loanNet) + '원');
+  T('delta', '−' + num(a.monthly - b.monthly) + '원');
+
+  var msg;
+  if (rvRate >= 50) {
+    msg = '잔존가치 ' + rvRate + '%는 반납 전제에 가까운 조건입니다. 인수 가격이 ' + num(a.rv) + '원이라, 4년 뒤 시세가 그보다 낮으면 인수하지 말고 반납하는 것이 맞습니다.';
+  } else if (rvRate <= 42) {
+    msg = '잔존가치 ' + rvRate + '%는 인수에 유리한 낮은 조건입니다. 월 리스료는 ' + num(a.monthly) + '원으로 높지만, 계약 끝에 ' + num(a.rv) + '원으로 내 차가 됩니다. 같은 조건 할부의 순비용은 ' + num(loanNet) + '원입니다.';
+  } else {
+    msg = '월 리스료 ' + num(a.monthly) + '원은 감가상각 ' + num(a.dep0) + '원과 금융비용 ' + num(a.fin0) + '원으로 되어 있습니다. 인수하면 ' + num(buy) + '원, 반납하면 ' + num(give) + '원이 총지출입니다.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

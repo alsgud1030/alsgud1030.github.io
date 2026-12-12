@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Estimated Tax Safe Harbor Calculator 2027 | 90% / 110% and the Underpayment Penalty</title>
+<meta name="description" content="You avoid the underpayment penalty by paying 90% of this year's tax or 100% of last year's (110% if AGI was over $150,000). See the required payment, the quarterly amount, and what missing it costs at today's rate.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/estimated-tax-safe-harbor-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Estimated tax safe harbor: the two numbers that end the penalty">
+<meta property="og:description" content="90% of this year or 110% of last year, split into four dates.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/estimated-tax-safe-harbor-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"Estimated tax safe harbor","item":"https://alsgud1030.github.io/en/estimated-tax-safe-harbor-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is the estimated tax safe harbor?","acceptedAnswer":{"@type":"Answer","text":"You avoid the underpayment penalty if withholding and timely estimated payments reach 90% of the current year's tax, or 100% of last year's tax (110% if last year's AGI exceeded $150,000)."}},
+{"@type":"Question","name":"When are the four payments due?","acceptedAnswer":{"@type":"Answer","text":"April 15, June 15, September 15 and January 15 of the following year. A payment is credited on the date it is made, not the date the income was earned."}},
+{"@type":"Question","name":"What happens if I miss a quarter?","acceptedAnswer":{"@type":"Answer","text":"The IRS charges interest on the underpayment for the days it was late, at the federal short-term rate plus three points, compounded daily. There is no fixed penalty amount — it is interest, so paying late costs more the longer it waits."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 40</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">Safe harbor</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>Form 1040-ES</span><i></i><span>90% / 110%</span><i></i><span>Four dates</span></div>
+    <h1>Two numbers end<br>the <em>underpayment</em> penalty</h1>
+    <p class="lede">The IRS does not require you to guess the year perfectly. Pay 90% of the tax you actually owe, or 100% of last year's tax — 110% if last year's AGI topped $150,000 — and the penalty stops. Which of the two is cheaper depends on whether this year is up or down.</p>
+    <div class="tagrow"><span class="tag">Apr · Jun · Sep · Jan</span><span class="tag blue">Withholding counts</span><span class="tag">Interest, not a fee</span><span class="tag gray">Federal only</span></div>
+  </section>
+
+  <section class="notice"><b>Withholding is treated as paid evenly through the year.</b> That is why a December bonus with heavy withholding can cure an earlier shortfall, while a December estimated payment does not retroactively fix April. If your income is uneven, raise withholding rather than making one big January payment.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Required payment and what a miss costs</h2>
+        <p>The lower of the two safe harbors governs.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Expected federal tax for 2027</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cur" class="num" type="number" inputmode="numeric" min="0" step="500" value="42000" aria-label="Expected tax"><span class="unit">USD</span></div></div><p class="note">Total tax, line 24 — after credits.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Prior year's total tax</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="prior" class="num" type="number" inputmode="numeric" min="0" step="500" value="36000" aria-label="Prior year tax"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Prior year AGI</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="agi" class="num" type="number" inputmode="numeric" min="0" step="1000" value="180000" aria-label="Prior year AGI"><span class="unit">USD</span></div></div><p class="note">Above $150,000, the prior-year harbor rises to 110%.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Withholding this year</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="wh" class="num" type="number" inputmode="numeric" min="0" step="500" value="24000" aria-label="Withholding"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Estimated payments already made</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="paid" class="num" type="number" inputmode="numeric" min="0" step="500" value="6000" aria-label="Estimated payments made"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Underpayment interest rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="7.0" aria-label="Interest rate"><span class="unit">%</span></div></div><p class="note">Federal short-term rate plus 3 points; 7% has been the recent level.</p>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Required annual payment</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">90% of this year's tax</span><span class="v" id="c90">–</span></div>
+            <div class="rrow"><span class="l">Prior-year harbor (100 / 110%)</span><span class="v" id="p100">–</span></div>
+            <div class="rrow strong"><span class="l">Safe harbor used</span><span class="v" id="req">–</span></div>
+            <div class="rrow"><span class="l">Already covered</span><span class="v" id="covered">–</span></div>
+            <div class="rrow strong"><span class="l">Still owed through estimates</span><span class="v" id="remain">–</span></div>
+            <div class="rrow"><span class="l">Per remaining quarter</span><span class="v" id="quarter">–</span></div>
+            <div class="rrow"><span class="l">Short of the harbor</span><span class="v" id="short">–</span></div>
+            <div class="rrow strong"><span class="l">Penalty if nothing more is paid</span><span class="v" id="penalty">–</span></div>
+            <div class="rrow"><span class="l">Balance due in April</span><span class="v" id="balance">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="disclaim"><b>Estimate only.</b> The penalty is computed here on a whole-year shortfall with a single rate; the real Form 2210 calculation works quarter by quarter with the rate in effect for each period. Annualized income installments, farm and fisherman rules, and the $1,000 de minimis exception are not modelled.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Excel template · US$14</span>
+    <h2>Four dates, four amounts, one sheet</h2>
+    <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> carries the four due dates and a set-aside percentage beside a 1,000-row ledger, profit by month and quarter, and a tax estimate on the 2027 bracket ladder — so the safe harbor is a number on a sheet, not a January guess.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+  <p class="promo-note">Paid download from the same publisher as this site. The calculator above stays free.</p>
+</section>
+
+  <section class="sec">
+    <h2>Which harbor to use</h2>
+    <div class="tw"><table>
+      <caption>Two routes to no penalty, 2027</caption>
+      <thead><tr><th>Route</th><th>What you must pay</th><th>Best when</th></tr></thead>
+      <tbody>
+        <tr><td>Current-year</td><td class="num">90% of 2027 tax</td><td>Income fell</td></tr>
+        <tr class="hi"><td>Prior-year, AGI ≤ $150,000</td><td class="num">100% of 2026 tax</td><td>Income rose a lot</td></tr>
+        <tr><td>Prior-year, AGI &gt; $150,000</td><td class="num">110% of 2026 tax</td><td>High earner, income rose</td></tr>
+      </tbody>
+    </table></div>
+    <p>The rule is the <b>lesser</b> of the current-year route and the prior-year route. In a year when income jumps, the prior-year number is almost always smaller and is the one to aim at — you are allowed to underpay the current year's tax as long as you clear last year's, plus 10% for high earners.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>The $1,000 exception</h3>
+        <p>No penalty applies if the tax you still owe after withholding and credits is under $1,000. That is a threshold, not a target: crossing it by a dollar exposes the whole shortfall for the year, not just the excess.</p></div>
+      <div class="card warn"><h3>State estimates are separate</h3>
+        <p>Most states run their own quarterly system with their own safe harbors and due dates, often the same four days. A federal payment does nothing for a state underpayment, and several states charge a higher rate.</p></div>
+    </div>
+
+    <h3>Fixing a shortfall late in the year</h3>
+    <ol class="steps">
+      <li><b>Increase W-4 withholding now.</b> Withholding is deemed paid ratably across the year, so a large December withholding can retroactively cover earlier quarters.</li>
+      <li><b>Make a fourth-quarter estimate by January 15.</b> It stops interest from that date but cannot undo interest already accrued on Q1–Q3.</li>
+      <li><b>File Form 2210 Schedule AI</b> if your income was genuinely back-loaded — it allocates tax to the quarter the income arrived and can remove most of the charge.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Is the penalty a flat fee?</summary><div class="a"><p>No. It is interest on each quarter's underpayment, at the federal short-term rate plus 3%, compounded daily. Paying one quarter late for 90 days costs about a quarter of the annual rate on that amount.</p></div></details>
+    <details class="faq"><summary>Does withholding count toward the harbor?</summary><div class="a"><p>Yes, and it is treated as spread evenly through the year regardless of when it was withheld — which is what makes a year-end withholding increase so effective.</p></div></details>
+    <details class="faq"><summary>I had a big capital gain in March. Which quarter?</summary><div class="a"><p>The payment is due with the June 15 installment for a Q2 event; a gain in the first quarter belongs with April 15. If the gain landed in one quarter and you pay it then, Schedule AI can keep the rest of the year out of the calculation.</p></div></details>
+    <details class="faq"><summary>Do I owe estimates if I have a W-2 job?</summary><div class="a"><p>Only if withholding does not cover the harbor — common with RSU vests, a second job, or large investment income. The fix can be additional W-4 withholding rather than quarterly payments.</p></div></details>
+    <details class="faq"><summary>What if my prior-year return is not filed yet?</summary><div class="a"><p>The prior-year harbor requires a filed return showing the tax. Without it, only the 90% current-year route is available, so file last year's return before leaning on that number.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="freelance-quarterly-tax-calculator.html">Freelance quarterly tax<span>15.3% SE tax and QBI</span></a><a href="rsu-tax-withholding-calculator.html">RSU withholding<span>Why April surprises happen</span></a><a href="us-capital-gains-tax-2027.html">Capital gains 2027<span>The gain that triggers a payment</span></a><a href="w2-vs-1099-take-home-calculator.html">W-2 vs 1099<span>Withholding against estimates</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRC §6654(d) — required annual payment, 90% and 100%/110% safe harbors</li><li>IRC §6654(l) — $150,000 AGI threshold for the 110% rule</li><li>IRC §6621, §6601 — underpayment interest rate (federal short-term plus 3 points)</li><li>IRS Form 1040-ES and Form 2210 instructions (2026 revision)</li></ul>
+    <p>Compiled December 12, 2026. Federal only; state estimated tax systems differ in thresholds, dates and rates.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+function calc(){
+  var cur = Math.max(0, N('cur'));
+  var prior = Math.max(0, N('prior'));
+  var agi = Math.max(0, N('agi'));
+  var wh = Math.max(0, N('wh'));
+  var paid = Math.max(0, N('paid'));
+  var rate = clamp(N('rate'), 0, 15) / 100;
+
+  var c90 = cur * 0.90;
+  var pct = agi > 150000 ? 1.10 : 1.00;
+  var p100 = prior * pct;
+  var req = Math.min(c90, p100);
+  var covered = wh + paid;
+  var remain = Math.max(0, req - covered);
+  var quarter = remain / 4;
+  var short = Math.max(0, cur - covered);
+
+  var penalty = 0;
+  var shares = [365, 305, 214, 92];
+  var perQ = remain / 4;
+  for (var i = 0; i < 4; i++) penalty += perQ * rate * shares[i] / 365;
+
+  var balance = Math.max(0, cur - covered);
+
+  T('big', usd(req));
+  T('sub', (req === c90 ? '90% of this year' : 'prior-year ' + (pct * 100).toFixed(0) + '%') + ' · ' + usd(remain) + ' left to pay');
+  T('c90', usd(c90));
+  T('p100', usd(p100) + ' (' + (pct * 100).toFixed(0) + '% of ' + usd(prior) + ')');
+  T('req', usd(req));
+  T('covered', usd(covered));
+  T('remain', usd(remain));
+  T('quarter', usd(quarter));
+  T('short', usd(short));
+  T('penalty', usd(penalty));
+  T('balance', usd(balance));
+
+  var msg;
+  if (short < 1000 && short > 0) {
+    msg = 'The tax still owed after withholding is ' + usd(short) + ', under the $1,000 exception, so no penalty applies even though the safe harbor is not met. Pay it with the return.';
+  } else if (remain <= 0) {
+    msg = 'Withholding and payments already cover ' + usd(covered) + ', above the ' + usd(req) + ' harbor. No penalty; any excess comes back as a refund.';
+  } else {
+    msg = 'Pay ' + usd(remain) + ' across the remaining quarters (' + usd(quarter) + ' each) to sit exactly on the harbor. Paying nothing more costs about ' + usd(penalty) + ' in interest at ' + (rate * 100).toFixed(1) + '%.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

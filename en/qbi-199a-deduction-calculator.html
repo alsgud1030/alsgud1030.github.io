@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>QBI Deduction Calculator 2027 | Section 199A, $208,300 Threshold and W-2 Limit</title>
+<meta name="description" content="The §199A deduction is 20% of qualified business income, but above $208,300 ($416,600 joint) it meets the W-2 wage limit and, for service businesses, disappears. Calculate the deduction and what the phase-in costs.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/qbi-199a-deduction-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Section 199A: 20% of profit until the wage limit arrives">
+<meta property="og:description" content="QBI, the W-2 limit, the phase-in range and the SSTB cliff.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/qbi-199a-deduction-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"QBI 199A","item":"https://alsgud1030.github.io/en/qbi-199a-deduction-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"type":"FAQPage","@context":"https://schema.org","mainEntity":[
+{"@type":"Question","name":"What is the QBI deduction for 2027?","acceptedAnswer":{"@type":"Answer","text":"20% of qualified business income from a pass-through, limited to 20% of taxable income minus net capital gain, and limited by the W-2 wage test once taxable income passes $208,300 single or $416,600 joint."}},
+{"@type":"Question","name":"Is an S-corp salary included in QBI?","acceptedAnswer":{"@type":"Answer","text":"No. Reasonable compensation paid to the owner is wages, not QBI, but those wages count in the W-2 wage limit that allows the deduction at higher income. That is the trade the entity choice is making."}},
+{"@type":"Question","name":"Do consultants and lawyers get the deduction?","acceptedAnswer":{"@type":"Answer","text":"As specified service trades or businesses they get it below the threshold and lose it entirely once taxable income passes $283,300 single or $566,600 joint."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 40</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">QBI §199A</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>IRC §199A</span><i></i><span>20% of QBI</span><i></i><span>$208,300 / $416,600</span></div>
+    <h1>20% of profit,<br>until the <em>wage test</em> arrives</h1>
+    <p class="lede">A sole proprietor, partnership or S-corp owner deducts up to 20% of qualified business income without itemizing. Below $208,300 of taxable income ($416,600 joint) that is the whole rule. Above it, the deduction is limited by the wages the business pays — and for consultants, lawyers and other service businesses, it phases out entirely.</p>
+    <div class="tagrow"><span class="tag">Below the line</span><span class="tag blue">W-2 tests</span><span class="tag">SSTB phase-out</span><span class="tag gray">Federal estimate</span></div>
+  </section>
+
+  <section class="notice"><b>Do not reduce QBI by the deduction itself.</b> QBI is the net profit after the SE tax deduction, retirement contributions and health insurance, but before the §199A deduction. Filing software handles the circularity; a spreadsheet usually gets it wrong by deducting twice.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Deduction and the limit that bites</h2>
+        <p>Enter the business numbers and the taxable income that decides which rule applies.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Filing status</span></div>
+          <div class="inrow"><div class="chips" data-group="status"><button class="chip" type="button" data-v="single" aria-pressed="true">Single</button><button class="chip" type="button" data-v="mfj" aria-pressed="false">Married, joint</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Qualified business income</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="qbi" class="num" type="number" inputmode="numeric" min="0" step="1000" value="180000" aria-label="QBI"><span class="unit">USD</span></div></div><p class="note">Net profit after the SE tax deduction and retirement contributions.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">W-2 wages paid by the business</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="w2" class="num" type="number" inputmode="numeric" min="0" step="1000" value="60000" aria-label="W-2 wages"><span class="unit">USD</span></div></div><p class="note">Includes reasonable compensation to an S-corp owner.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Unadjusted basis of qualified property</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="ubia" class="num" type="number" inputmode="numeric" min="0" step="1000" value="0" aria-label="UBIA"><span class="unit">USD</span></div></div><p class="note">Depreciable property still in use, original cost.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Taxable income before the QBI deduction</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="ti" class="num" type="number" inputmode="numeric" min="0" step="1000" value="210000" aria-label="Taxable income"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Specified service business (SSTB)</span></div>
+          <div class="inrow"><div class="chips" data-group="sstb"><button class="chip" type="button" data-v="0" aria-pressed="true">No</button><button class="chip" type="button" data-v="1" aria-pressed="false">Yes — consulting, law, health</button></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Marginal federal rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="marg" class="num" type="number" inputmode="decimal" min="0" max="45" step="0.1" value="32" aria-label="Marginal rate"><span class="unit">%</span></div></div>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">QBI deduction</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">20% of QBI</span><span class="v" id="raw">–</span></div>
+            <div class="rrow"><span class="l">Threshold for this status</span><span class="v" id="thr">–</span></div>
+            <div class="rrow"><span class="l">Phase-in fraction</span><span class="v" id="frac">–</span></div>
+            <div class="rrow"><span class="l">W-2 wage limit (50% / 25% + 2.5%)</span><span class="v" id="wage">–</span></div>
+            <div class="rrow strong"><span class="l">Allowed deduction</span><span class="v" id="ded">–</span></div>
+            <div class="rrow"><span class="l">Taxable income cap (20%)</span><span class="v" id="cap">–</span></div>
+            <div class="rrow"><span class="l">Deduction lost to the limit</span><span class="v" id="lost">–</span></div>
+            <div class="rrow strong"><span class="l">Federal tax saved</span><span class="v" id="saved">–</span></div>
+            <div class="rrow"><span class="l">Effective rate on QBI</span><span class="v" id="eff">–</span></div>
+            <div class="rrow"><span class="l">Room before the limit applies</span><span class="v" id="room">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="disclaim"><b>Federal estimate.</b> Uses the statutory phasing as a straight line, ignores the separate treatment of multiple businesses, the net capital gain adjustment beyond a rough 20% cap, and any REIT or cooperative dividends. It does not model state conformity — several states do not allow the deduction at all.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Excel + guide · US$19</span>
+    <h2>The salary that unlocks the deduction</h2>
+    <p>The <b>2027 LLC vs S-Corp Calculator</b> sweeps salary from 40% to 100% of profit and shows the payroll tax, the QBI deduction each way and the admin cost — the trade this page is one half of.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/llc-vs-scorp-calculator-2027" target="_blank" rel="noopener noreferrer">Download the calculator — $19 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+</section>
+
+  <section class="sec">
+    <h2>Three rules, in order</h2>
+    <div class="tw"><table>
+      <caption>2027 §199A thresholds</caption>
+      <thead><tr><th>Filing status</th><th class="num">Threshold</th><th class="num">Phase-in complete</th></tr></thead>
+      <tbody>
+        <tr><td>Married filing jointly</td><td class="num">$416,600</td><td class="num">$566,600</td></tr>
+        <tr class="hi"><td>Single and all others</td><td class="num">$208,300</td><td class="num">$283,300</td></tr>
+        <tr><td>Married filing separately</td><td class="num">$208,325</td><td class="num">$283,325</td></tr>
+      </tbody>
+    </table></div>
+    <ol class="steps">
+      <li><b>Below the threshold</b> the deduction is simply 20% of QBI, capped at 20% of taxable income. Wages and property do not matter.</li>
+      <li><b>Inside the phase-in range</b> the excess over the wage limit is reduced proportionally. A business with no W-2 wages sees its deduction shrink step by step to zero.</li>
+      <li><b>Above the range</b> the wage limit is absolute: the greater of 50% of W-2 wages or 25% of wages plus 2.5% of the property basis. An SSTB gets nothing.</li>
+    </ol>
+
+    <div class="grid2">
+      <div class="card"><h3>Why the S-corp salary matters twice</h3>
+        <p>Paying yourself a salary reduces QBI one-for-one, but it creates the W-2 wages that allow the deduction above the threshold. For a profitable business with no employees, the salary is often the only way to keep any §199A deduction at all.</p></div>
+      <div class="card warn"><h3>The SSTB cliff is not a cliff for everyone</h3>
+        <p>A consultant at $250,000 of taxable income is inside the phase-in and keeps a reduced deduction. At $283,300 it is gone. Planning income around that number — a retirement contribution, a timing shift — can be worth $10,000 or more.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Does the deduction reduce self-employment tax?</summary><div class="a"><p>No. It is an income tax deduction taken after SE tax is computed, so the 15.3% is unaffected.</p></div></details>
+    <details class="faq"><summary>Is rental income QBI?</summary><div class="a"><p>Only if the rental rises to the level of a trade or business — a single property with a triple-net lease usually does not. The 250-hour safe harbor in Rev. Proc. 2019-38 is the common route.</p></div></details>
+    <details class="faq"><summary>What counts as an SSTB?</summary><div class="a"><p>Health, law, accounting, actuarial, consulting, athletics, performing arts, financial services and brokerage, investing, and trading — plus any business whose principal asset is the reputation or skill of its employees.</p></div></details>
+    <details class="faq"><summary>Do I need to itemize?</summary><div class="a"><p>No. It is an below-the-line deduction available with the standard deduction, which is what makes it unusually valuable to small businesses.</p></div></details>
+    <details class="faq"><summary>Does the 20% cap use taxable income before or after the deduction?</summary><div class="a"><p>Before, but reduced by net capital gain. The interaction creates a circular calculation that tax software resolves; a hand estimate should use taxable income before the QBI deduction.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="llc-vs-scorp-tax-savings.html">LLC vs S-corp<span>Salary against QBI</span></a><a href="w2-vs-1099-take-home-calculator.html">W-2 vs 1099<span>What the deduction is worth</span></a><a href="solo-401k-vs-sep-ira-calculator.html">Solo 401(k) vs SEP<span>Lowering taxable income</span></a><a href="home-office-deduction-calculator.html">Home office<span>The other Schedule C line</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRC §199A — 20% deduction, thresholds, phase-in range, W-2 wage and UBIA limits, SSTB exclusion</li><li>IRS Rev. Proc. 2026-35 — 2027 threshold $208,300 / $416,600, phase-in to $283,300 / $566,600</li><li>IRS Form 8995 and 8995-A instructions — computation order and multiple-business rules</li><li>Rev. Proc. 2019-38 — rental real estate safe harbor</li></ul>
+    <p>Compiled December 12, 2026. Federal estimate; state conformity and multiple businesses are not modelled.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+var getStatus = group('status', function(){ calc(); });
+var getSstb = group('sstb', function(){ calc(); });
+
+var Q_THR = { single: 208300, mfj: 416600 };
+var Q_RANGE = { single: 75000, mfj: 150000 };
+
+function calc(){
+  var st = getStatus() || 'single';
+  var qbi = Math.max(0, N('qbi'));
+  var w2 = Math.max(0, N('w2'));
+  var ubia = Math.max(0, N('ubia'));
+  var ti = Math.max(0, N('ti'));
+  var sstb = getSstb() === '1';
+  var marg = clamp(N('marg'), 0, 50) / 100;
+
+  var raw = qbi * 0.20;
+  var thr = Q_THR[st] || Q_THR.single;
+  var range = Q_RANGE[st] || 75000;
+  var wageLimit = Math.max(w2 * 0.50, w2 * 0.25 + ubia * 0.025);
+  var cap = ti * 0.20;
+
+  var frac = ti <= thr ? 0 : Math.min(1, (ti - thr) / range);
+  var dedBase;
+  if (frac <= 0) {
+    dedBase = raw;
+  } else if (sstb) {
+    dedBase = Math.max(0, raw * (1 - frac));
+  } else if (frac >= 1) {
+    dedBase = Math.min(raw, wageLimit);
+  } else {
+    dedBase = Math.min(raw, raw - Math.max(0, raw - wageLimit) * frac);
+  }
+  var ded = Math.max(0, Math.min(dedBase, cap));
+  var lost = Math.max(0, raw - ded);
+  var saved = ded * marg;
+
+  T('big', usd(ded));
+  T('sub', (frac <= 0 ? 'below the threshold' : (sstb ? 'SSTB in the phase-in' : 'wage limit at ' + (frac * 100).toFixed(0) + '%')) + ' · ' + usd(saved) + ' of tax saved');
+  T('raw', usd(raw));
+  T('thr', usd(thr) + ' to ' + usd(thr + range));
+  T('frac', (frac * 100).toFixed(0) + '%');
+  T('wage', usd(wageLimit));
+  T('ded', usd(ded));
+  T('cap', usd(cap));
+  T('lost', usd(lost));
+  T('saved', usd(saved));
+  T('eff', qbi > 0 ? (ded / qbi * 100).toFixed(2) + '% of QBI' : '—');
+  T('room', ti < thr ? usd(thr - ti) + ' below the threshold' : usd(Math.max(0, thr + range - ti)) + ' before the limit is absolute');
+
+  var msg;
+  if (qbi <= 0) {
+    msg = 'No qualified business income entered. The deduction starts with a pass-through profit figure.';
+  } else if (ti <= thr) {
+    msg = 'Taxable income is below ' + usd(thr) + ', so the W-2 test does not apply. The deduction is ' + usd(ded) + ' — 20% of QBI, capped by taxable income — and saves ' + usd(saved) + ' at ' + (marg * 100).toFixed(0) + '%.';
+  } else if (sstb && frac >= 1) {
+    msg = 'As a specified service business above ' + usd(thr + range) + ' of taxable income, the deduction is zero. Lowering taxable income below that line by ' + usd(Math.max(0, ti - (thr + range))) + ' would restore part of it.';
+  } else if (frac >= 1) {
+    msg = 'Above the phase-in, the deduction is set by the wage limit: ' + usd(wageLimit) + ' against ' + usd(raw) + ' of 20% QBI. Adding W-2 wages or qualified property is the only way to raise it.';
+  } else {
+    msg = 'Inside the phase-in range, ' + usd(lost) + ' of the ' + usd(raw) + ' deduction is being phased out. At this taxable income the marginal cost of more income is steep — ' + usd(lost) + ' of deduction over ' + usd(thr + range - ti) + ' of remaining range.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

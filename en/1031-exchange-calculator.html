@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>1031 Exchange Calculator 2027 | Boot, Deferred Gain and New Basis</title>
+<meta name="description" content="A 1031 exchange defers the gain but not the boot: cash or debt relief is taxable, depreciation is recaptured at 25% first, and the new basis drops by the deferred gain. Calculate all three.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/1031-exchange-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="1031 exchange: what the boot costs and what the basis becomes">
+<meta property="og:description" content="45 days to identify, 180 to close, and the tax on whatever you take out.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/1031-exchange-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-10f">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"1031 exchange","item":"https://alsgud1030.github.io/en/1031-exchange-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"type":"FAQPage","@context":"https://schema.org","mainEntity":[
+{"@type":"Question","name":"What are the 1031 deadlines?","acceptedAnswer":{"@type":"Answer","text":"Forty-five days from the closing of the relinquished property to identify replacements in writing, and 180 days to close. Both run from the same date and neither is extended by a late tax return."}},
+{"@type":"Question","name":"Is any gain taxable in a 1031 exchange?","acceptedAnswer":{"@type":"Answer","text":"Yes, the boot. Cash received and net debt relief are recognized up to the realized gain, with unrecaptured depreciation taxed at up to 25% first."}},
+{"@type":"Question","name":"Can I exchange a house or a car?","acceptedAnswer":{"@type":"Answer","text":"No. Since 2018 only real property qualifies, and the property must be held for productive use in a trade or business or for investment. A personal residence uses §121 instead."}}]}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 40</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">1031 exchange</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>IRC §1031</span><i></i><span>45 / 180 days</span><i></i><span>Boot is taxable</span></div>
+    <h1>Defer the gain.<br>Not the <em>boot</em>.</h1>
+    <p class="lede">A 1031 exchange moves your basis from the old property to the new one, so no gain is recognized — except for whatever you take out. Cash at closing, debt relief, or a cheaper replacement all count as boot, and the depreciation you claimed over the years is recaptured first, at up to 25%.</p>
+    <div class="tagrow"><span class="tag">Real property only</span><span class="tag blue">25% recapture</span><span class="tag">Qualified intermediary</span><span class="tag gray">Federal estimate</span></div>
+  </section>
+
+  <section class="notice"><b>You cannot touch the money.</b> The proceeds must go from the closing agent to a qualified intermediary who holds them until the replacement closes. Receiving the funds — even for a day — ends the exchange, and a related-party purchase carries two-year holding rules.</section>
+
+  <section class="calc" id="calc">
+    <div class="calc-head">
+      <span class="n" aria-hidden="true">$</span>
+      <div>
+        <h2>Gain, boot and the new basis</h2>
+        <p>Enter the old property's numbers and what you take out of the exchange.</p>
+      </div>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <div class="flabel"><span class="num">01</span><span class="txt">Sale price of the relinquished property</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="price" class="num" type="number" inputmode="numeric" min="0" step="10000" value="800000" aria-label="Sale price"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">02</span><span class="txt">Selling costs (commission, fees)</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cost" class="num" type="number" inputmode="numeric" min="0" step="1000" value="40000" aria-label="Selling costs"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">03</span><span class="txt">Original cost basis</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="basis" class="num" type="number" inputmode="numeric" min="0" step="10000" value="300000" aria-label="Original basis"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">04</span><span class="txt">Depreciation taken</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="dep" class="num" type="number" inputmode="numeric" min="0" step="10000" value="150000" aria-label="Depreciation"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">05</span><span class="txt">Replacement property price</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="repl" class="num" type="number" inputmode="numeric" min="0" step="10000" value="900000" aria-label="Replacement price"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">06</span><span class="txt">Cash boot received</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="cash" class="num" type="number" inputmode="numeric" min="0" step="1000" value="0" aria-label="Cash boot"><span class="unit">USD</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">07</span><span class="txt">Net debt relief</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="debt" class="num" type="number" inputmode="numeric" min="0" step="1000" value="0" aria-label="Debt relief"><span class="unit">USD</span></div></div><p class="note">Old loan paid off minus new loan taken on.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">08</span><span class="txt">Capital gain rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="ltcg" class="num" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="15" aria-label="Capital gain rate"><span class="unit">%</span></div></div>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">09</span><span class="txt">State rate</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="state" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="5" aria-label="State rate"><span class="unit">%</span></div></div>
+        </div>
+
+      </div>
+      <div class="rescol">
+        <div class="res" aria-live="polite">
+          <div class="res-top">
+            <div class="k" id="bigk">Tax deferred now</div>
+            <div class="big"><span id="big">–</span><small>USD</small></div>
+            <div class="sub" id="sub">–</div>
+          </div>
+          <div class="res-body">
+            <div class="rrow"><span class="l">Adjusted basis</span><span class="v" id="adj">–</span></div>
+            <div class="rrow"><span class="l">Realized gain</span><span class="v" id="real">–</span></div>
+            <div class="rrow"><span class="l">Boot (cash + debt relief)</span><span class="v" id="boot">–</span></div>
+            <div class="rrow strong"><span class="l">Gain recognized</span><span class="v" id="recog">–</span></div>
+            <div class="rrow"><span class="l">Depreciation recapture in the boot</span><span class="v" id="recap">–</span></div>
+            <div class="rrow strong"><span class="l">Tax due this year</span><span class="v" id="tax">–</span></div>
+            <div class="rrow strong"><span class="l">Gain deferred</span><span class="v" id="defer">–</span></div>
+            <div class="rrow"><span class="l">Deferred tax</span><span class="v" id="deferTax">–</span></div>
+            <div class="rrow"><span class="l">New basis in the replacement</span><span class="v" id="newBasis">–</span></div>
+            <div class="rrow"><span class="l">Tax if sold outright instead</span><span class="v" id="outright">–</span></div>
+          </div>
+          <div class="res-note"><span id="detail">–</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <p class="disclaim"><b>Federal and state estimate.</b> Assumes the full gain is long-term, that all depreciation is unrecaptured §1250 gain at 25%, and that no §121 exclusion, installment sale or depreciation on the replacement applies. The 3.8% net investment income tax is not included.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Excel + guide · US$15</span>
+    <h2>Carry the old loan into the new one</h2>
+    <p>The <b>Mortgage Refinance &amp; HELOC Break-Even Calculator</b> prices the loan on the replacement property: payment change, break-even in months, and a 360-month payoff with extra principal — the numbers that decide whether the exchange pencils out.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/mortgage-refi-heloc-breakeven" target="_blank" rel="noopener noreferrer">Download the calculator — $15 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
+</section>
+
+  <section class="sec">
+    <h2>What counts as boot</h2>
+    <div class="tw"><table>
+      <caption>Three ways to take value out of an exchange</caption>
+      <thead><tr><th>Boot</th><th>How it happens</th><th>Taxed as</th></tr></thead>
+      <tbody>
+        <tr><td>Cash</td><td>Proceeds left over after the replacement closes</td><td>Gain, up to the cash</td></tr>
+        <tr class="hi"><td>Debt relief</td><td>New loan is smaller than the old one</td><td>Gain, up to the difference</td></tr>
+        <tr><td>Net selling price</td><td>Replacement costs less than the relinquished net price</td><td>Gain, up to the shortfall</td></tr>
+      </tbody>
+    </table></div>
+    <p>Boot is recognized only up to the realized gain — you cannot have taxable boot larger than the gain you made. Inside that limit, unrecaptured depreciation is taxed first at 25%, then the rest at the long-term capital gain rate plus state.</p>
+
+    <div class="grid2">
+      <div class="card"><h3>The basis is the price you pay later</h3>
+        <p>The new basis is the replacement price minus the deferred gain. A $900,000 replacement with $760,000 of deferred gain carries a $140,000 basis — high depreciation deductions now, a large gain when it eventually sells. The deferral is a loan from the future, not forgiveness.</p></div>
+      <div class="card warn"><h3>Two clocks, one closing date</h3>
+        <p>Day 1 is the closing of the relinquished property. Day 45 is the identification deadline — three properties by address, or a 200% rule of any number. Day 180 is the closing deadline. If your tax return is due before day 180 and you file on time, the exchange period can be shortened to the return due date.</p></div>
+    </div>
+
+    <h3>Before you sign the sale contract</h3>
+    <ol class="steps">
+      <li><b>Name the intermediary in the contract.</b> Assign the purchase and sale agreement to the QI; never take constructive receipt.</li>
+      <li><b>Match the debt.</b> Replace the old loan with at least as much new debt, or the difference becomes boot even if you reinvest every dollar of equity.</li>
+      <li><b>Keep the depreciation records.</b> The 25% recapture follows the property, and basis on the replacement depends on the old basis you can document.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <h2>Frequently asked</h2>
+    <details class="faq"><summary>Can I exchange into a different kind of property?</summary><div class="a"><p>Yes — since 2018 any real property held for business or investment is like-kind to any other, so an apartment can become a warehouse or raw land. Personal property, equipment and vehicles no longer qualify.</p></div></details>
+    <details class="faq"><summary>What if I cannot find a replacement in 45 days?</summary><div class="a"><p>The exchange fails and the gain is recognized. Some investors use a reverse exchange to buy first, but that requires an exchange accommodation titleholder and higher cost.</p></div></details>
+    <details class="faq"><summary>Is the deferred gain ever taxed?</summary><div class="a"><p>When the replacement is sold without another exchange, or when a step-up at death eliminates it for heirs. Depreciation recapture can also be triggered by later depreciation changes.</p></div></details>
+    <details class="faq"><summary>Can I exchange a property I flip?</summary><div class="a"><p>No. Property held primarily for sale does not qualify. The holding period is not fixed in the statute, but a year or more with rental or business use is the practical test.</p></div></details>
+    <details class="faq"><summary>Does a 1031 work for a primary residence?</summary><div class="a"><p>No. A personal residence uses the §121 exclusion instead — $250,000 single, $500,000 joint — which is a different and often better tool.</p></div></details>
+  </section>
+
+  <section class="sec">
+    <h2>Related tools</h2>
+    <div class="rel"><a href="section-121-home-sale-exclusion.html">Section 121 exclusion<span>The residence version</span></a><a href="rental-property-cap-rate-calculator.html">Cap rate &amp; cash-on-cash<span>Does the replacement work</span></a><a href="us-capital-gains-tax-2027.html">Capital gains 2027<span>Rates on the boot</span></a><a href="airbnb-short-term-rental-roi.html">Airbnb ROI<span>Changing the use</span></a></div>
+  </section>
+
+  <section class="sec">
+    <h2>Sources and assumptions</h2>
+    <div class="src"><ul><li>IRC §1031 — like-kind exchange of real property, recognition limited to boot</li><li>Treas. Reg. §1.1031(k)-1 — 45-day identification and 180-day exchange period</li><li>IRC §1250, §1(h)(1)(E) — unrecaptured depreciation at a maximum 25% rate</li><li>IRC §1031(d) — substituted basis; Treas. Reg. §1.1031(d)-2 — basis with boot</li></ul>
+    <p>Compiled December 12, 2026. Federal and state estimate; a QI and a tax adviser should see the contract before closing.</p></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-10c"></script>
+<script>
+function calc(){
+  var price = Math.max(0, N('price'));
+  var cost = Math.max(0, N('cost'));
+  var basis = Math.max(0, N('basis'));
+  var dep = Math.max(0, N('dep'));
+  var repl = Math.max(0, N('repl'));
+  var cash = Math.max(0, N('cash'));
+  var debt = Math.max(0, N('debt'));
+  var ltcg = clamp(N('ltcg'), 0, 40) / 100;
+  var stR = clamp(N('state'), 0, 20) / 100;
+
+  var net = price - cost;
+  var adj = Math.max(0, basis - dep);
+  var real = net - adj;
+  var boot = cash + debt + Math.max(0, net - repl);
+  var recog = Math.min(Math.max(0, real), boot);
+  var recap = Math.min(dep, recog);
+  var capPart = Math.max(0, recog - recap);
+
+  var tax = recap * 0.25 + capPart * (ltcg + stR);
+  var defer = Math.max(0, real - recog);
+  var deferTax = Math.max(0, defer - recap) * (ltcg + stR);
+  var newBasis = Math.max(0, repl - defer);
+
+  var outright = recap * 0.25 + Math.max(0, real - recap) * (ltcg + stR);
+
+  T('big', usd(outright - tax));
+  T('sub', 'Tax now ' + usd(tax) + ' against ' + usd(outright) + ' if sold outright');
+  T('adj', usd(adj));
+  T('real', usd(real));
+  T('boot', usd(boot));
+  T('recog', usd(recog));
+  T('recap', usd(recap));
+  T('tax', usd(tax));
+  T('defer', usd(defer));
+  T('deferTax', usd(deferTax));
+  T('newBasis', usd(newBasis));
+  T('outright', usd(outright));
+
+  var msg;
+  if (real <= 0) {
+    msg = 'There is no realized gain at these numbers, so there is nothing to defer. Proceeds ' + usd(net) + ' are below the adjusted basis of ' + usd(adj) + '.';
+  } else if (recog <= 0) {
+    msg = 'No boot, so no gain is recognized and ' + usd(defer) + ' is deferred. The replacement carries a ' + usd(newBasis) + ' basis, which is ' + usd(repl - newBasis) + ' lower than the price you paid — that difference is the tax waiting for a later sale.';
+  } else {
+    msg = 'The exchange recognizes ' + usd(recog) + ' of boot, costing ' + usd(tax) + ' now — ' + usd(recap) + ' of it recapture at 25%. The remaining ' + usd(defer) + ' is deferred into a ' + usd(newBasis) + ' basis.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>83(b) Election Calculator 2027 | Tax at Grant vs at Vesting</title>
+<meta name="description" content="An 83(b) election taxes restricted stock now, at grant, instead of at vesting — and starts the capital gains clock early. Enter shares, price and expected exit value to see which path costs less.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/83b-election-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Pay tax on stock you cannot sell yet — and start the clock">
+<meta property="og:description" content="An 83(b) election taxes restricted stock now, at grant, instead of at vesting — and starts the capital gains clock early. Enter shares, price and expected exit value to see which path costs less.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/83b-election-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-13">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"83(b) election","item":"https://alsgud1030.github.io/en/83b-election-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Pay tax on stock you cannot sell yet — and start the clock","description":"An 83(b) election taxes restricted stock now, at grant, instead of at vesting — and starts the capital gains clock early. Enter shares, price and expected exit value to see which path costs less.","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/83b-election-calculator.html"}
+</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 50</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">83(b) election</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>IRC §83(b)</span><i></i><span>30-day deadline</span><i></i><span>Ordinary vs capital</span><i></i><span>Startup equity</span></div>
+    <h1>Pay tax on day one,<br>or at every <em>vesting</em></h1>
+    <p class="lede">Restricted stock is normally taxed as it vests: each tranche becomes ordinary income at its then value, and the capital gains clock starts only after that. An 83(b) election moves the whole tax bill to the grant date, based on today's value — cheap if the company grows, expensive if it never does. You have 30 days from grant, and no extension.</p>
+    <div class="tagrow"><span class="tag">30 days, no extension</span><span class="tag blue">Ordinary now, capital later</span><span class="tag">Forfeiture risk</span><span class="tag gray">Federal estimate</span></div>
+  </section>
+<section class="notice"><b>There is no late election.</b> The 30-day window runs from the grant date and the IRS does not grant extensions for a missed 83(b). File with the IRS, keep proof of mailing, and give a copy to the company. If you elect and then leave before vesting, the tax you paid is generally not refundable.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">$</span>
+    <div>
+      <h2>Election vs no election</h2>
+      <p>Enter the grant terms and a realistic exit value.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">Shares granted</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="shares" class="num" type="number" inputmode="numeric" min="0" step="100" value="10000" aria-label="Shares"><span class="unit">shares</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">Price paid per share</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="price" class="num" type="number" inputmode="numeric" min="0" step="0.01" value="0.10" aria-label="Price paid"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">FMV per share at grant</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="fmv" class="num" type="number" inputmode="numeric" min="0" step="0.01" value="0.10" aria-label="FMV at grant"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">FMV per share at vesting</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="vest" class="num" type="number" inputmode="numeric" min="0" step="0.5" value="5" aria-label="FMV at vesting"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">Expected value at sale</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="exit" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="Exit value"><span class="unit">USD</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">Ordinary rate</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="ord" class="num" type="number" inputmode="numeric" min="0" step="1" value="37" aria-label="Ordinary rate"><span class="unit">%</span></div></div>
+</div><div class="field">
+  <div class="flabel"><span class="num">07</span><span class="txt">Long-term capital gains rate</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="lt" class="num" type="number" inputmode="numeric" min="0" step="1" value="20" aria-label="LTCG rate"><span class="unit">%</span></div></div>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">Total tax</div>
+    <div class="big"><span id="big">–</span><small>Tax with the election</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">Ordinary income at grant</span><span class="v" id="ordNow">–</span></div><div class="rrow"><span class="l">Tax at grant</span><span class="v" id="taxNow">–</span></div><div class="rrow"><span class="l">Capital gain at sale</span><span class="v" id="gainLater">–</span></div><div class="rrow"><span class="l">Capital gains tax</span><span class="v" id="taxLater">–</span></div><div class="rrow strong"><span class="l">Total with 83(b)</span><span class="v" id="total83b">–</span></div><div class="rrow"><span class="l">Ordinary income at vesting</span><span class="v" id="ordVest">–</span></div><div class="rrow strong"><span class="l">Total without 83(b)</span><span class="v" id="totalNo">–</span></div><div class="rrow strong"><span class="l">Election advantage</span><span class="v" id="diff">–</span></div><div class="rrow"><span class="l">Break-even sale price</span><span class="v" id="breakEven">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>Federal estimate.</b> Assumes the full grant vests and the sale happens more than one year after the grant, so the gain is long-term. It ignores state tax, AMT, the §1202 QSBS exclusion, net investment income tax and any early sale before the one-year mark. The election is filed per taxpayer and per grant — get the form and the mailing proof right.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Excel + guide · US$19</span>
+    <h3>The entity question that sits next to the equity</h3>
+    <p>The <b>2027 LLC vs S-Corp Calculator</b> prices the election on your own profit — payroll tax against self-employment tax, the QBI deduction each way, admin costs and a salary sweep. If the equity comes with a business entity, this is the other half of the decision.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/llc-vs-scorp-calculator-2027" target="_blank" rel="noopener noreferrer">Download the calculator — $19 <span class="arw" aria-hidden="true">&rarr;</span></a>
+    <p class="promo-note">Paid download from the same publisher. Every calculator on this site stays free.</p>
+  </aside>
+</section>
+<section class="sec">
+  <h2>What each path taxes</h2>
+<div class="tw"><table><caption>10,000 shares at $0.10, $5 at vesting, $20 at sale, 37% / 20%</caption><thead><tr><th>Item</th><th>No election</th><th>83(b) election</th></tr></thead><tbody><tr><td>Income at grant</td><td>$0</td><td>$0 (price = FMV)</td></tr><tr><td>Income at vesting</td><td>$49,000 ordinary</td><td>$0</td></tr><tr><td>Tax at 37%</td><td>$18,130</td><td>$0</td></tr><tr><td>Gain at sale</td><td>$150,000 short-term</td><td>$199,000 long-term</td></tr><tr class="hi"><td>Tax on gain at 20%</td><td>$37,000 (at 37%)</td><td>$19,900</td></tr><tr><td>Total tax</td><td>$73,630</td><td>$39,800</td></tr></tbody></table></div>
+  <p>The election converts $49,000 of ordinary income into long-term capital gain, and the 17-point rate spread does the rest. That is the whole argument. The risk sits on the other side.</p>
+  <div class="grid2">
+    <div class="card"><h3>When the election loses</h3>
+      <p>If the company fails or you leave before vesting, you have paid tax on value that never materialized, and the IRS generally does not refund it — a capital loss is the only relief, and it may be limited. Elect on stock you believe in, not on every grant.</p></div>
+    <div class="card warn"><h3>What to file</h3>
+      <p>A written election with the taxpayer's name, the property, the restriction and the FMV, sent to the IRS office where you file, within 30 days. Attach a copy to that year's return and give one to the company. Certified mail or an approved electronic method is the proof.</p></div>
+  </div>
+</section>
+<section class="sec">
+  <h2>The break-even price</h2>
+  <p>The election pays off once the shares are worth more than the vesting value at exit, adjusted for the rate difference. Below that, you have prepaid tax on value that did not appear. Because the ordinary rate is higher than the capital gains rate, the break-even is usually below the vesting value — the election is the better bet across a wide range of outcomes.</p>
+  <ul>
+    <li><b>Founder shares with a low 409A value.</b> The classic case: pennies at grant, dollars at exit. The election is almost always taken.</li>
+    <li><b>Later-stage grants.</b> FMV at grant is already close to the vesting value, so there is little ordinary income to convert and little to gain.</li>
+    <li><b>Stock with a repurchase right.</b> If the company can buy back unvested shares at cost, you are electing on value you may never keep — that is the forfeiture risk in its purest form.</li>
+  </ul>
+</section>
+<section class="sec">
+  <h2>Frequently asked</h2>
+<details class="faq"><summary>What happens if I miss the 30 days?</summary><div class="a"><p>There is no remedy with the IRS for a late 83(b). The stock is taxed as it vests, at ordinary rates, and the capital gains clock starts later. Some companies allow a replacement grant, but that is a commercial decision, not a tax fix.</p></div></details><details class="faq"><summary>Can I revoke an 83(b) election?</summary><div class="a"><p>Generally no, except with the IRS's consent where the election was filed with a mistake of fact. If you leave before vesting and the shares are forfeited, the tax already paid is not automatically refunded.</p></div></details><details class="faq"><summary>Does the election apply to stock options?</summary><div class="a"><p>No — options are taxed under §83 only when exercised, and an 83(b) is not available for them. It applies to restricted stock and other property transferred subject to vesting.</p></div></details><details class="faq"><summary>Do I owe tax at vesting under the election?</summary><div class="a"><p>No ordinary income at vesting, because the value was fixed at grant. Any later appreciation is capital gain when you sell, long-term if you have held more than a year from the grant.</p></div></details><details class="faq"><summary>Is the gain eligible for QSBS exclusion?</summary><div class="a"><p>Possibly — §1202 can exclude gain on qualified small business stock held five years. The 83(b) election actually helps by starting the holding period at grant. The requirements are strict; check with a preparer.</p></div></details>
+</section>
+<section class="sec">
+  <h2>Related tools</h2>
+  <div class="rel"><a href="rsu-tax-withholding-calculator.html">RSU withholding<span>The other equity tax</span></a><a href="rsu-vs-iso-equity-calculator.html">RSU vs ISO<span>Options and AMT</span></a><a href="llc-vs-scorp-tax-savings.html">LLC vs S-corp<span>The entity around it</span></a><a href="marginal-vs-effective-tax-rate-calculator.html">Marginal vs effective<span>The 37% that applies</span></a></div>
+</section>
+<section class="sec">
+  <h2>Sources and assumptions</h2>
+  <div class="src"><ul><li>26 U.S.C. §83(a)-(b) — property transferred for services and the election</li><li>26 U.S.C. §83(b)(2) — the 30-day filing window</li><li>Treas. Reg. §1.83-2 — election content, filing and copy to the employer</li><li>26 U.S.C. §1202 — qualified small business stock exclusion</li><li>IRS Publication 525 — restricted property</li></ul>
+  <p>Compiled December 13, 2026. Federal estimate; the election form, state treatment and QSBS eligibility need a preparer's review before you file.</p></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-13"></script>
+<script>
+function calc(){
+  var shares = Math.max(0, N('shares'));
+  var price = Math.max(0, N('price'));
+  var fmv = Math.max(0, N('fmv'));
+  var vest = Math.max(0, N('vest'));
+  var exit = Math.max(0, N('exit'));
+  var ord = clamp(N('ord'), 0, 60) / 100;
+  var lt = clamp(N('lt'), 0, 40) / 100;
+
+  var ordNow = shares * Math.max(0, fmv - price);
+  var taxNow = ordNow * ord;
+  var gainLater = shares * Math.max(0, exit - fmv);
+  var taxLater = gainLater * lt;
+  var total83b = taxNow + taxLater;
+
+  var ordVest = shares * Math.max(0, vest - price);
+  var gainNo = shares * Math.max(0, exit - vest);
+  var totalNo = ordVest * ord + gainNo * ord;
+
+  var diff = totalNo - total83b;
+  var breakEven = shares > 0 ? (totalNo - taxNow) / (shares * lt) + fmv : 0;
+
+  T('ordNow', usd(ordNow));
+  T('taxNow', usd(taxNow));
+  T('gainLater', usd(gainLater));
+  T('taxLater', usd(taxLater));
+  T('total83b', usd(total83b));
+  T('ordVest', usd(ordVest));
+  T('totalNo', usd(totalNo));
+  T('diff', usd(diff));
+  T('breakEven', usd(breakEven) + ' per share');
+  T('big', usd(total83b));
+  T('sub', 'vs ' + usd(totalNo) + ' without the election · ' + (shares / 1000).toFixed(1) + 'k shares');
+
+  var msg;
+  if (diff > 0) {
+    msg = 'The election saves ' + usd(diff) + ' if the shares reach ' + usd(exit) + '. It stops paying off below about ' + usd(breakEven) + ' per share at exit — and if the shares are forfeited, the tax paid on the grant value is not refunded.';
+  } else if (diff < 0) {
+    msg = 'At these numbers the election costs ' + usd(-diff) + ' more. That happens when the FMV at grant is already close to the vesting value — there is little ordinary income to convert.';
+  } else {
+    msg = 'The two paths cost the same here. With no spread between the grant price and the fair market value, there is nothing for the election to convert.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

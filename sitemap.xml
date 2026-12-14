@@ -44,7 +44,7 @@
   <url><loc>https://alsgud1030.github.io/finance/vat-calc.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/finance/business-tax.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/finance/insurance-roi.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alsgud1030.github.io/guides/</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://alsgud1030.github.io/guides/jeonse-fraud-check.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/guides/silson-insurance-compare.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/guides/auto-insurance-tips.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -65,7 +65,7 @@
   <url><loc>https://alsgud1030.github.io/guides/annual-leave-pay-2027.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/guides/corp-vs-sole-tax.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/guides/small-biz-grants-2027.html</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://alsgud1030.github.io/en/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://alsgud1030.github.io/en/us-capital-gains-tax-2027.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/en/freelance-quarterly-tax-calculator.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://alsgud1030.github.io/en/401k-roth-ira-calculator.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -256,4 +256,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://alsgud1030.github.io/guides/tax-refund-offset-statute.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/comprehensive-property-tax-senior-credit.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/commercial-goodwill-recovery.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/unpaid-wages-remedy.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/industrial-accident-benefits.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/ltc-audit-recovery.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/sme-special-tax-reduction.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/family-business-inheritance.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/unfair-dismissal-remedy.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/guides/durunuri-insurance-support.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/feie-vs-foreign-tax-credit-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/bonus-depreciation-vs-section-179-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/rmd-qcd-strategy-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/roth-ira-5-year-rule-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/niit-net-investment-income-tax-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/amt-calculator-2027.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/espp-tax-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/charitable-bunching-donor-advised-fund-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/rental-passive-activity-loss-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://alsgud1030.github.io/en/72t-sepp-early-withdrawal-calculator.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

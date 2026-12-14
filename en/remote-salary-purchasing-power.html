@@ -49,7 +49,7 @@
   <section class="hero">
     <div class="eyebrow"><span>BEA price parities</span><i></i><span>2024 vintage</span><i></i><span>After state tax</span></div>
     <h1>A raise can be<br>a <em>pay cut</em>.</h1>
-    <p class="lede">$120,000 in San Francisco buys what $101,834 buys in Austin. Move the other way and the same salary is quietly worth 18% less.
+    <p class="lede">$120,000 in San Francisco buys what $101,834 buys in Austin. The same $120,000 in Austin buys what $141,407 buys in San Francisco — and the state tax on top widens the gap to 30%.
     Enter the two metros and the offer, and see the number that actually matters: what it buys where you will live.</p>
     <div class="tagrow"><span class="tag">BEA RPP, national = 100</span><span class="tag blue">State tax included</span><span class="tag">Equivalent salary</span></div>
   </section>
@@ -105,7 +105,7 @@
             <div class="sub" id="sub">–</div>
           </div>
           <div class="res-body">
-            <div class="rrow"><span class="l">Today's salary, in the new city's prices</span><span class="v" id="real">–</span></div>
+            <div class="rrow"><span class="l">After-tax purchasing power, today</span><span class="v" id="real">–</span></div>
             <div class="rrow"><span class="l">Offer vs equivalent</span><span class="v" id="vsEquiv">–</span></div>
             <div class="rrow"><span class="l">Offer in today's prices</span><span class="v" id="offerReal">–</span></div>
             <div class="rrow"><span class="l">After-state-tax, today</span><span class="v" id="netCur">–</span></div>
@@ -122,13 +122,28 @@
   <p class="disclaim"><b>Metro averages only.</b> A parity is not a budget: two neighbourhoods in the same metro can differ more than two metros do, and it excludes
   federal and state tax, childcare, commuting and anything specific to your household. Use it to compare offers, then price the housing you would actually rent or buy.</p>
 
-  <aside class="promo" aria-label="Paid download: 2027 Freelancer and Solo Business Tax and Cashflow Planner">
-    <span class="promo-tag">Excel template · US$14</span>
-    <h2>If the remote offer is 1099, the parity is half the math</h2>
-    <p>Contract income carries self-employment tax and four estimated payments before rent and groceries matter. The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> runs the year behind the number — ledger, net profit, tax reserve, quarterly amount — so an offer compares against take-home, not gross.</p>
-    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">→</span></a>
-    <p class="promo-note">Paid download, same publisher as this site. Every calculator here stays free.</p>
-  </aside>
+  <section class="promo-duo" aria-label="Paid downloads">
+    <div class="promo">
+      <span class="promo-tag">Excel · 4 sheets + 6-page guide · US$12</span>
+      <h3>2027 Remote Salary &amp; Purchasing Power Pack</h3>
+      <p>This calculator stops at the state rate. The workbook carries both offers all the way to the account: the
+      2027 federal brackets and $16,600 standard deduction, 6.2% Social Security to the $192,300 wage base,
+      Medicare with the 0.9% surcharge, the 401(k) match and your share of the premium. Then one salary in ten
+      metros with rent and transport, and the break-even salary at every parity and state rate. On its defaults the
+      offer ends <b>$1,565 ahead in the bank account, $535 behind once retirement is counted, and $12,576 ahead in
+      what money buys</b> — 17.1%.</p>
+      <a class="promo-btn" href="https://alsgud0.gumroad.com/l/remote-salary-purchasing-power-pack" target="_blank" rel="noopener noreferrer">Download the pack — $12 <span class="arw" aria-hidden="true">→</span></a>
+    </div>
+    <div class="promo">
+      <span class="promo-tag">Excel template · US$14</span>
+      <h3>If the remote offer is 1099, the parity is half the math</h3>
+      <p>Contract income carries self-employment tax and four estimated payments before rent and groceries matter.
+      The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> runs the year behind the number —
+      ledger, net profit, tax reserve, quarterly amount — so an offer compares against take-home, not gross.</p>
+      <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">→</span></a>
+    </div>
+    <p class="promo-note">Paid downloads from the same publisher as this site. Every calculator here stays free.</p>
+  </section>
 
 
   <section class="sec">
@@ -238,7 +253,6 @@ function calc() {
   var offer = Math.max(0, N('offer'));
 
   var equiv = salary * newP / cur;                       /* same purchasing power */
-  var real = salary * cur / newP;                        /* today's salary at national prices... to new city? */
   var offerReal = offer * cur / newP;                    /* what the offer feels like in today's city */
   var netCur = salary * (1 - curTax / 100);
   var netNew = offer * (1 - newTax / 100);
@@ -249,8 +263,8 @@ function calc() {
   var monthly = (realNew - realCur) / 12;
 
   T('big', usd(equiv));
-  T('sub', 'buys what ' + usd(salary) + ' buys at ' + pct(cur, 1) + ' parity');
-  T('real', usd(real));
+  T('sub', 'buys what ' + usd(salary) + ' buys at ' + cur.toFixed(1) + ' parity');
+  T('real', usd(realCur));
   T('vsEquiv', (offer >= equiv ? '+' : '−') + usd(Math.abs(offer - equiv)) + ' (' + (equiv > 0 ? ((offer / equiv - 1) * 100).toFixed(1) : '0') + '%)');
   T('offerReal', usd(offerReal));
   T('netCur', usd(netCur));

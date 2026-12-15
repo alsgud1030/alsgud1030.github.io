@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>AMT Credit Calculator 2027 | Minimum Tax Credit Carryforward and Use</title>
+<meta name="description" content="Work out how much of your prior AMT comes back this year. The credit is limited to the excess of regular tax over tentative minimum tax, and the rest carries forward with no expiry.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/amt-credit-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="AMT paid on timing items comes back — eventually">
+<meta property="og:description" content="Work out how much of your prior AMT comes back this year. The credit is limited to the excess of regular tax over tentative minimum tax, and the rest carries forward with no expiry.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/amt-credit-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-13">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"AMT credit","item":"https://alsgud1030.github.io/en/amt-credit-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"AMT paid on timing items comes back — eventually","description":"Work out how much of your prior AMT comes back this year. The credit is limited to the excess of regular tax over tentative minimum tax, and the rest carries forward with no expiry.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/amt-credit-calculator.html"}</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 70</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">AMT credit</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>IRC §53</span><i></i><span>Carryforward</span><i></i><span>No expiry</span><i></i><span>Form 8801</span></div>
+    <h1>The credit only pays out<br>when <em>regular tax wins</em></h1>
+    <p class="lede">The minimum tax credit is the part of past AMT that was caused by timing differences — ISO exercises, accelerated depreciation — rather than by permanent ones. It is not refunded on request: each year it is used only up to the amount by which the regular tax exceeds the tentative minimum tax. Whatever is left carries forward indefinitely.</p>
+    <div class="tagrow"><span class="tag">2027 figures</span><span class="tag blue">Credit used up to the gap</span><span class="tag">Form 8801</span><span class="tag gray">Estimate</span></div>
+  </section>
+<section class="notice"><b>An AMT year with no regular tax headroom returns nothing.</b> If the tentative minimum tax is still higher than the regular tax, the credit is untouched and you pay AMT again. The credit usually starts moving in the year after the ISO shares are sold, when the AMT basis adjustment reduces AMT income.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">$</span>
+    <div>
+      <h2>Credit available and usable</h2>
+      <p>Regular tax, tentative minimum tax and prior AMT in.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">Prior AMT paid (credit available)</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="mtc" class="num" type="number" inputmode="numeric" min="0" step="1000" value="30000" aria-label="Prior AMT paid (credit available)"><span class="unit">USD</span></div></div><p class="note">The timing-related portion from prior Form 6251 and Form 8801.</p>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">Regular taxable income</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="rti" class="num" type="number" inputmode="numeric" min="0" step="1000" value="180000" aria-label="Regular taxable income"><span class="unit">USD</span></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">AMT income before exemption</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="amti" class="num" type="number" inputmode="numeric" min="0" step="1000" value="150000" aria-label="AMT income before exemption"><span class="unit">USD</span></div></div><p class="note">AMTI: regular income plus adjustments such as the ISO spread.</p>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">Filing status</span></div>
+  <div class="inrow"><div class="inrow"><div class="chips" data-group="status"><button class="chip" type="button" data-v="single" aria-pressed="true">Single / HoH</button><button class="chip" type="button" data-v="mfj" aria-pressed="false">Married, joint</button></div></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">Other non-refundable credits</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="other" class="num" type="number" inputmode="numeric" min="0" step="500" value="0" aria-label="Other non-refundable credits"><span class="unit">USD</span></div></div><p class="note">Applied before the AMT credit.</p>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">Credit used this year</div>
+    <div class="big"><span id="big">–</span><small>Limited to the tax gap</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">AMT exemption</span><span class="v" id="ex">–</span></div><div class="rrow"><span class="l">AMT base</span><span class="v" id="ambase">–</span></div><div class="rrow"><span class="l">Tentative minimum tax</span><span class="v" id="tmt">–</span></div><div class="rrow"><span class="l">Regular tax</span><span class="v" id="reg">–</span></div><div class="rrow strong"><span class="l">Headroom (regular − TMT)</span><span class="v" id="room">–</span></div><div class="rrow strong"><span class="l">Credit used</span><span class="v" id="used">–</span></div><div class="rrow strong"><span class="l">Credit carried forward</span><span class="v" id="carry">–</span></div><div class="rrow"><span class="l">AMT still due</span><span class="v" id="amt">–</span></div><div class="rrow"><span class="l">Effective credit rate</span><span class="v" id="eff">–</span></div><div class="rrow"><span class="l">Years at this pace</span><span class="v" id="years">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>Estimate only.</b> Federal only. The credit here is assumed to be entirely timing-related; the permanent portion of AMT (for example from private activity bond interest) never becomes a credit. Capital gains, the foreign tax credit, and state AMT are not modelled. Form 8801 performs the official calculation line by line.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h3>Plan the bracket before the credit moves</h3>
+    <p>The <b>2027 Tax Bracket Ladder Kit</b> maps income into the 2027 brackets and shows how much room is left before the next rate — the same headroom that decides whether the AMT credit pays out this year.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/tax-bracket-ladder-kit-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+    <p class="promo-note">Free download from the same publisher; name a fair price if it helps.</p>
+  </aside>
+</section>
+<section class="sec">
+  <h2>How the credit is limited</h2>
+  <ol class="steps">
+    <li>Compute the regular tax on taxable income.</li>
+    <li>Compute the tentative minimum tax: AMTI minus the exemption ($93,000 single, $144,700 joint), at 26% up to $252,500 and 28% above.</li>
+    <li>If regular tax exceeds the tentative minimum tax, the difference is the maximum credit for this year.</li>
+    <li>Use the smaller of that gap and the credit available. The remainder carries forward with no expiration.</li>
+  </ol>
+  <div class="tw"><table><caption>The gap is what pays the credit</caption><thead><tr><th>Year</th><th>Regular tax</th><th>TMT</th><th>Credit usable</th></tr></thead><tbody><tr><td>2025 (ISO exercise)</td><td>$38,000</td><td>$58,000</td><td>$0 — AMT paid</td></tr><tr class="hi"><td>2027 (shares sold)</td><td>$44,000</td><td>$31,000</td><td>$13,000</td></tr><tr><td>2028</td><td>$41,000</td><td>$34,000</td><td>$7,000</td></tr></tbody></table></div>
+  <p>The credit does not arrive as a refund of the AMT year. It arrives as a reduction of later regular tax, and only as fast as the regular tax exceeds the tentative minimum tax. A taxpayer whose AMT income stays high because of the same ISO position may wait years.</p>
+  <div class="grid2">
+    <div class="card"><h3>What creates the credit</h3>
+      <p>Timing items: the ISO bargain element, accelerated depreciation, and certain mining and research costs. These reverse in later years, which is why the credit exists at all.</p></div>
+    <div class="card warn"><h3>What never comes back</h3>
+      <p>Permanent items such as interest on private activity bonds or a disallowed standard deduction do not generate a credit. If most of the AMT came from those, the credit balance is smaller than the AMT paid.</p></div>
+  </div>
+</section>
+<section class="sec">
+  <h2>2027 AMT figures</h2>
+<ul>
+    <li>Exemption: $93,000 single and head of household, $144,700 married filing jointly, $72,350 married filing separately.</li>
+    <li>Phase-out begins at $515,950 and $1,031,900 of AMTI; the exemption disappears entirely at $701,950 and $1,321,300.</li>
+    <li>26% applies up to $252,500 of AMT base; 28% above that.</li>
+    <li>The credit is reported on Form 8801 and carried on the taxpayer's own schedule — the IRS does not track it for you.</li>
+  </ul>
+</section>
+<section class="sec">
+  <h2>Frequently asked</h2>
+<details class="faq"><summary>Is the AMT credit refundable?</summary><div class="a"><p>Generally no for individuals. It is a non-refundable credit used against regular tax, limited each year to the excess of regular tax over the tentative minimum tax. Special refundable rules applied to certain long-term unused credits in earlier years but are not the general rule now.</p></div></details><details class="faq"><summary>Does the credit expire?</summary><div class="a"><p>No. An unused minimum tax credit carries forward indefinitely. It is lost only if it cannot be used before the statute closes the year in which it arose, or on death without a surviving spouse in some circumstances.</p></div></details><details class="faq"><summary>Why did my credit not move after I sold the shares?</summary><div class="a"><p>Selling removes the AMT basis difference, which lowers AMTI and the tentative minimum tax — that is what creates headroom. If other AMT adjustments keep the TMT above the regular tax, the credit still waits.</p></div></details><details class="faq"><summary>Can I choose to pay AMT to bank a credit?</summary><div class="a"><p>The AMT is not optional. The practical planning question is the reverse: whether to exercise ISOs in a year when the spread is small enough that AMT stays modest, so the credit is manageable later.</p></div></details><details class="faq"><summary>Does the credit reduce state tax?</summary><div class="a"><p>Usually not directly. Some states with their own AMT have a separate credit, and others simply follow federal taxable income, so the federal credit may not translate into a state benefit.</p></div></details>
+</section>
+<section class="sec">
+  <h2>Related tools</h2>
+  <div class="rel"><a href="amt-calculator-2027.html">AMT calculator<span>$93,000 exemption</span></a><a href="rsu-vs-iso-equity-calculator.html">RSU vs ISO<span>Equity tax compared</span></a><a href="iso-exercise-disqualifying-disposition-calculator.html">ISO exercise<span>Spread and disposition</span></a><a href="marginal-vs-effective-tax-rate-calculator.html">Marginal vs effective<span>Which rate applies</span></a></div>
+</section>
+<section class="sec">
+  <h2>Sources and assumptions</h2>
+  <div class="src"><ul><li>IRC §53 — credit for prior year minimum tax liability</li><li>IRC §55–§59 — AMT, exemption, phase-out and rates</li><li>IRS Form 8801 — credit for prior year minimum tax, individuals, estates and trusts</li><li>IRS Rev. Proc. 2026-35 §3.11 — 2027 exemption and phase-out amounts</li></ul>
+  <p>Compiled December 15, 2026. Federal only; the split between timing and permanent AMT items must be confirmed on Form 8801.</p></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-13"></script>
+<script>
+var getStatus = group('status', function(){ calc(); });
+
+function calc(){
+  var mtc = Math.max(0, N('mtc'));
+  var rti = Math.max(0, N('rti'));
+  var amti = Math.max(0, N('amti'));
+  var other = Math.max(0, N('other'));
+  var status = getStatus() || 'single';
+
+  var exFull = status === 'mfj' ? 144700 : 93000;
+  var po = status === 'mfj' ? 1031900 : 515950;
+  var ex = Math.max(0, exFull - Math.max(0, amti - po) * 0.5);
+  var ambase = Math.max(0, amti - ex);
+  var tmt = ambase <= 252500 ? ambase * 0.26 : 252500 * 0.26 + (ambase - 252500) * 0.28;
+  var reg = taxB(rti, BR27[status === 'mfj' ? 'mfj' : 'single']);
+  var regAfter = Math.max(0, reg - other);
+  var room = Math.max(0, regAfter - tmt);
+  var used = Math.min(mtc, room);
+  var carry = mtc - used;
+  var amt = Math.max(0, tmt - regAfter);
+  var eff = mtc > 0 ? used / mtc * 100 : 0;
+  var years = used > 0 ? Math.ceil(carry / used) : 0;
+
+  T('ex', usd(ex));
+  T('ambase', usd(ambase));
+  T('tmt', usd(tmt));
+  T('reg', usd(regAfter) + (other > 0 ? ' after other credits' : ''));
+  T('room', usd(room));
+  T('used', usd(used));
+  T('carry', usd(carry));
+  T('amt', amt > 0 ? usd(amt) + ' — still in AMT' : 'none');
+  T('eff', eff.toFixed(1) + '% of the balance');
+  T('years', years > 0 ? 'about ' + years + ' years' : '—');
+  T('big', usd(used));
+  T('sub', 'Regular ' + usd(regAfter) + ' vs TMT ' + usd(tmt) + ' · available ' + usd(mtc));
+
+  var msg;
+  if (mtc <= 0) {
+    msg = 'No credit balance entered. The credit only exists for AMT caused by timing items (ISO spreads, accelerated depreciation), not by permanent adjustments.';
+  } else if (amt > 0) {
+    msg = 'The tentative minimum tax is still ' + usd(amt) + ' above the regular tax, so you are in AMT again and none of the credit is used this year. The balance of ' + usd(carry) + ' keeps waiting.';
+  } else if (used >= mtc) {
+    msg = 'The whole ' + usd(mtc) + ' credit fits within the ' + usd(room) + ' gap, so this year uses all of it and nothing carries forward.';
+  } else {
+    msg = 'Only ' + usd(used) + ' of the ' + usd(mtc) + ' balance can be used because the gap between regular tax and TMT is ' + usd(room) + '. The remaining ' + usd(carry) + ' carries forward with no expiration.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

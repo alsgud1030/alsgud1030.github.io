@@ -28,7 +28,7 @@
 {"@type":"ListItem","position":2,"name":"FIRE number","item":"https://alsgud1030.github.io/en/fire-number-safe-withdrawal-calculator.html"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"The 4% rule sets your number. 3.5% sets your risk.","description":"Your FIRE number is annual spending divided by your withdrawal rate — but 4% and 3.5% give very different targets. Enter spending, savings and returns to see the number, the years to reach it and the portfolio at both rates.","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/fire-number-safe-withdrawal-calculator.html"}
+{"@context":"https://schema.org","@type":"Article","headline":"The 4% rule sets your number. 3.5% sets your risk.","description":"Your FIRE number is annual spending divided by your withdrawal rate — but 4% and 3.5% give very different targets. Enter spending, savings and returns to see the number, the years to reach it and the portfolio at both rates.","datePublished":"2026-12-13","dateModified":"2026-12-15","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/fire-number-safe-withdrawal-calculator.html"}
 </script>
 
 </head>
@@ -37,7 +37,7 @@
   <div class="bar">
     <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
     <nav class="topnav" aria-label="Site sections">
-      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 60</a>
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 70</a>
     </nav>
   </div>
 </header>
@@ -93,7 +93,7 @@
     <div class="big"><span id="big">–</span><small>Your FIRE number</small></div>
     <div class="sub" id="sub">–</div>
   </div>
-  <div class="res-body"><div class="rrow strong"><span class="l">FIRE number (today's dollars)</span><span class="v" id="fire">–</span></div><div class="rrow"><span class="l">At 3.5% instead</span><span class="v" id="fire35">–</span></div><div class="rrow"><span class="l">At 3% instead</span><span class="v" id="fire3">–</span></div><div class="rrow"><span class="l">Gap from today</span><span class="v" id="gap">–</span></div><div class="rrow strong"><span class="l">Years to reach it</span><span class="v" id="years">–</span></div><div class="rrow"><span class="l">Age at that point</span><span class="v" id="age">–</span></div><div class="rrow"><span class="l">Real return used</span><span class="v" id="real">–</span></div><div class="rrow"><span class="l">First-year withdrawal</span><span class="v" id="safe">–</span></div><div class="rrow"><span class="l">Coast FIRE number</span><span class="v" id="coast">–</span></div></div>
+  <div class="res-body"><div class="rrow strong"><span class="l">FIRE number (today's dollars)</span><span class="v" id="fire">–</span></div><div class="rrow"><span class="l">At 3.5% instead</span><span class="v" id="fire35">–</span></div><div class="rrow"><span class="l">At 3% instead</span><span class="v" id="fire3">–</span></div><div class="rrow"><span class="l">Gap from today</span><span class="v" id="gap">–</span></div><div class="rrow strong"><span class="l">Years to reach it</span><span class="v" id="years">–</span></div><div class="rrow"><span class="l">Age at that point</span><span class="v" id="ageout">–</span></div><div class="rrow"><span class="l">Real return used</span><span class="v" id="real">–</span></div><div class="rrow"><span class="l">First-year withdrawal</span><span class="v" id="safe">–</span></div><div class="rrow"><span class="l">Coast FIRE number</span><span class="v" id="coast">–</span></div></div>
   <div class="res-note"><span id="detail">–</span></div>
 </div>
     </div>
@@ -183,7 +183,7 @@ function calc(){
   T('fire3', usd(fire3));
   T('gap', usd(gap));
   T('years', years >= 100 ? 'over 100 years' : years.toFixed(1) + ' years');
-  T('age', years >= 100 ? '–' : 'about ' + age.toFixed(0));
+  T('ageout', years >= 100 ? '–' : 'about ' + age.toFixed(0));
   T('real', (real * 100).toFixed(2) + '% a year');
   T('safe', usd(fire * wr) + ' in year one, then inflation-adjusted');
   T('coast', usd(coast) + ' (25 years to target)');

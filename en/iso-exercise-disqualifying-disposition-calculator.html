@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>ISO Exercise Calculator 2027 | AMT Spread vs Disqualifying Disposition</title>
+<meta name="description" content="Enter shares, strike and price to see the AMT preference at exercise, the ordinary income from a disqualifying sale, the capital gain, and the tax difference between holding and selling.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
+<meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
+<link rel="canonical" href="https://alsgud1030.github.io/en/iso-exercise-disqualifying-disposition-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E%24%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#F4EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Money Tools">
+<meta property="og:title" content="Selling too early turns capital gain into ordinary income">
+<meta property="og:description" content="Enter shares, strike and price to see the AMT preference at exercise, the ordinary income from a disqualifying sale, the capital gain, and the tax difference between holding and selling.">
+<meta property="og:url" content="https://alsgud1030.github.io/en/iso-exercise-disqualifying-disposition-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5286197749685813" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="assets/style.css?v=2026-12-13">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Money Tools","item":"https://alsgud1030.github.io/en/"},
+{"@type":"ListItem","position":2,"name":"ISO exercise","item":"https://alsgud1030.github.io/en/iso-exercise-disqualifying-disposition-calculator.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Selling too early turns capital gain into ordinary income","description":"Enter shares, strike and price to see the AMT preference at exercise, the ordinary income from a disqualifying sale, the capital gain, and the tax difference between holding and selling.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/iso-exercise-disqualifying-disposition-calculator.html"}</script>
+
+</head>
+<body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
+    <nav class="topnav" aria-label="Site sections">
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 70</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumb" aria-label="Breadcrumb">
+    <a href="./">Money Tools</a><span class="sep">›</span><span class="here">ISO exercise</span>
+  </nav>
+
+  <section class="hero">
+    <div class="eyebrow"><span>IRC §422</span><i></i><span>AMT preference</span><i></i><span>1 year + 2 years</span><i></i><span>Disqualifying sale</span></div>
+    <h1>The spread is AMT income<br>even if you <em>sell nothing</em></h1>
+    <p class="lede">Exercising an incentive stock option creates no regular taxable income, but the bargain element — fair market value minus strike — is an AMT adjustment. Hold the shares more than two years from grant and one year from exercise and the whole gain is long-term capital gain. Sell earlier and the discount becomes ordinary wages, reported on your W-2.</p>
+    <div class="tagrow"><span class="tag">2027 figures</span><span class="tag blue">AMT on the spread</span><span class="tag">Qualifying: all LTCG</span><span class="tag gray">Estimate</span></div>
+  </section>
+<section class="notice"><b>The AMT is due in the exercise year, but the cash may not exist.</b> Many exercise-and-hold disasters come from paying AMT on a spread that later collapses. Selling in the same calendar year as exercise is a common defence: there is no AMT preference left to tax.</section>
+<section class="calc" id="calc">
+  <div class="calc-head">
+    <span class="n" aria-hidden="true">$</span>
+    <div>
+      <h2>Exercise and disposition</h2>
+      <p>Shares, strike, FMV and sale price in.</p>
+    </div>
+  </div>
+  <div class="calc-grid">
+    <div>
+<div class="field">
+  <div class="flabel"><span class="num">01</span><span class="txt">Shares exercised</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="shares" class="num" type="number" inputmode="numeric" min="0" step="100" value="5000" aria-label="Shares exercised"><span class="unit">sh</span></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">02</span><span class="txt">Strike price</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="strike" class="num" type="number" inputmode="numeric" min="0" step="1" value="10" aria-label="Strike price"><span class="unit">USD</span></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">FMV at exercise</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="fmv" class="num" type="number" inputmode="numeric" min="0" step="1" value="60" aria-label="FMV at exercise"><span class="unit">USD</span></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">04</span><span class="txt">Sale price per share</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="sale" class="num" type="number" inputmode="numeric" min="0" step="1" value="90" aria-label="Sale price per share"><span class="unit">USD</span></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">Disposition</span></div>
+  <div class="inrow"><div class="inrow"><div class="chips" data-group="kind"><button class="chip" type="button" data-v="dq" aria-pressed="true">Disqualifying (sold early)</button><button class="chip" type="button" data-v="q" aria-pressed="false">Qualifying (held)</button></div></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">06</span><span class="txt">Ordinary tax rate</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="ordrate" class="num" type="number" inputmode="numeric" min="0" step="1" value="32" aria-label="Ordinary tax rate"><span class="unit">%</span></div></div>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">07</span><span class="txt">Long-term capital gains rate</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="ltcg" class="num" type="number" inputmode="numeric" min="0" step="1" value="15" aria-label="Long-term capital gains rate"><span class="unit">%</span></div></div>
+</div>
+    </div>
+    <div class="rescol">
+<div class="res" aria-live="polite">
+  <div class="res-top">
+    <div class="k" id="bigk">Tax on this position</div>
+    <div class="big"><span id="big">–</span><small>Federal estimate</small></div>
+    <div class="sub" id="sub">–</div>
+  </div>
+  <div class="res-body"><div class="rrow"><span class="l">Bargain element (spread)</span><span class="v" id="spread">–</span></div><div class="rrow"><span class="l">AMT preference at exercise</span><span class="v" id="amtpref">–</span></div><div class="rrow"><span class="l">Ordinary income</span><span class="v" id="ordinc">–</span></div><div class="rrow strong"><span class="l">Capital gain</span><span class="v" id="capgain">–</span></div><div class="rrow"><span class="l">Ordinary tax</span><span class="v" id="ordtax">–</span></div><div class="rrow"><span class="l">Capital gains tax</span><span class="v" id="cgtax">–</span></div><div class="rrow strong"><span class="l">Total tax if sold</span><span class="v" id="tax">–</span></div><div class="rrow"><span class="l">Tax if qualifying</span><span class="v" id="qtax">–</span></div><div class="rrow strong"><span class="l">Difference</span><span class="v" id="diff">–</span></div><div class="rrow"><span class="l">After-tax proceeds</span><span class="v" id="net">–</span></div><div class="rrow"><span class="l">Effective rate</span><span class="v" id="eff">–</span></div><div class="rrow"><span class="l">AMT cash risk</span><span class="v" id="risk">–</span></div></div>
+  <div class="res-note"><span id="detail">–</span></div>
+</div>
+    </div>
+  </div>
+</section>
+<p class="disclaim"><b>Estimate only.</b> Federal only. The AMT calculation here uses the spread as a preference item without modelling the exemption, phase-out or basis adjustments; use the AMT calculator for that step. State tax, the 3.8% net investment income tax, and the §83(b) interaction are not included.</p>
+<section class="promo-duo" aria-label="Download">
+  <aside class="promo">
+    <span class="promo-tag">Excel + guide · US$12</span>
+    <h3>Put the exercise next to the rest of the plan</h3>
+    <p>The <b>401(k), Roth & Backdoor Planner</b> shows how a large ISO year interacts with contribution limits and brackets, so the exercise does not quietly close the doors you wanted open.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/401k-roth-backdoor-planner-2027" target="_blank" rel="noopener noreferrer">Download the planner — $12 <span class="arw" aria-hidden="true">&rarr;</span></a>
+    <p class="promo-note">Paid download from the same publisher. Every calculator on this site stays free.</p>
+  </aside>
+</section>
+<section class="sec">
+  <h2>The two clocks</h2>
+  <div class="tw"><table><caption>Qualifying disposition requires both</caption><thead><tr><th>Condition</th><th>Requirement</th><th>If missed</th></tr></thead><tbody><tr><td>From grant date</td><td>More than 2 years</td><td>Disqualifying</td></tr><tr class="hi"><td>From exercise date</td><td>More than 1 year</td><td>Disqualifying</td></tr><tr><td>Result if met</td><td>Entire gain is long-term capital gain</td><td>Discount is ordinary wages</td></tr></tbody></table></div>
+  <p>A disqualifying sale splits the gain in two. Ordinary income equals the lesser of the sale price and the FMV at exercise, minus the strike — your employer reports it on Form 3921 and includes it in W-2 wages. Anything above that is capital gain, long-term only if the shares were held more than a year from exercise.</p>
+  <div class="grid2">
+    <div class="card"><h3>Same-year sale is the clean exit</h3>
+      <p>Sell the shares in the same calendar year you exercise and there is no AMT preference, because the AMT basis and the regular basis end up the same. The discount is ordinary income, which is a known cost rather than a deferred risk.</p></div>
+    <div class="card warn"><h3>Exercise-and-hold risk</h3>
+      <p>The AMT is based on the value on the exercise date. If the stock falls 70% afterwards, the tax does not fall with it — though a later sale can generate a credit. Model the spread against your exemption before exercising.</p></div>
+  </div>
+</section>
+<section class="sec">
+  <h2>What to check before exercising</h2>
+  <ul>
+    <li>Whether the AMT spread fits under the exemption ($93,000 single, $144,700 joint in 2027) plus the phase-out.</li>
+    <li>Whether the company allows a cashless or same-day sale, and whether that is treated as a disqualifying disposition.</li>
+    <li>Whether a disqualifying sale pushes you into a higher ordinary bracket or over a NIIT threshold.</li>
+    <li>Whether the employer withholds on the W-2 income — often it does not, so plan the estimated payment.</li>
+  </ul>
+</section>
+<section class="sec">
+  <h2>Frequently asked</h2>
+<details class="faq"><summary>Do I owe tax when I exercise ISOs?</summary><div class="a"><p>Not regular income tax, but the spread is an AMT adjustment. If the resulting tentative minimum tax exceeds your regular tax, you pay AMT for that year and generate a minimum tax credit.</p></div></details><details class="faq"><summary>What makes a disposition disqualifying?</summary><div class="a"><p>Selling before two years from grant or one year from exercise. The discount becomes ordinary income in the year of sale and the employer reports it on your W-2.</p></div></details><details class="faq"><summary>Is the ordinary income subject to payroll tax?</summary><div class="a"><p>Generally no for ISO disqualifying dispositions — it is reported as wages for income tax but not FICA. That is one difference from non-qualified options.</p></div></details><details class="faq"><summary>How is the capital gain measured on a disqualifying sale?</summary><div class="a"><p>Sale price minus the greater of the FMV at exercise or the strike, depending on whether the stock rose or fell. If the sale price is below the strike, there is a capital loss and no ordinary income.</p></div></details><details class="faq"><summary>Can I undo an exercise?</summary><div class="a"><p>Rarely. Some plans allow a rescission within a short window if the exercise was in error, but generally the exercise is final and the tax consequences follow the dates.</p></div></details>
+</section>
+<section class="sec">
+  <h2>Related tools</h2>
+  <div class="rel"><a href="rsu-vs-iso-equity-calculator.html">RSU vs ISO<span>Equity compared</span></a><a href="amt-calculator-2027.html">AMT calculator<span>Exemption and phase-out</span></a><a href="amt-credit-calculator.html">AMT credit<span>Getting it back</span></a><a href="rsu-tax-withholding-calculator.html">RSU withholding<span>22% default</span></a></div>
+</section>
+<section class="sec">
+  <h2>Sources and assumptions</h2>
+  <div class="src"><ul><li>IRC §422 — incentive stock options, holding periods and disqualifying disposition</li><li>IRC §56(b)(3) — ISO spread as an AMT adjustment</li><li>IRS Publication 525 — stock options and taxable income</li><li>IRS Form 3921 — employer reporting of ISO exercises</li></ul>
+  <p>Compiled December 15, 2026. Federal estimate; the AMT exemption and phase-out are applied in the separate AMT calculator.</p></div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="inner">
+    <span>Published by 성민형 · <a href="mailto:alsgud1030@naver.com">alsgud1030@naver.com</a></span>
+    <a href="https://alsgud1030.github.io/yoyang-cost-calculator/privacy.html">Privacy</a>
+    <a href="https://alsgud1030.github.io/">Korean site</a>
+    <span class="sp">© 2026 Money Tools</span>
+  </div>
+</footer>
+<script src="assets/app.js?v=2026-12-13"></script>
+<script>
+var getKind = group('kind', function(){ calc(); });
+
+function calc(){
+  var shares = Math.max(0, N('shares'));
+  var strike = Math.max(0, N('strike'));
+  var fmv = Math.max(0, N('fmv'));
+  var sale = Math.max(0, N('sale'));
+  var ord = clamp(N('ordrate'), 0, 60) / 100;
+  var lt = clamp(N('ltcg'), 0, 40) / 100;
+  var kind = getKind() || 'dq';
+
+  var spread = Math.max(0, (fmv - strike)) * shares;
+  var proceeds = sale * shares;
+  var costBasis = strike * shares;
+  var totalGain = Math.max(0, proceeds - costBasis);
+  var ordinc = 0, capgain = totalGain;
+  if (kind === 'dq') {
+    var perShareOrd = Math.max(0, Math.min(sale, fmv) - strike);
+    ordinc = perShareOrd * shares;
+    capgain = Math.max(0, totalGain - ordinc);
+  }
+  var ordtax = ordinc * ord;
+  var cgtax = capgain * lt;
+  var tax = ordtax + cgtax;
+  var qtax = totalGain * lt;
+  var diff = tax - qtax;
+  var net = proceeds - tax;
+  var eff = proceeds > 0 ? tax / proceeds * 100 : 0;
+
+  T('spread', usd(spread) + ' (' + usd(fmv - strike) + '/share)');
+  T('amtpref', usd(spread) + (kind === 'dq' ? ' (a same-calendar-year sale clears it)' : ''));
+  T('ordinc', usd(ordinc));
+  T('capgain', usd(capgain));
+  T('ordtax', usd(ordtax));
+  T('cgtax', usd(cgtax));
+  T('tax', usd(tax));
+  T('qtax', usd(qtax));
+  T('diff', diff > 0 ? usd(diff) + ' more' : 'no difference');
+  T('net', usd(net));
+  T('eff', eff.toFixed(1) + '% of proceeds');
+  T('risk', kind === 'dq' ? 'none — no AMT preference' : usd(spread) + ' of AMT income at exercise');
+  T('big', usd(tax));
+  T('sub', shares + ' shares · spread ' + usd(spread) + ' · gain ' + usd(totalGain));
+
+  var msg;
+  if (shares <= 0) {
+    msg = 'Enter the share count. The spread — FMV minus strike times shares — is what the AMT sees, whether or not you sell.';
+  } else if (kind === 'dq') {
+    msg = 'Selling early converts ' + usd(ordinc) + ' of the gain into ordinary income, costing ' + usd(diff) + ' more than a qualifying sale would. Nothing is left as an AMT preference, which is the trade.';
+  } else {
+    msg = 'Holding keeps the whole ' + usd(totalGain) + ' at long-term rates, but the ' + usd(spread) + ' spread becomes AMT income in the exercise year. Check the exemption before you exercise.';
+  }
+  T('detail', msg);
+}
+initCalc(calc);
+</script>
+</body>
+</html>

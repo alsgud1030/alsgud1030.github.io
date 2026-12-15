@@ -28,7 +28,7 @@
 {"@type":"ListItem","position":2,"name":"Alternative minimum tax","item":"https://alsgud1030.github.io/en/amt-calculator-2027.html"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"A parallel tax that quietly takes the bigger number","description":"The 2027 AMT exemption is $93,000 single and $144,700 joint, phasing out at 50 cents per dollar above $515,950 and $1,031,900. Enter your adjustments — SALT, ISO exercises — and see whether AMT or the regular tax wins.","datePublished":"2026-12-14","dateModified":"2026-12-14","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/amt-calculator-2027.html"}
+{"@context":"https://schema.org","@type":"Article","headline":"A parallel tax that quietly takes the bigger number","description":"The 2027 AMT exemption is $93,000 single and $144,700 joint, phasing out at 50 cents per dollar above $515,950 and $1,031,900. Enter your adjustments — SALT, ISO exercises — and see whether AMT or the regular tax wins.","datePublished":"2026-12-14","dateModified":"2026-12-15","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/amt-calculator-2027.html"}
 </script>
 </head>
 <body>
@@ -36,7 +36,7 @@
   <div class="bar">
     <a class="brand" href="./"><span class="mark" aria-hidden="true">$</span><span>Money Tools</span></a>
     <nav class="topnav" aria-label="Site sections">
-      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 60</a>
+      <a href="us-capital-gains-tax-2027.html">Tax</a><a href="401k-roth-ira-calculator.html">Retirement</a><a href="llc-vs-scorp-tax-savings.html">Business</a><a href="home-equity-heloc-calculator.html">Housing</a><a href="./">All 70</a>
     </nav>
   </div>
 </header>
@@ -160,6 +160,8 @@
 var getStatus = group('status', function(){ calc(); });
 
 var EX27 = { single: 93000, mfj: 144700, mfs: 72350, hoh: 93000 };
+/* MFS brackets are half of MFJ (2027, Rev. Proc. 2026-35) */
+var BR_MFS = [[12800,.10],[52025,.12],[109125,.22],[208325,.24],[264550,.32],[396825,.35],[Infinity,.37]];
 
 function amtFor(ti, iso, salt, other, st){
   var amti = ti + iso + salt + other;
@@ -178,7 +180,7 @@ function calc(){
   var salt = Math.max(0, N('salt'));
   var other = Math.max(0, N('other'));
   var st = getStatus() || 'single';
-  var br = BR27[st];
+  var br = st === 'mfs' ? BR_MFS : BR27[st];
   var reg = taxB(ti, br);
 
   var a = amtFor(ti, iso, salt, other, st);

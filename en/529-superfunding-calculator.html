@@ -86,8 +86,8 @@
     <div class="rescol">
 <div class="res" aria-live="polite">
   <div class="res-top">
-    <div class="k" id="bigk">Amount over the 5-year limit</div>
-    <div class="big"><span id="big">–</span><small>Per donor, per beneficiary</small></div>
+    <div class="k" id="bigk">Balance at college</div>
+    <div class="big"><span id="big">–</span><small>Tax-free if used for education</small></div>
     <div class="sub" id="sub">–</div>
   </div>
   <div class="res-body"><div class="rrow"><span class="l">2027 annual exclusion</span><span class="v" id="excl">–</span></div><div class="rrow strong"><span class="l">5-year limit per donor</span><span class="v" id="limit">–</span></div><div class="rrow"><span class="l">Total limit with donors</span><span class="v" id="total">–</span></div><div class="rrow strong"><span class="l">Over (under) the limit</span><span class="v" id="over">–</span></div><div class="rrow"><span class="l">Form 709 required</span><span class="v" id="form">–</span></div><div class="rrow"><span class="l">GST allocation needed</span><span class="v" id="gst">–</span></div><div class="rrow"><span class="l">Gifted per year (imputed)</span><span class="v" id="peryear">–</span></div><div class="rrow strong"><span class="l">Balance at college</span><span class="v" id="balance">–</span></div><div class="rrow"><span class="l">Tax-free growth</span><span class="v" id="growth">–</span></div><div class="rrow"><span class="l">Contribution vs limit</span><span class="v" id="pct">–</span></div></div>
@@ -183,8 +183,8 @@ function calc(){
   T('balance', usd(balance));
   T('growth', usd(growth));
   T('pct', limit > 0 ? (amount / limit * 100).toFixed(0) + '% of the limit' : '—');
-  T('big', over > 0 ? usd(over) : usd(0));
-  T('sub', usd(amount) + ' for one beneficiary · limit ' + usd(limit));
+  T('big', usd(balance));
+  T('sub', usd(amount) + ' gifted · limit ' + usd(limit) + ' · ' + usd(growth) + ' of growth');
 
   var msg;
   if (amount <= 0) {

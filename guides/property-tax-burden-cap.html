@@ -188,7 +188,7 @@ function calc(){
   T('total', num(total) + '원');
   T('split', main > 200000 ? num(split) + '원씩 (7월·9월)' : '7월 일괄 납부');
   T('yoy', prev > 0 ? (yoy >= 0 ? '+' : '') + yoy.toFixed(1) + '%' : '전년 세액 미입력');
-  T('rate', '최고 구간 ' + (topRate * 100).toFixed(2) + '%' + (special ? ' (특례)' : ''));
+  T('rate', '최고 구간 ' + topRate.toFixed(2) + '%' + (special ? ' (특례)' : ''));
   T('big', num(total) + '원');
   T('sub', '공시 ' + num(price) + '원 × ' + (ratio * 100).toFixed(0) + '% = 과표 ' + num(base) + '원');
 

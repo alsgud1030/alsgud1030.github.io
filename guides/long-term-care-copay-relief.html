@@ -96,7 +96,7 @@
             <div class="rrow"><span class="l">월 급여비용</span><span class="v" id="care">–</span></div>
             <div class="rrow"><span class="l">본인부담률</span><span class="v" id="rate">–</span></div>
             <div class="rrow strong"><span class="l">급여 본인부담금</span><span class="v" id="self">–</span></div>
-            <div class="rrow"><span class="l">비급여</span><span class="v" id="extra">–</span></div>
+            <div class="rrow"><span class="l">비급여</span><span class="v" id="extraout">–</span></div>
             <div class="rrow strong"><span class="l">월 총 부담</span><span class="v" id="total">–</span></div>
             <div class="rrow"><span class="l">연간 부담</span><span class="v" id="yearly">–</span></div>
             <div class="rrow"><span class="l">감경으로 줄어든 금액(월)</span><span class="v" id="saved">–</span></div>
@@ -199,7 +199,7 @@ function calc(){
   T('care', num(care) + '원');
   T('rate', Math.round(rate * 100) + '%');
   T('self', num(self) + '원');
-  T('extra', num(extra) + '원');
+  T('extraout', num(extra) + '원');
   T('total', num(total) + '원');
   T('yearly', num(total * 12) + '원');
   T('saved', num(saved) + '원');

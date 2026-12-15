@@ -86,7 +86,7 @@
     <div class="big"><span id="big">–</span><small>통장에 들어오는 돈</small></div>
     <div class="sub" id="sub">–</div>
   </div>
-  <div class="res-body"><div class="rrow"><span class="l">환급금 원금</span><span class="v" id="refund">–</span></div><div class="rrow"><span class="l">경과 연수</span><span class="v" id="age">–</span></div><div class="rrow"><span class="l">남은 청구 기간</span><span class="v" id="left">–</span></div><div class="rrow"><span class="l">가산금(연 3.1%)</span><span class="v" id="interest">–</span></div><div class="rrow"><span class="l">체납 충당액</span><span class="v" id="offset">–</span></div><div class="rrow strong"><span class="l">실수령액</span><span class="v" id="net">–</span></div><div class="rrow"><span class="l">가산금 포함 총액</span><span class="v" id="gross">–</span></div></div>
+  <div class="res-body"><div class="rrow"><span class="l">환급금 원금</span><span class="v" id="refundout">–</span></div><div class="rrow"><span class="l">경과 연수</span><span class="v" id="age">–</span></div><div class="rrow"><span class="l">남은 청구 기간</span><span class="v" id="left">–</span></div><div class="rrow"><span class="l">가산금(연 3.1%)</span><span class="v" id="interest">–</span></div><div class="rrow"><span class="l">체납 충당액</span><span class="v" id="offset">–</span></div><div class="rrow strong"><span class="l">실수령액</span><span class="v" id="net">–</span></div><div class="rrow"><span class="l">가산금 포함 총액</span><span class="v" id="gross">–</span></div></div>
   <div class="res-note"><span id="detail">–</span></div>
 </div>
     </div>
@@ -168,7 +168,7 @@ function calc(){
   var offset = gone ? 0 : Math.min(arrear, gross);
   var net = gone ? 0 : Math.max(0, gross - offset);
 
-  T('refund', W(refund) + '원');
+  T('refundout', W(refund) + '원');
   T('age', yrs >= 5 ? '5년 이상' : (yrs === 0 ? '1년 미만' : yrs + '년'));
   T('left', gone ? '없음(시효 소멸)' : (5 - yrs) + '년');
   T('interest', W(interest) + '원 (' + (rate * 100).toFixed(2) + '%)');

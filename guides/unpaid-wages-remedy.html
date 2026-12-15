@@ -86,7 +86,7 @@
     <div class="big"><span id="big">–</span><small>국가가 먼저 주는 돈</small></div>
     <div class="sub" id="sub">–</div>
   </div>
-  <div class="res-body"><div class="rrow"><span class="l">체불 임금</span><span class="v" id="wage">–</span></div><div class="rrow"><span class="l">퇴직금</span><span class="v" id="sev">–</span></div><div class="rrow strong"><span class="l">체불 합계</span><span class="v" id="total">–</span></div><div class="rrow strong"><span class="l">대지급금</span><span class="v" id="paid">–</span></div><div class="rrow"><span class="l">남은 민사 청구액</span><span class="v" id="rest">–</span></div><div class="rrow"><span class="l">지연이자(연 20%)</span><span class="v" id="interest">–</span></div><div class="rrow"><span class="l">진정 기한</span><span class="v" id="dead1">–</span></div><div class="rrow"><span class="l">청구 기한</span><span class="v" id="dead2">–</span></div></div>
+  <div class="res-body"><div class="rrow"><span class="l">체불 임금</span><span class="v" id="wageout">–</span></div><div class="rrow"><span class="l">퇴직금</span><span class="v" id="sev">–</span></div><div class="rrow strong"><span class="l">체불 합계</span><span class="v" id="total">–</span></div><div class="rrow strong"><span class="l">대지급금</span><span class="v" id="paid">–</span></div><div class="rrow"><span class="l">남은 민사 청구액</span><span class="v" id="rest">–</span></div><div class="rrow"><span class="l">지연이자(연 20%)</span><span class="v" id="interest">–</span></div><div class="rrow"><span class="l">진정 기한</span><span class="v" id="dead1">–</span></div><div class="rrow"><span class="l">청구 기한</span><span class="v" id="dead2">–</span></div></div>
   <div class="res-note"><span id="detail">–</span></div>
 </div>
     </div>
@@ -180,7 +180,7 @@ function calc(){
   rest = Math.max(0, total - paid);
   var interest = unpaid * 0.2 * 0.5;
 
-  T('wage', W(unpaid) + '원');
+  T('wageout', W(unpaid) + '원');
   T('sev', W(sev) + '원');
   T('total', W(total) + '원');
   T('paid', W(paid) + '원');

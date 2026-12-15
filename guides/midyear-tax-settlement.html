@@ -102,7 +102,7 @@
             <div class="rrow"><span class="l">산출세액</span><span class="v" id="tax">–</span></div>
             <div class="rrow"><span class="l">세액공제 합계</span><span class="v" id="credit">–</span></div>
             <div class="rrow strong"><span class="l">결정세액</span><span class="v" id="final">–</span></div>
-            <div class="rrow"><span class="l">기납부(추정)</span><span class="v" id="paid">–</span></div>
+            <div class="rrow"><span class="l">기납부(추정)</span><span class="v" id="paidout">–</span></div>
             <div class="rrow strong"><span class="l">환급(+) / 추납(−)</span><span class="v" id="diff">–</span></div>
             <div class="rrow"><span class="l">지역가입자 건보료(월 추정)</span><span class="v" id="health">–</span></div>
             <div class="rrow"><span class="l">공백 기간 건보료 합계</span><span class="v" id="healthSum">–</span></div>
@@ -225,7 +225,7 @@ function calc(){
   T('tax', num(tax) + '원');
   T('credit', num(credit) + '원');
   T('final', num(finalTax) + '원');
-  T('paid', num(paidEst) + '원' + (paidIn > 0 ? '' : ' (추정)'));
+  T('paidout', num(paidEst) + '원' + (paidIn > 0 ? '' : ' (추정)'));
   T('diff', (diff >= 0 ? '+' : '−') + num(Math.abs(diff)) + '원');
   T('health', num(health) + '원');
   T('healthSum', num(healthSum) + '원 (' + gap + '개월)');

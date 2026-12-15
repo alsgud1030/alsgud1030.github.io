@@ -86,7 +86,7 @@
     <div class="big"><span id="big">–</span><small>법이 정한 최대 금액</small></div>
     <div class="sub" id="sub">–</div>
   </div>
-  <div class="res-body"><div class="rrow"><span class="l">약정 권리금</span><span class="v" id="deal">–</span></div><div class="rrow"><span class="l">종료 당시 권리금</span><span class="v" id="ap">–</span></div><div class="rrow strong"><span class="l">배상 상한</span><span class="v" id="cap">–</span></div><div class="rrow"><span class="l">지연손해금(연 12%)</span><span class="v" id="delay">–</span></div><div class="rrow"><span class="l">청구 가능 합계</span><span class="v" id="total">–</span></div><div class="rrow"><span class="l">소멸시효 남은 기간</span><span class="v" id="left">–</span></div><div class="rrow"><span class="l">감정평가 비용(참고)</span><span class="v" id="fee">–</span></div></div>
+  <div class="res-body"><div class="rrow"><span class="l">약정 권리금</span><span class="v" id="dealout">–</span></div><div class="rrow"><span class="l">종료 당시 권리금</span><span class="v" id="ap">–</span></div><div class="rrow strong"><span class="l">배상 상한</span><span class="v" id="cap">–</span></div><div class="rrow"><span class="l">지연손해금(연 12%)</span><span class="v" id="delay">–</span></div><div class="rrow"><span class="l">청구 가능 합계</span><span class="v" id="total">–</span></div><div class="rrow"><span class="l">소멸시효 남은 기간</span><span class="v" id="left">–</span></div><div class="rrow"><span class="l">감정평가 비용(참고)</span><span class="v" id="fee">–</span></div></div>
   <div class="res-note"><span id="detail">–</span></div>
 </div>
     </div>
@@ -172,7 +172,7 @@ function calc(){
   var total = cap + delay;
   var left = Math.max(0, 36 - months);
 
-  T('deal', W(deal) + '원');
+  T('dealout', W(deal) + '원');
   T('ap', W(ap) + '원');
   T('cap', W(cap) + '원');
   T('delay', W(delay) + '원');

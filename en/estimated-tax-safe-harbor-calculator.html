@@ -89,7 +89,7 @@
         </div>
         <div class="field">
           <div class="flabel"><span class="num">06</span><span class="txt">Underpayment interest rate</span></div>
-          <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="7.0" aria-label="Interest rate"><span class="unit">%</span></div></div><p class="note">Federal short-term rate plus 3 points; 7% has been the recent level.</p>
+          <div class="inrow"><div class="moneyrow"><input id="rate" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="8.0" aria-label="Interest rate"><span class="unit">%</span></div></div><p class="note">Federal short-term rate plus 3 points; 8.0% for the quarter beginning January 1, 2027 (Rev. Rul. 2026-25).</p>
         </div>
 
       </div>
@@ -107,7 +107,7 @@
             <div class="rrow"><span class="l">Already covered</span><span class="v" id="covered">–</span></div>
             <div class="rrow strong"><span class="l">Still owed through estimates</span><span class="v" id="remain">–</span></div>
             <div class="rrow"><span class="l">Per remaining quarter</span><span class="v" id="quarter">–</span></div>
-            <div class="rrow"><span class="l">Short of the harbor</span><span class="v" id="short">–</span></div>
+            <div class="rrow"><span class="l">Balance above the harbor — no penalty</span><span class="v" id="beyond">–</span></div>
             <div class="rrow strong"><span class="l">Penalty if nothing more is paid</span><span class="v" id="penalty">–</span></div>
             <div class="rrow"><span class="l">Balance due in April</span><span class="v" id="balance">–</span></div>
           </div>
@@ -117,15 +117,21 @@
     </div>
   </section>
 
-  <p class="disclaim"><b>Estimate only.</b> The penalty is computed here on a whole-year shortfall with a single rate; the real Form 2210 calculation works quarter by quarter with the rate in effect for each period. Annualized income installments, farm and fisherman rules, and the $1,000 de minimis exception are not modelled.</p>
-<section class="promo-duo" aria-label="Download">
+  <p class="disclaim"><b>Estimate only.</b> The penalty is computed on the shortfall against the safe harbor at one rate, from each due date to April 15 of the following year (366, 305, 213 and 91 days); the real Form 2210 calculation works quarter by quarter with the rate in effect in each period. Annualized income installments (Schedule AI) and the farm and fisherman rules are not modelled. The $1,000 exception is applied to the tax shown on the return less withholding (Form 2210 line 7); estimated payments do not count toward that test.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo wide">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h3>The harbor is half the rule — the other half is the penalty and the four dates</h3>
+    <p>At this page's defaults — $42,000 of tax, $36,000 last year, $180,000 of prior AGI, $24,000 withheld and $6,000 paid — the harbor is $37,800, the shortfall $7,800, the quarter $1,950, and paying nothing more costs $416.71 in interest. The <b>2027 Estimated Tax Safe Harbor &amp; Form 2210 Penalty Kit</b> runs these six inputs line by line and checks the nine lines this page prints, prices the $150,000 cliff (one dollar more of prior-year AGI lifts the required payment from $36,000 to $37,800), and splits the requirement across April 15, June 15, September 15 and January 15 at 366, 305, 213 and 91 days. Two more sheets do what this page cannot: a Form 2210 quarter-by-quarter penalty with five payment dates and a 4×5 matrix of each missed installment, and Schedule AI — annualized income by 4, 2.4, 1.5 and 1, where a year that arrives late pays $1,910 by April 15 instead of $7,500. A fourth sheet shows why the same $7,800 raised through a W-4 costs $0 while a January 15 estimate still leaves $261.14. Four sheets plus a 6-page guide. Pay $0 — or what it is worth to you.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/estimated-tax-safe-harbor-penalty-kit-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
   <aside class="promo">
     <span class="promo-tag">Excel template · US$14</span>
-    <h2>Four dates, four amounts, one sheet</h2>
+    <h3>Four dates, four amounts, one sheet</h3>
     <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> carries the four due dates and a set-aside percentage beside a 1,000-row ledger, profit by month and quarter, and a tax estimate on the 2027 bracket ladder — so the safe harbor is a number on a sheet, not a January guess.</p>
     <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
   </aside>
-  <p class="promo-note">Paid download from the same publisher as this site. The calculator above stays free.</p>
+  <p class="promo-note">Both downloads come from the same publisher as this site. The calculator above stays free and takes no email.</p>
 </section>
 
   <section class="sec">
@@ -143,7 +149,7 @@
 
     <div class="grid2">
       <div class="card"><h3>The $1,000 exception</h3>
-        <p>No penalty applies if the tax you still owe after withholding and credits is under $1,000. That is a threshold, not a target: crossing it by a dollar exposes the whole shortfall for the year, not just the excess.</p></div>
+        <p>No penalty applies if the tax shown on the return, less the tax withheld, is under $1,000 (Form 2210 line 7). Estimated payments do not count toward that test. It is a threshold, not a target: crossing it by a dollar exposes the shortfall to interest for the year.</p></div>
       <div class="card warn"><h3>State estimates are separate</h3>
         <p>Most states run their own quarterly system with their own safe harbors and due dates, often the same four days. A federal payment does nothing for a state underpayment, and several states charge a higher rate.</p></div>
     </div>
@@ -201,14 +207,20 @@ function calc(){
   var covered = wh + paid;
   var remain = Math.max(0, req - covered);
   var quarter = remain / 4;
-  var short = Math.max(0, cur - covered);
+  var beyond = Math.max(0, cur - req);
+  var balance = Math.max(0, cur - covered);
+  var line7 = Math.max(0, cur - wh);
+  var exception = line7 > 0 && line7 < 1000;
 
   var penalty = 0;
-  var shares = [365, 305, 214, 92];
-  var perQ = remain / 4;
-  for (var i = 0; i < 4; i++) penalty += perQ * rate * shares[i] / 365;
-
-  var balance = Math.max(0, cur - covered);
+  if (!exception) {
+    var due = [new Date(2027, 3, 15), new Date(2027, 5, 15), new Date(2027, 8, 15), new Date(2028, 0, 15)];
+    var end = new Date(2028, 3, 15);
+    for (var i = 0; i < 4; i++) {
+      var days = Math.max(0, Math.round((end - due[i]) / 86400000));
+      penalty += quarter * rate * days / 365;
+    }
+  }
 
   T('big', usd(req));
   T('sub', (req === c90 ? '90% of this year' : 'prior-year ' + (pct * 100).toFixed(0) + '%') + ' · ' + usd(remain) + ' left to pay');
@@ -218,17 +230,17 @@ function calc(){
   T('covered', usd(covered));
   T('remain', usd(remain));
   T('quarter', usd(quarter));
-  T('short', usd(short));
-  T('penalty', usd(penalty));
+  T('beyond', usd(beyond));
+  T('penalty', usd(penalty, 2));
   T('balance', usd(balance));
 
   var msg;
-  if (short < 1000 && short > 0) {
-    msg = 'The tax still owed after withholding is ' + usd(short) + ', under the $1,000 exception, so no penalty applies even though the safe harbor is not met. Pay it with the return.';
-  } else if (remain <= 0) {
-    msg = 'Withholding and payments already cover ' + usd(covered) + ', above the ' + usd(req) + ' harbor. No penalty; any excess comes back as a refund.';
+  if (remain <= 0) {
+    msg = 'Withholding and payments of ' + usd(covered) + ' already reach the ' + usd(req) + ' harbor. No penalty' + (balance > 0 ? ', though ' + usd(balance) + ' is still due with the return in April.' : '; any excess comes back as a refund.');
+  } else if (exception) {
+    msg = 'The tax shown on the return less withholding is ' + usd(line7) + ', under the $1,000 exception (Form 2210 line 7), so no penalty applies even though the safe harbor is not met. Pay it with the return.';
   } else {
-    msg = 'Pay ' + usd(remain) + ' across the remaining quarters (' + usd(quarter) + ' each) to sit exactly on the harbor. Paying nothing more costs about ' + usd(penalty) + ' in interest at ' + (rate * 100).toFixed(1) + '%.';
+    msg = 'Pay ' + usd(remain) + ' across the remaining quarters (' + usd(quarter) + ' each) to sit exactly on the harbor. Paying nothing more costs about ' + usd(penalty, 2) + ' in interest at ' + (rate * 100).toFixed(1) + '%.';
   }
   T('detail', msg);
 }

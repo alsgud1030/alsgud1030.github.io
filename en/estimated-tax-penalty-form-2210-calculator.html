@@ -28,7 +28,7 @@
 {"@type":"ListItem","position":2,"name":"Estimated tax penalty","item":"https://alsgud1030.github.io/en/estimated-tax-penalty-form-2210-calculator.html"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"The penalty is interest, and it starts on each due date separately","description":"See whether you owe an underpayment penalty, quarter by quarter, using the 90%/100% safe harbors and the 8% underpayment rate for 2027. Includes the 110% rule above $150,000 of AGI.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/estimated-tax-penalty-form-2210-calculator.html"}</script>
+{"@context":"https://schema.org","@type":"Article","headline":"The penalty is interest, and it starts on each due date separately","description":"See whether you owe an underpayment penalty, quarter by quarter, using the 90%/100% safe harbors and the 8% underpayment rate for 2027. Includes the 110% rule above $150,000 of AGI.","datePublished":"2026-12-15","dateModified":"2026-12-18","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/estimated-tax-penalty-form-2210-calculator.html"}</script>
 
 </head>
 <body>
@@ -100,15 +100,21 @@
     </div>
   </div>
 </section>
-<p class="disclaim"><b>Estimate only.</b> The official calculation on Form 2210 uses the actual date of each payment and the rate in effect for each quarter; 2026 rates were 6–7% and 2027 starts at 8%. Withholding is assumed spread evenly, no annualized income installment method is applied, and state penalties are separate.</p>
-<section class="promo-duo" aria-label="Download">
+<p class="disclaim"><b>Estimate only.</b> The official calculation on Form 2210 uses the actual date of each payment and the rate in effect for each quarter; 2026 rates were 6–7% and 2027 starts at 8%. Withholding and estimated payments are both spread evenly over the four dates, the annualized income installment method (Schedule AI) is not applied, and state penalties are separate. The $1,000 tests follow Form 2210 lines 4 and 7 — withholding only.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo wide">
+    <span class="promo-tag">Free kit · pay what you want</span>
+    <h3>The 61 days are the bill — and a W-4 is the eraser</h3>
+    <p>At this page's defaults — $60,000 of tax, $45,000 withheld, $52,000 last year — the required payment is $52,000, the shortfall $7,000 and $1,750 of every quarter is unpaid: paid on June 15 that is $23.40 (61 days on the first installment), September 15 $93.97, January 15 $234.36, and with the return on April 15, 2028 $373.97. The <b>2027 Estimated Tax Safe Harbor &amp; Form 2210 Penalty Kit</b> runs these six inputs line by line and checks the ten numbers this page prints, then adds the four-installment Form 2210 Part III table with a 4×5 matrix of what each missed installment costs on each payment date, a Schedule AI sheet that annualizes a late year by 4, 2.4, 1.5 and 1 at 22.5% / 45% / 67.5% / 90% ($1,910 due April 15 instead of $7,500), and a withholding sheet showing why the same $7,000 raised through a Form W-4 costs $0 while a January 15 estimate still leaves $234.36. Four sheets plus a 6-page guide. Pay $0 — or what it is worth to you.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/estimated-tax-safe-harbor-penalty-kit-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
   <aside class="promo">
     <span class="promo-tag">Free kit · pay what you want</span>
     <h3>Put the four dates in one place</h3>
     <p>The <b>Quarterly Tax Quickstart 2027</b> tracks each installment, the safe harbor and the withholding catch-up, so the April surprise is planned in January instead.</p>
     <a class="promo-btn" href="https://alsgud0.gumroad.com/l/quarterly-tax-quickstart-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
-    <p class="promo-note">Free download from the same publisher; name a fair price if it helps.</p>
   </aside>
+  <p class="promo-note">Both downloads come from the same publisher as this site; name a fair price if they help. The calculator above stays free and takes no email.</p>
 </section>
 <section class="sec">
   <h2>The two safe harbors</h2>
@@ -124,6 +130,7 @@
 <section class="sec">
   <h2>Who escapes the penalty</h2>
 <ul>
+    <li>Anyone whose total tax is under $1,000 (Form 2210 line 4), or whose tax shown on the return less withholding is under $1,000 (line 7).</li>
     <li>Anyone whose prior year tax was zero and who had no tax liability for a full 12-month year.</li>
     <li>Farmers and fishermen with at least two-thirds of gross income from farming, who can pay by January 15.</li>
     <li>Taxpayers using the annualized income installment method, which matches payments to when the income actually arrived.</li>
@@ -175,16 +182,22 @@ function calc(){
   var perQ = 0.25 * req;
   var perQpaid = 0.25 * paid;
   var qshort = Math.max(0, perQ - perQpaid);
+  var line7 = Math.max(0, tax - wh);
+  var stopped = tax > 0 && tax < 1000;
+  var exception = !stopped && line7 < 1000;
 
   var due = { apr: new Date(2027, 3, 15), jun: new Date(2027, 5, 15), sep: new Date(2027, 8, 15), jan: new Date(2028, 0, 15) };
-  var pay = { apr: new Date(2027, 3, 15), jun: new Date(2027, 5, 15), sep: new Date(2027, 8, 15), jan: new Date(2028, 0, 15) }[when];
+  var label = { apr: 'April 15', jun: 'June 15', sep: 'September 15', jan: 'January 15' };
+  var pay = due[when] || due.jun;
   var rate = 0.08;
-  var q = {};
+  var q = { apr: 0, jun: 0, sep: 0, jan: 0 };
   var total = 0;
-  for (var k in due) {
-    var d = daysBetween(due[k], pay);
-    q[k] = qshort * rate * d / 365;
-    total += q[k];
+  if (!stopped && !exception) {
+    for (var k in due) {
+      var d = daysBetween(due[k], pay);
+      q[k] = qshort * rate * d / 365;
+      total += q[k];
+    }
   }
 
   T('req', usd(req));
@@ -192,21 +205,25 @@ function calc(){
   T('ninety', usd(ninety));
   T('paid', usd(paid));
   T('short', usd(short));
-  T('q1', usd(q.apr));
-  T('q2', usd(q.jun));
-  T('q3', usd(q.sep));
-  T('q4', usd(q.jan));
-  T('pen', usd(total));
-  T('big', usd(total));
+  T('q1', usd(q.apr, 2));
+  T('q2', usd(q.jun, 2));
+  T('q3', usd(q.sep, 2));
+  T('q4', usd(q.jan, 2));
+  T('pen', usd(total, 2));
+  T('big', usd(total, 2));
   T('sub', 'Required ' + usd(req) + ' · paid ' + usd(paid) + ' · shortfall ' + usd(short));
 
   var msg;
   if (tax <= 0) {
     msg = 'Enter the total tax. The test is 90% of this year or 100% (110% above $150,000 AGI) of last year, whichever is lower.';
+  } else if (stopped) {
+    msg = 'The tax shown on the return is under $1,000, so there is no penalty and no Form 2210 (line 4 stop).';
   } else if (short <= 0) {
     msg = 'No penalty: payments of ' + usd(paid) + ' already exceed the required ' + usd(req) + '. The safe harbor is met even if a balance is due in April.';
+  } else if (exception) {
+    msg = 'The tax shown on the return less withholding is ' + usd(line7) + ', under the $1,000 exception (Form 2210 line 7), so no penalty applies even if the harbor is not met.';
   } else {
-    msg = 'The shortfall is ' + usd(short) + '. Paying it on ' + when.toUpperCase() + ' still leaves the earlier installments underpaid, so the penalty is ' + usd(total) + '. Increasing withholding covers the whole year evenly and is usually the cheaper fix.';
+    msg = 'The shortfall is ' + usd(short) + '. Paying it on ' + label[when] + ' still leaves the earlier installments underpaid, so the penalty is ' + usd(total, 2) + '. Increasing withholding covers the whole year evenly and is usually the cheaper fix.';
   }
   T('detail', msg);
 }

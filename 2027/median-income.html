@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>2027 기준 중위소득 계산기 | 4인 692만 9,885원·수급 판별</title>
+<title>2027 기준 중위소득 | 4인 692만 9,885원·내 가구 수급 구간 계산</title>
 <meta name="description" content="2027년 기준 중위소득(1인 2,736,042원·4인 6,929,885원)과 생계 32%·의료 40%·주거 48%·교육 50% 선정기준으로 기초생활보장 수급 가능 여부를 판별합니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://alsgud1030.github.io/2027/median-income.html">
@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="2027 요양·생활 계산기">
-<meta property="og:title" content="2027 기준 중위소득 계산기 | 4인 692만 9,885원·수급 판별">
+<meta property="og:title" content="2027 기준 중위소득 | 4인 692만 9,885원·내 가구 수급 구간 계산">
 <meta property="og:description" content="2027년 기준 중위소득(1인 2,736,042원·4인 6,929,885원)과 생계 32%·의료 40%·주거 48%·교육 50% 선정기준으로 기초생활보장 수급 가능 여부를 판별합니다.">
 <meta property="og:url" content="https://alsgud1030.github.io/2027/median-income.html">
 <meta property="og:locale" content="ko_KR">
@@ -108,13 +108,38 @@
 </section>
 
 <section class="sec">
+  <h2>실제 계산 사례</h2>
+  <div class="tw"><table><caption>2027년 기준 중위소득으로 급여 구간을 판별한 예시</caption>
+  <thead><tr><th>사례</th><th>가구원수</th><th>월 소득</th><th>중위소득</th><th>비율</th><th>판정</th></tr></thead>
+  <tbody>
+  <tr class="hi"><td><b>①</b></td><td>4인</td><td class="num">3,000,000원</td><td class="num">6,929,885원</td><td class="num">43%</td><td>주거급여 대상</td></tr>
+  <tr><td><b>②</b></td><td>2인</td><td class="num">2,000,000원</td><td class="num">4,480,645원</td><td class="num">45%</td><td>주거급여 대상</td></tr>
+  <tr><td><b>③</b></td><td>1인</td><td class="num">900,000원</td><td class="num">2,736,042원</td><td class="num">33%</td><td>의료급여 대상</td></tr>
+  </tbody></table></div>
+  <p><b>① 4인·월 3,000,000원</b> — 중위소득의 43%로 생계(32%, 2,217,563원)·의료(40%, 2,771,954원) 기준을 넘고 주거(48%, 3,326,344원) 이하라 주거급여 대상입니다.</p>
+  <p><b>② 2인·월 2,000,000원</b> — 중위소득의 45%로 주거급여 기준 2,150,709원 이하입니다. 생계급여 기준 1,433,806원을 넘어 생계급여는 받지 못합니다.</p>
+  <p><b>③ 1인·월 900,000원</b> — 중위소득의 33%로 생계 기준 875,533원을 넘었지만 의료급여 기준 1,094,416원 이하라 의료급여 대상입니다. 소득이 700,000원이면 생계급여 대상으로, 최대 175,533원을 받습니다.</p>
+  <p><b>④ 4인·월 2,000,000원(생계급여)</b> — 생계 기준 2,217,563원에서 소득 2,000,000원을 뺀 217,563원이 최대 생계급여액입니다.</p>
+</section>
+<section class="sec">
+  <h2>현장 예외·주의사항</h2>
+  <ul>
+    <li><b>판정은 소득인정액 기준</b> — 이 계산기는 월 소득만으로 간단히 판별합니다. 실제 수급 판정은 재산을 소득으로 환산한 소득인정액으로 하므로, 월 소득이 기준 이하라도 재산이 많으면 탈락할 수 있습니다.</li>
+    <li><b>부양의무자 기준</b> — 2021년 10월부터 생계·의료급여의 부양의무자 기준이 폐지되어 소득인정액 중심으로 판정합니다.</li>
+    <li><b>생계급여 최대액은 원 단위 내림</b> — 4인 2,217,563원, 1인 875,533원처럼 기준액의 32%를 원 단위로 내린 금액이 최대액입니다.</li>
+    <li><b>7인 초과 가구</b> — 7인 기준액 10,152,665원에 1인당 1,023,464원을 더합니다. 8인 가구면 11,176,129원입니다.</li>
+    <li><b>80여 개 사업의 기준</b> — 긴급복지 75%, 에너지바우처, 청년월세, 국가장학금 등도 기준 중위소득의 비율로 기준을 정합니다.</li>
+    <li><b>2027년 6.7% 인상</b> — 보건복지부고시 제2026-157호(2026.7.29, 2027.1.1 시행)로 4인 6,929,885원입니다. 2015년 제도 개편 이후 가장 큰 인상입니다.</li>
+  </ul>
+</section>
+<section class="sec">
   <h2>자주 묻는 질문</h2>
-  <details class="faq"><summary>월 소득이 기준액을 넘으면 아무 지원도 못 받나요?</summary><div class="a"><p>아니요. 기준 중위소득은 80여 개 사업에서 각기 다른 비율로 쓰입니다. 예를 들어 긴급복지는 75% 이하, 에너지바우처는 기초수급자 중 세대원 특성 기준을 함께 봅니다. 해당 사업별 기준을 확인하세요.</p></div></details><details class="faq"><summary>소득인정액과 월 소득은 무엇이 다른가요?</summary><div class="a"><p>소득인정액은 월 소득에 재산을 소득으로 환산한 금액을 더한 값입니다. 기초생활보장 수급 판정은 소득인정액 기준이므로, 월 소득이 기준 이하라도 재산이 많으면 탈락할 수 있습니다.</p></div></details><details class="faq"><summary>7인 초과 가구는 어떻게 계산하나요?</summary><div class="a"><p>2027년에는 7인 기준액 10,152,665원에 1인당 1,023,464원을 더합니다. 8인 가구라면 11,176,129원이 기준 중위소득입니다.</p></div></details>
+  <details class="faq"><summary>월 소득이 기준액을 넘으면 아무 지원도 못 받나요?</summary><div class="a"><p>아니요. 기준 중위소득은 80여 개 사업에서 각기 다른 비율로 쓰입니다. 예를 들어 긴급복지는 75% 이하, 에너지바우처는 기초수급자 중 세대원 특성 기준을 함께 봅니다. 해당 사업별 기준을 확인하세요.</p></div></details><details class="faq"><summary>소득인정액과 월 소득은 무엇이 다른가요?</summary><div class="a"><p>소득인정액은 월 소득에 재산을 소득으로 환산한 금액을 더한 값입니다. 기초생활보장 수급 판정은 소득인정액 기준이므로, 월 소득이 기준 이하라도 재산이 많으면 탈락할 수 있습니다.</p></div></details><details class="faq"><summary>7인 초과 가구는 어떻게 계산하나요?</summary><div class="a"><p>2027년에는 7인 기준액 10,152,665원에 1인당 1,023,464원을 더합니다. 8인 가구라면 11,176,129원이 기준 중위소득입니다.</p></div></details><details class="faq"><summary>4인 가구 월 소득 200만 원이면 얼마 받나요?</summary><div class="a"><p>생계급여 기준 2,217,563원에서 소득 2,000,000원을 뺀 217,563원이 최대 생계급여액입니다. 실제 지급액은 소득인정액으로 다시 계산합니다.</p></div></details><details class="faq"><summary>4인 가구 월 소득 300만 원이면 어떤 급여를 받나요?</summary><div class="a"><p>중위소득의 43%로 주거급여(48% 이하) 대상입니다. 의료급여(40%)·생계급여(32%) 기준은 넘습니다.</p></div></details><details class="faq"><summary>2인 가구 기준은 얼마인가요?</summary><div class="a"><p>2027년 2인 기준 중위소득은 4,480,645원이고, 생계 1,433,806원·의료 1,792,258원·주거 2,150,709원·교육 2,240,322원입니다.</p></div></details>
 </section>
 
 
 <div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="energy-voucher.html">에너지바우처<span>가구원수별 지원금·긴급복지 기준</span></a><a href="basic-pension.html">기초연금<span>소득인정액으로 월 수령액 모의계산</span></a><a href="welfare-changes.html">2027 복지 변화<span>달라지는 복지·건강보험 총정리</span></a><a href="senior-jobs.html">노인일자리<span>유형별 활동비와 신청 자격</span></a></div></div>
-<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>보건복지부고시 제2026-157호 「기준 중위소득, 생계급여·의료급여의 수급자 선정기준 및 최저보장수준」(2026.7.29, 2027.1.1 시행)</li><li>보건복지부, 제80차 중앙생활보장위원회 결과 보도자료(2026.7.28) — 2027년 기준 중위소득 6.70% 인상</li><li>보건복지부 기준 중위소득 안내(2027년 표)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>보건복지부고시 제2026-157호 「기준 중위소득, 생계급여·의료급여의 수급자 선정기준 및 최저보장수준」(2026.7.29, 2027.1.1 시행)</li><li>보건복지부, 제80차 중앙생활보장위원회 결과 보도자료(2026.7.28) — 2027년 기준 중위소득 6.70% 인상</li><li>보건복지부 기준 중위소득 안내(2027년 표)</li><li>국민기초생활 보장법 제2조·제6조 — 기준 중위소득과 급여별 선정기준</li></ul><p>모든 수치는 2026년 12월 18일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
 </main>
 <footer class="site-foot">
   <div class="inner">

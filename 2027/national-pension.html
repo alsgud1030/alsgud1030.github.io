@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>2027 국민연금 예상 수령액 계산기 | 조기·연기수령 비교</title>
+<title>2027 국민연금 예상 수령액 계산기 | 60세·65세·70세 얼마나 차이?</title>
 <meta name="description" content="2027년 국민연금 보험료율 10%, 소득대체율 43%, 2026년 A값 3,193,511원으로 예상 수령액을 계산하고 60·62·65·68·70세 수령액을 비교합니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://alsgud1030.github.io/2027/national-pension.html">
@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="2027 요양·생활 계산기">
-<meta property="og:title" content="2027 국민연금 예상 수령액 계산기 | 조기·연기수령 비교">
+<meta property="og:title" content="2027 국민연금 예상 수령액 계산기 | 60세·65세·70세 얼마나 차이?">
 <meta property="og:description" content="2027년 국민연금 보험료율 10%, 소득대체율 43%, 2026년 A값 3,193,511원으로 예상 수령액을 계산하고 60·62·65·68·70세 수령액을 비교합니다.">
 <meta property="og:url" content="https://alsgud1030.github.io/2027/national-pension.html">
 <meta property="og:locale" content="ko_KR">
@@ -119,13 +119,36 @@
 </section>
 
 <section class="sec">
+  <h2>실제 계산 사례</h2>
+  <div class="tw"><table><caption>2027년 국민연금 예상 수령액 예시 (2026년 A값 3,193,511원, 소득대체율 43% 적용)</caption>
+  <thead><tr><th>사례</th><th>평균소득(B값)</th><th>가입기간</th><th>65세 정상</th><th>60세 조기(-30%)</th><th>70세 연기(+36%)</th></tr></thead>
+  <tbody>
+  <tr class="hi"><td><b>① 20년 가입</b></td><td class="num">300만 원</td><td class="num">20년</td><td class="num">665,802원</td><td class="num">466,062원</td><td class="num">905,491원</td></tr>
+  <tr><td><b>② 25년 가입</b></td><td class="num">300만 원</td><td class="num">25년</td><td class="num">832,253원</td><td class="num">582,577원</td><td class="num">1,131,864원</td></tr>
+  </tbody></table></div>
+  <p><b>① 평균소득 300만 원, 20년 가입</b> — 기본연금액은 1.29 × (3,193,511 + 3,000,000) = 월 665,802원입니다. 65세에 받으면 그대로, 60세 조기수령이면 70%(466,062원), 70세 연기수령이면 136%(905,491원)입니다. 연간으로는 65세 7,989,629원, 60세 5,592,740원, 70세 10,865,896원입니다.</p>
+  <p><b>② 같은 소득으로 25년 가입</b> — 20년 초과 1년마다 5%씩 가산(5년 → 25%)되어 기본연금액이 월 832,253원으로 오릅니다. 25년 가입도 지급률은 100%로 같고, 초과 가산은 기본연금액에 반영됩니다.</p>
+  <p><b>③ 10년 미만 가입</b> — 가입기간이 120개월에 못 미치면 노령연금 대신 반환일시금을 받습니다. 계산기에 9년을 넣으면 '반환일시금 대상' 안내가 나옵니다.</p>
+</section>
+<section class="sec">
+  <h2>현장 예외·주의사항</h2>
+  <ul>
+    <li><b>A값은 수급권 발생 시점 값</b> — 2027년 A값은 아직 고시되지 않아 2026년 확정값 3,193,511원으로 계산했습니다. 2027년에 수령을 시작하면 2027년 A값이 적용됩니다.</li>
+    <li><b>2005년 이전 가입기간이 있으면 금액이 달라집니다</b> — 2025년 이전 가입기간에는 당시 비례상수(2.4·1.8·1.5 등)가 적용되어 이 계산보다 실제 금액이 클 수 있습니다. 국민연금공단 '내 연금 알아보기'에서 확인하세요.</li>
+    <li><b>조기·연기수령은 되돌릴 수 없음</b> — 연기연금은 65세부터 70세까지 1년 단위로 신청하고, 감액·가산된 금액이 평생 유지됩니다.</li>
+    <li><b>기준소득월액 상·하한</b> — 2026년 7월~2027년 6월 적용 기준소득월액은 41만~659만 원입니다. 이 범위를 넘는 소득은 연금액에 반영되지 않습니다.</li>
+    <li><b>부양가족연금액은 별도</b> — 배우자 연 306,630원 등 부양가족연금액은 이 계산에 포함되지 않았습니다.</li>
+    <li><b>2027년 보험료율 10%</b> — 2026년 9.5%에서 0.5%p 올라 근로자 부담은 5%이고, 2033년까지 매년 0.5%p씩 13%까지 오릅니다.</li>
+  </ul>
+</section>
+<section class="sec">
   <h2>자주 묻는 질문</h2>
-  <details class="faq"><summary>조기수령과 연기수령 중 무엇이 유리한가요?</summary><div class="a"><p>수령액만 보면 연기수령이 유리하지만, 건강 상태와 다른 소득·자산, 75세 전후 손익분기점을 함께 봐야 합니다. 5년 연기 시 70세에 받기 시작해 78세 무렵 정상 수령 총액을 넘어섭니다.</p></div></details><details class="faq"><summary>국민연금을 못 받을 수도 있나요?</summary><div class="a"><p>가입기간이 10년 미만이면 노령연금 대신 반환일시금을 받습니다. 다만 2027년부터는 추후납부·임의가입 등으로 10년을 채우는 방법이 있으니 공단(1355)에 상담하세요.</p></div></details><details class="faq"><summary>A값이 오르면 수령액도 오르나요?</summary><div class="a"><p>네. A값은 전체 가입자 평균소득으로, 오르면 기본연금액도 함께 오릅니다. 다만 A값은 수급권 발생 시점의 값이 적용되므로, 2027년에 받기 시작하면 2027년 A값이 쓰입니다.</p></div></details>
+  <details class="faq"><summary>조기수령과 연기수령 중 무엇이 유리한가요?</summary><div class="a"><p>수령액만 보면 연기수령이 유리하지만, 건강 상태와 다른 소득·자산, 75세 전후 손익분기점을 함께 봐야 합니다. 5년 연기 시 70세에 받기 시작해 78세 무렵 정상 수령 총액을 넘어섭니다.</p></div></details><details class="faq"><summary>국민연금을 못 받을 수도 있나요?</summary><div class="a"><p>가입기간이 10년 미만이면 노령연금 대신 반환일시금을 받습니다. 다만 2027년부터는 추후납부·임의가입 등으로 10년을 채우는 방법이 있으니 공단(1355)에 상담하세요.</p></div></details><details class="faq"><summary>A값이 오르면 수령액도 오르나요?</summary><div class="a"><p>네. A값은 전체 가입자 평균소득으로, 오르면 기본연금액도 함께 오릅니다. 다만 A값은 수급권 발생 시점의 값이 적용되므로, 2027년에 받기 시작하면 2027년 A값이 쓰입니다.</p></div></details><details class="faq"><summary>25년 가입하면 65세에 얼마 받나요?</summary><div class="a"><p>평균소득 300만 원 기준 월 832,253원입니다. 20년 가입(665,802원)보다 166,451원 많습니다.</p></div></details><details class="faq"><summary>5년 연기수령은 언제부터 이득인가요?</summary><div class="a"><p>수령액이 36% 늘어 70세부터 받습니다. 65세 정상 수령액과 비교해 78세 무렵 누적액이 역전됩니다. 건강과 다른 소득을 함께 보세요.</p></div></details><details class="faq"><summary>2027년 A값이 확정되면 계산이 달라지나요?</summary><div class="a"><p>네. 2027년 A값이 오르면 기본연금액도 함께 오릅니다. 2027년 1월 이후 고시된 A값을 공단 안내에서 확인하세요.</p></div></details>
 </section>
 
 
 <div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="basic-pension.html">기초연금<span>소득인정액으로 월 수령액 모의계산</span></a><a href="median-income.html">기준 중위소득<span>수급 가능 급여 판별과 급여액</span></a><a href="caregiver-pay.html">요양보호사 급여<span>시급·월급·주휴·가산 계산</span></a><a href="senior-jobs.html">노인일자리<span>유형별 활동비와 신청 자격</span></a></div></div>
-<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>국민연금법 제51조·제61조·제62조 — 기본연금액 산식, 조기·연기 수령</li><li>국민연금공단 연금급여 안내 — 2026년 A값 3,193,511원, 부양가족연금액</li><li>국민연금법 부칙(법률 제20903호) — 2027년 보험료율 10%</li><li>보건복지부 연금개혁 보도자료 — 2026년부터 소득대체율 43%(비례상수 1.29)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>국민연금법 제51조·제61조·제62조 — 기본연금액 산식, 조기·연기 수령</li><li>국민연금공단 연금급여 안내 — 2026년 A값 3,193,511원, 부양가족연금액</li><li>국민연금법 부칙(법률 제20903호) — 2027년 보험료율 10%</li><li>보건복지부 연금개혁 보도자료 — 2026년부터 소득대체율 43%(비례상수 1.29)</li><li>국민연금공단 — 기준소득월액 상·하한(2026.7~2027.6, 41만~659만 원)</li></ul><p>모든 수치는 2026년 12월 18일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
 </main>
 <footer class="site-foot">
   <div class="inner">

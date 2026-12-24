@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>2027 육아휴직 급여 계산기 | 첫 3개월 250만·6+6·부모급여·아동기본수당</title>
-<meta name="description" content="2027년 육아휴직 급여(첫 3개월 250만·4~6개월 200만·7개월 이후 160만 원)와 6+6 부모육아휴직제, 부모급여·아동기본수당·아이맞이지원금을 계산합니다.">
+<title>2027 육아휴직 급여 계산기 | 월급 300만 12개월 2,310만·6+6이면 2,660만 원</title>
+<meta name="description" content="월 통상임금 300만 원으로 12개월 육아휴직하면 2,310만 원(첫 3개월 750만·7개월 이후 960만), 6+6 부모육아휴직제를 쓰면 2,660만 원입니다. 2027년 7월 이후 출생아 아동기본수당·아이맞이지원금도 계산.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://alsgud1030.github.io/2027/parental-leave.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="2027 요양·생활 계산기">
-<meta property="og:title" content="2027 육아휴직 급여 계산기 | 첫 3개월 250만·6+6·부모급여·아동기본수당">
-<meta property="og:description" content="2027년 육아휴직 급여(첫 3개월 250만·4~6개월 200만·7개월 이후 160만 원)와 6+6 부모육아휴직제, 부모급여·아동기본수당·아이맞이지원금을 계산합니다.">
+<meta property="og:title" content="2027 육아휴직 급여 계산기 | 월급 300만 12개월 2,310만·6+6이면 2,660만 원">
+<meta property="og:description" content="월 통상임금 300만 원으로 12개월 육아휴직하면 2,310만 원(첫 3개월 750만·7개월 이후 960만), 6+6 부모육아휴직제를 쓰면 2,660만 원입니다. 2027년 7월 이후 출생아 아동기본수당·아이맞이지원금도 계산.">
 <meta property="og:url" content="https://alsgud1030.github.io/2027/parental-leave.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -26,6 +26,9 @@
 {"@type":"ListItem","position":2,"name":"육아휴직·부모급여","item":"https://alsgud1030.github.io/2027/parental-leave.html"}]}
 </script>
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2027 육아휴직 급여 계산기 | 월급 300만 12개월 2,310만·6+6이면 2,660만 원","description":"월 통상임금 300만 원으로 12개월 육아휴직하면 2,310만 원(첫 3개월 750만·7개월 이후 960만), 6+6 부모육아휴직제를 쓰면 2,660만 원입니다. 2027년 7월 이후 출생아 아동기본수당·아이맞이지원금도 계산.","datePublished":"2026-12-08","dateModified":"2026-12-24","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"2027 요양·생활 계산기"},"mainEntityOfPage":"https://alsgud1030.github.io/2027/parental-leave.html"}
+</script>
 </head>
 <body>
 <header class="site-head">
@@ -95,7 +98,7 @@
   <div class="res-top">
     <div class="k" id="leaveLabel">육아휴직 급여 총액</div>
     <div class="big"><span id="leave">–</span><small>원</small></div>
-    
+    <div class="sub" id="sub">–</div>
   </div>
   <div class="res-body"><div class="rrow"><span class="l">첫 1~3개월 합계</span><span class="v" id="first">–</span></div><div class="rrow"><span class="l">7개월 이후 합계</span><span class="v" id="last">–</span></div><div class="rrow"><span class="l">월 평균</span><span class="v" id="avg">–</span></div><div class="rrow"><span class="l">양육지원 월액</span><span class="v" id="child">–</span></div><div class="rrow"><span class="l">아이맞이지원금</span><span class="v" id="gift">–</span></div><div class="rrow strong"><span class="l">출생 후 1년 지원 합계</span><span class="v" id="year1">–</span></div></div>
   <div class="res-note"><span id="childLabel">–</span></div>
@@ -125,15 +128,61 @@
     </ul>
   </div>
 </section>
+<section class="sec">
+  <h2>실제 계산 사례</h2>
+  <div class="tw"><table><caption>2027년 육아휴직 급여 상한·하한(고용보험법 시행령 제95조) 기준입니다. 첫 3개월 250만·4~6개월 200만·7개월 이후 160만 원 상한, 월 70만 원 하한.</caption>
+  <thead><tr><th>사례</th><th>월 통상임금</th><th class="num">기간</th><th>방식</th><th class="num">총 급여</th><th class="num">월 평균</th></tr></thead>
+  <tbody>
+  <tr class="hi"><td><b>① 300만·12개월</b></td><td>3,000,000원</td><td class="num">12개월</td><td>혼자</td><td class="num"><b>23,100,000원</b></td><td class="num">1,925,000원</td></tr>
+  <tr><td><b>② 300만·12개월</b></td><td>3,000,000원</td><td class="num">12개월</td><td>6+6 부모</td><td class="num">26,600,000원</td><td class="num">2,216,667원</td></tr>
+  <tr><td><b>③ 500만·6개월</b></td><td>5,000,000원</td><td class="num">6개월</td><td>6+6 부모</td><td class="num">20,000,000원</td><td class="num">3,333,333원</td></tr>
+  <tr><td><b>④ 200만·12개월</b></td><td>2,000,000원</td><td class="num">12개월</td><td>혼자</td><td class="num">21,600,000원</td><td class="num">1,800,000원</td></tr>
+  <tr><td><b>⑤ 50만·12개월</b></td><td>500,000원</td><td class="num">12개월</td><td>혼자</td><td class="num">8,400,000원</td><td class="num">700,000원</td></tr>
+  <tr><td><b>⑥ 500만·18개월</b></td><td>5,000,000원</td><td class="num">18개월</td><td>6+6 부모</td><td class="num">39,200,000원</td><td class="num">2,177,778원</td></tr>
+  </tbody></table></div>
+  <p><b>①</b> 월급 300만 원이면 첫 3개월은 상한 250만 원씩 7,500,000원, 4~6개월은 상한 200만 원씩 6,000,000원, 7~12개월은 통상임금 80%(240만 원)가 상한 160만 원에 막혀 9,600,000원입니다. 합계 23,100,000원입니다.</p>
+  <p><b>②</b> 같은 조건에서 6+6 부모육아휴직제를 쓰면 상한이 250만·250만·300만·350만·400만·450만 원으로 올라가 첫 3개월이 8,000,000원으로 늘고 합계는 26,600,000원이 됩니다.</p>
+  <p><b>③</b> 월급 500만 원이 6개월만 쓰면 6+6 상한이 250만·250만·300만·350만·400만·450만 원으로 순서대로 적용돼 합계 20,000,000원입니다.</p>
+  <p><b>⑤</b> 월급이 50만 원처럼 낮으면 상한이 아니라 하한 70만 원이 적용돼 12개월 동안 매달 700,000원, 합계 8,400,000원을 받습니다.</p>
+  <p><b>⑥</b> 부모가 각각 3개월 이상 쓰는 경우 등으로 최대 18개월까지 쓰면 7개월 이후 12개월은 상한 160만 원씩 19,200,000원이 더해져 39,200,000원입니다.</p>
+  <p>휴직 후 복직하면 급여·4대보험은 <a href="salary-net.html">연봉 실수령액 계산기</a>, 복직 첫 달 4대보험 정산은 <a href="../guides/leave-of-absence-insurance.html">휴직·복직 4대보험</a>에서 확인하세요.</p>
+</section>
+<section class="sec">
+  <h2>양육지원 실제 계산 사례</h2>
+  <div class="tw"><table><caption>출생 시기와 출생 순위에 따른 출생 후 1년 지원(계산기 출력값)입니다.</caption>
+  <thead><tr><th>사례</th><th>출생 시기</th><th class="num">월 양육지원</th><th class="num">출산 지원</th><th class="num">1년 합계</th></tr></thead>
+  <tbody>
+  <tr><td><b>⑦ 0세(2027.6.30 이전 출생)</b></td><td>부모급여</td><td class="num">1,000,000원</td><td class="num">0원</td><td class="num">12,000,000원</td></tr>
+  <tr><td><b>⑧ 1세(2027.6.30 이전 출생)</b></td><td>부모급여</td><td class="num">500,000원</td><td class="num">0원</td><td class="num">6,000,000원</td></tr>
+  <tr class="hi"><td><b>⑨ 2027.7.1 이후 출생·첫째</b></td><td>아동기본수당</td><td class="num">500,000원</td><td class="num">10,000,000원</td><td class="num">16,000,000원</td></tr>
+  <tr><td><b>⑩ 이후 출생·둘째</b></td><td>아동기본수당</td><td class="num">500,000원</td><td class="num">12,000,000원</td><td class="num">18,000,000원</td></tr>
+  <tr><td><b>⑪ 이후 출생·셋째 이상</b></td><td>아동기본수당</td><td class="num">500,000원</td><td class="num">15,000,000원</td><td class="num">21,000,000원</td></tr>
+  </tbody></table></div>
+  <p><b>⑦·⑧</b> 2027년 6월 30일 이전 출생아는 지금처럼 부모급여(0세 월 100만 원·1세 월 50만 원)와 첫만남이용권이 적용됩니다.</p>
+  <p><b>⑨~⑪</b> 2027년 7월 1일 이후 출생아(2027년 1월 1일 이후 출생아까지 소급)는 아동기본수당 월 20만 원에 0~1세 가정양육 가산 30만 원이 더해져 월 50만 원이고, 아이맞이지원금이 첫째 1,000만·둘째 1,200만·셋째 1,500만 원 지급됩니다. 첫째 기준 출생 후 1년 지원은 16,000,000원입니다.</p>
+</section>
+<section class="sec">
+  <h2>현장 예외·주의사항</h2>
+  <ul>
+    <li><b>피보험 단위기간 180일 이상</b>이어야 합니다. 육아휴직 시작일 이전 고용보험 피보험 단위기간을 통산 180일 이상 쌓아야 급여가 나옵니다.</li>
+    <li><b>30일 이상 휴직</b>을 부여받아야 하고, 사업주는 거부할 수 없습니다(남녀고용평등과 일·가정 양립 지원에 관한 법률 제19조).</li>
+    <li><b>사후지급금은 없습니다.</b> 2025년 1월 1일부터 사후지급금 제도가 폐지돼 휴직 중 전액을 받습니다.</li>
+    <li><b>6+6은 자녀 생후 18개월 안에 부모가 모두 쓸 때</b> 적용됩니다. 부모 중 먼저 쓴 사람의 6개월 상한이 250→450만 원으로 오르는 구조이고, 두 사람이 같은 달에 휴직하면 가구 전체로는 두 배를 받습니다.</li>
+    <li><b>18개월까지 쓸 수 있는 경우</b>는 부모가 각각 3개월 이상 육아휴직을 사용하거나 한부모·중증 장애아동 부모인 경우입니다. 그 외에는 자녀 1명당 1년입니다.</li>
+    <li><b>휴직 중 다른 일로 소득이 생기면</b> 그 기간의 급여는 지급되지 않습니다. 육아휴직 기간은 근속기간에 포함됩니다.</li>
+    <li><b>2027년 급여 상한은 그대로</b>입니다. 2026년 12월 1일 기준으로 2027년 1월부터 상한을 올리는 확정된 법령 개정은 없어 250만·200만·160만 원이 유지됩니다.</li>
+    <li><b>고용보험 밖 부모</b> — 2027년 예산안에는 1인 자영업자·프리랜서 부모에게 월 50만 원씩 3개월을 주는 육아수당이 담겼습니다. 세부 시행 방식은 고용노동부 안내를 확인하세요.</li>
+  </ul>
+</section>
 
 <section class="sec">
   <h2>자주 묻는 질문</h2>
-  <details class="faq"><summary>2027년에 육아휴직 급여 상한이 오르나요?</summary><div class="a"><p>2026년 12월 1일 기준으로 2027년 1월부터 상한을 올리는 확정된 법령 개정은 없습니다. 250만·200만·160만 원이 그대로 적용됩니다.</p></div></details><details class="faq"><summary>부모가 둘 다 육아휴직을 쓰면 얼마인가요?</summary><div class="a"><p>6+6 부모육아휴직제를 쓰면 첫 6개월 상한이 부모 각각 250만→450만 원까지 올라갑니다. 두 사람이 같은 달에 휴직 중이면 가구 전체로는 두 배를 받습니다.</p></div></details><details class="faq"><summary>아이맞이지원금은 언제 받나요?</summary><div class="a"><p>출생 후 1년 동안 분기별로 4차례 현금으로 지급됩니다. 사용처·사용기한 제한이 없습니다. 우대지역은 지방우대지수로 정해지며 구체적 지역 목록은 확정 후 발표됩니다.</p></div></details>
+  <details class="faq"><summary>2027년에 육아휴직 급여 상한이 오르나요?</summary><div class="a"><p>2026년 12월 1일 기준으로 2027년 1월부터 상한을 올리는 확정된 법령 개정은 없습니다. 250만·200만·160만 원이 그대로 적용됩니다.</p></div></details><details class="faq"><summary>부모가 둘 다 육아휴직을 쓰면 얼마인가요?</summary><div class="a"><p>6+6 부모육아휴직제를 쓰면 첫 6개월 상한이 부모 각각 250만→450만 원까지 올라갑니다. 두 사람이 같은 달에 휴직 중이면 가구 전체로는 두 배를 받습니다.</p></div></details><details class="faq"><summary>아이맞이지원금은 언제 받나요?</summary><div class="a"><p>출생 후 1년 동안 분기별로 4차례 현금으로 지급됩니다. 사용처·사용기한 제한이 없습니다. 우대지역은 지방우대지수로 정해지며 구체적 지역 목록은 확정 후 발표됩니다.</p></div></details><details class="faq"><summary>육아휴직 급여는 매달 얼마씩 받나요?</summary><div class="a"><p>첫 3개월은 통상임금의 100%(월 상한 250만 원), 4~6개월은 100%(상한 200만 원), 7개월 이후는 통상임금의 80%(상한 160만 원)이고 하한은 월 70만 원입니다. 월급 300만 원으로 12개월 쓰면 7,500,000원+6,000,000원+9,600,000원=23,100,000원입니다.</p></div></details><details class="faq"><summary>6+6 부모육아휴직제를 쓰면 얼마나 더 받나요?</summary><div class="a"><p>자녀 생후 18개월 안에 부모가 함께 쓰면 첫 6개월 상한이 250만·250만·300만·350만·400만·450만 원으로 올라갑니다. 월급 300만 원·12개월 기준으로 혼자 쓸 때 23,100,000원에서 26,600,000원으로 3,500,000원 늘어납니다.</p></div></details><details class="faq"><summary>2027년 7월부터 바뀌는 양육지원은 무엇인가요?</summary><div class="a"><p>부모급여와 아동수당이 아동기본수당·아이맞이지원금으로 개편됩니다. 2027년 7월 1일 이후 출생아는 아동기본수당 월 20만 원(0~1세 가정양육 가산 30만 원)과 아이맞이지원금(첫째 1,000만·둘째 1,200만·셋째 1,500만 원)을 받고, 2027년 1월 1일 이후 출생아까지 소급됩니다.</p></div></details><details class="faq"><summary>자영업자·프리랜서도 육아휴직 급여를 받을 수 있나요?</summary><div class="a"><p>고용보험에 가입하지 않은 1인 자영업자·프리랜서 부모에게는 2027년 예산안에 월 50만 원씩 3개월을 지급하는 육아수당이 담겼습니다. 시행 시기와 신청 방법은 확정 후 고용노동부 안내를 확인해야 합니다.</p></div></details>
 </section>
 
 
 <div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="year-end-tax.html">연말정산<span>2027년 귀속 환급액 미리보기</span></a><a href="welfare-changes.html">2027 복지 변화<span>달라지는 복지·건강보험 총정리</span></a><a href="median-income.html">기준 중위소득<span>수급 가능 급여 판별과 급여액</span></a></div></div>
-<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>고용보험법 시행령 제95조 — 육아휴직 급여 상한·하한</li><li>고용노동부, 2027년 예산안(2026.9.1) — 육아휴직 지원금·고용보험 미적용자 육아수당</li><li>보건복지부, 2027년 예산 확정 보도자료(2026.12.3) — 아동기본수당·아이맞이지원금</li><li>인구전략위원회, 2027년 7월 이후 양육지원 개편 Q&A(2026.9.23)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>고용보험법 제70조(육아휴직 급여)·같은 법 시행령 제95조(상한·하한·6+6 부모육아휴직제)</li><li>남녀고용평등과 일·가정 양립 지원에 관한 법률 제19조(육아휴직)·제19조의2 — 30일 이상 부여 의무</li><li>고용노동부, 2027년 예산안(2026.9.1) — 육아휴직 지원금·고용보험 미적용자 육아수당</li><li>보건복지부, 2027년 예산 확정 보도자료(2026.12.3) — 아동기본수당·아이맞이지원금</li><li>인구전략위원회, 2027년 7월 이후 양육지원 개편 Q&A(2026.9.23)</li></ul><p>모든 수치는 2026년 12월 24일 확인 기준입니다. 2027년 예산안·시행령 개정이 확정되면 이 페이지의 금액도 갱신합니다.</p></div></div>
 </main>
 <footer class="site-foot">
   <div class="inner">

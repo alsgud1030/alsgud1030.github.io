@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>2027 주택청약 가점 계산기 | 84점 만점·신생아 특별공급 자격 체크</title>
-<meta name="description" content="무주택기간 32점·부양가족수 35점·통장 가입기간 17점으로 청약 가점 84점을 계산하고, 신혼부부·신생아·생애최초 특별공급 자격을 확인합니다.">
+<title>2027 청약 가점 계산기 | 84점 만점·무주택 5년·통장 5년이면 34점</title>
+<meta name="description" content="무주택기간 5년(12점)·부양가족 2명(15점)·통장 5년(7점)이면 청약 가점은 34점입니다. 무주택·부양가족·가입기간별 배점으로 내 점수를 계산하고 신생아(민영 10%)·신혼부부·생애최초·다자녀 특별공급 자격을 함께 체크합니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://alsgud1030.github.io/2027/housing-subscription.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="2027 요양·생활 계산기">
-<meta property="og:title" content="2027 주택청약 가점 계산기 | 84점 만점·신생아 특별공급 자격 체크">
-<meta property="og:description" content="무주택기간 32점·부양가족수 35점·통장 가입기간 17점으로 청약 가점 84점을 계산하고, 신혼부부·신생아·생애최초 특별공급 자격을 확인합니다.">
+<meta property="og:title" content="2027 청약 가점 계산기 | 84점 만점·무주택 5년·통장 5년이면 34점">
+<meta property="og:description" content="무주택기간 5년(12점)·부양가족 2명(15점)·통장 5년(7점)이면 청약 가점은 34점입니다. 무주택·부양가족·가입기간별 배점으로 내 점수를 계산하고 신생아(민영 10%)·신혼부부·생애최초·다자녀 특별공급 자격을 함께 체크합니다.">
 <meta property="og:url" content="https://alsgud1030.github.io/2027/housing-subscription.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -26,6 +26,9 @@
 {"@type":"ListItem","position":2,"name":"청약 가점","item":"https://alsgud1030.github.io/2027/housing-subscription.html"}]}
 </script>
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2027 청약 가점 계산기 | 84점 만점·무주택 5년·통장 5년이면 34점","description":"무주택기간 5년(12점)·부양가족 2명(15점)·통장 5년(7점)이면 청약 가점은 34점입니다. 무주택·부양가족·가입기간별 배점으로 내 점수를 계산하고 신생아(민영 10%)·신혼부부·생애최초·다자녀 특별공급 자격을 함께 체크합니다.","datePublished":"2026-12-08","dateModified":"2026-12-24","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"2027 요양·생활 계산기"},"mainEntityOfPage":"https://alsgud1030.github.io/2027/housing-subscription.html"}
+</script>
 </head>
 <body>
 <header class="site-head">
@@ -94,7 +97,7 @@
   <div class="res-top">
     <div class="k" id="totalLabel">청약 가점</div>
     <div class="big"><span id="total">–</span><small></small></div>
-    
+    <div class="sub" id="sub">–</div>
   </div>
   <div class="res-body"><div class="rrow"><span class="l">무주택기간(32점)</span><span class="v" id="pOwn">–</span></div><div class="rrow"><span class="l">부양가족수(35점)</span><span class="v" id="pFam">–</span></div><div class="rrow"><span class="l">통장 가입기간(17점)</span><span class="v" id="pAcct">–</span></div><div class="rrow"><span class="l">위치</span><span class="v" id="grade">–</span></div><div class="rrow"><span class="l">가능한 특별공급</span><span class="v" id="sp">–</span></div></div>
   <div class="res-note">가점제는 투기과열지구 60㎡ 이하 40%, 60~85㎡ 70%, 85㎡ 초과 80% 비율로 적용됩니다. 나머지는 추첨입니다.</div>
@@ -119,15 +122,46 @@
     <p>2027년 11월 25일 이후 입주자모집공고분부터 직계존속·비속이 최근 3년 안에 90일을 넘게 해외에 머물렀으면 부양가족으로 보지 않습니다.</p>
   </div>
 </section>
+<section class="sec">
+  <h2>실제 계산 사례</h2>
+  <div class="tw"><table><caption>주택공급에 관한 규칙 별표1 배점표(무주택기간 32점·부양가족 35점·통장 가입기간 17점, 84점 만점) 기준입니다.</caption>
+  <thead><tr><th>사례</th><th class="num">무주택기간</th><th class="num">부양가족</th><th class="num">통장 가입</th><th class="num">합계</th></tr></thead>
+  <tbody>
+  <tr class="hi"><td><b>① 30대 맞벌이</b></td><td class="num">5년 → 12점</td><td class="num">2명 → 15점</td><td class="num">5년 → 7점</td><td class="num"><b>34점</b></td></tr>
+  <tr><td><b>② 10년차 무주택</b></td><td class="num">10년 → 22점</td><td class="num">3명 → 20점</td><td class="num">10년 → 12점</td><td class="num">54점</td></tr>
+  <tr><td><b>③ 만점</b></td><td class="num">15년 → 32점</td><td class="num">6명 이상 → 35점</td><td class="num">15년 → 17점</td><td class="num"><b>84점</b></td></tr>
+  <tr><td><b>④ 사회초년생</b></td><td class="num">2년 → 6점</td><td class="num">1명 → 10점</td><td class="num">2년 → 4점</td><td class="num">20점</td></tr>
+  <tr><td><b>⑤ 30세 미만 미혼</b></td><td class="num">0년 → 2점</td><td class="num">0명 → 5점</td><td class="num">0년 → 1점</td><td class="num">8점</td></tr>
+  </tbody></table></div>
+  <p><b>①</b> 무주택기간 5년은 12점, 부양가족 2명은 15점, 통장 가입 5년은 7점으로 합계 <b>34점</b>입니다. 통장 가입기간은 1년 단위로 1점씩 올라 15년 이상이면 17점 만점이고, 1년~2년은 3점입니다.</p>
+  <p><b>②</b> 무주택 10년(22점)+부양가족 3명(20점)+통장 10년(12점)이면 54점으로 중위권에 들어갑니다.</p>
+  <p><b>③</b> 무주택 15년(32점)+부양가족 6명 이상(35점)+통장 15년(17점)이면 84점 만점입니다. 무주택기간은 만 30세부터 기산하고 30세 이전에 혼인했다면 혼인신고일부터 셉니다.</p>
+  <p><b>④</b> 무주택 2년(6점)+부양가족 1명(10점)+통장 2년(4점)이면 20점입니다.</p>
+  <p><b>⑤</b> 30세 미만 미혼은 무주택기간이 0년으로 2점이고, 부양가족 0명 5점·통장 6개월 미만 1점을 합쳐 8점입니다.</p>
+  <p>청약통장을 얼마나 넣는 게 유리한지는 <a href="../guides/subscription-250k-roi.html">청약통장 월 25만 원 손익 계산</a>에서 확인할 수 있습니다.</p>
+</section>
+<section class="sec">
+  <h2>현장 예외·주의사항</h2>
+  <ul>
+    <li><b>부양가족은 '같이 거주'해야 합니다.</b> 2026년 11월 24일 시행된 주택공급에 관한 규칙 개정으로 등본에만 있고 따로 사는 세대원은 부양가족으로 인정되지 않습니다. 실거주 확인을 위해 건강보험자격득실확인서도 냅니다.</li>
+    <li><b>2027년 11월 25일 이후 공고분부터 해외체류 기준이 새로 적용</b>됩니다. 직계존속·비계속이 최근 3년 안에 90일을 초과해 지속 해외에 체류했으면 부양가족으로 보지 않습니다(30세 미만 자녀가 국내에 있으면 인정). 30세 이상 직계비속은 같은 세대에 3년 이상 등재해야 인정됩니다.</li>
+    <li><b>직계존속 부부 중 한 명이라도 주택을 소유</b>하면 직계존속과 그 배우자 모두 부양가족에서 빠집니다.</li>
+    <li><b>다자녀 특별공급은 자녀 2명 이상</b>입니다. 2024년 3월 기준이 3명에서 2명으로 완화돼 계산기도 2명부터 표시합니다.</li>
+    <li><b>신생아 특별공급</b>은 국민주택은 건설량의 15%, 민영주택은 85㎡ 이하 건설량의 10% 범위에서 추첨으로 공급합니다. 2세 미만 자녀(태아·입양 포함)가 있는 무주택세대구성원이면 혼인 여부와 관계없이 신청할 수 있고, 소득·재산 요건은 입주자모집공고문에서 확인하세요.</li>
+    <li><b>가점제 비율</b>은 물량 전체가 아닙니다. 투기과열지구 기준 60㎡ 이하 40%, 60~85㎡ 70%, 85㎡ 초과 80%로 가점제를 적용하고 나머지는 추첨입니다.</li>
+    <li><b>배우자 통장 합산</b>은 가입기간의 50%(최대 3점)까지 가능합니다. 이 계산기는 본인 통장만 반영하므로 배우자 통장이 길면 3점을 더해 보세요.</li>
+    <li><b>미성년 가입기간은 5년까지만</b> 인정됩니다. 18세에 가입해 25세가 됐어도 가입기간 점수는 5년(7점)까지만 쳐줍니다.</li>
+  </ul>
+</section>
 
 <section class="sec">
   <h2>자주 묻는 질문</h2>
-  <details class="faq"><summary>가점이 낮으면 청약이 불가능한가요?</summary><div class="a"><p>아니요. 가점제는 물량의 일부(40~80%)에만 적용되고 나머지는 추첨입니다. 비규제지역 85㎡ 초과는 전량 추첨이므로 가점이 낮아도 기회가 있습니다.</p></div></details><details class="faq"><summary>신생아 특별공급은 혼인신고를 안 해도 되나요?</summary><div class="a"><p>네. 2세 미만 자녀가 있는 무주택 가구면 혼인 여부와 무관하게 신청할 수 있습니다. 다만 세부 요건(사실혼·동거 인정 기준)은 입주자모집공고에서 확인해야 합니다.</p></div></details><details class="faq"><summary>통장 가입기간은 어떻게 쌓이나요?</summary><div class="a"><p>청약통장 가입일부터 1년 단위로 1점씩 오르고, 15년 이상이면 17점 만점입니다. 미성년 가입기간은 5년까지만 인정됩니다.</p></div></details>
+  <details class="faq"><summary>가점이 낮으면 청약이 불가능한가요?</summary><div class="a"><p>아니요. 가점제는 물량의 일부(40~80%)에만 적용되고 나머지는 추첨입니다. 비규제지역 85㎡ 초과는 전량 추첨이므로 가점이 낮아도 기회가 있습니다.</p></div></details><details class="faq"><summary>신생아 특별공급은 혼인신고를 안 해도 되나요?</summary><div class="a"><p>네. 2세 미만 자녀가 있는 무주택 가구면 혼인 여부와 무관하게 신청할 수 있습니다. 다만 세부 요건(사실혼·동거 인정 기준)은 입주자모집공고에서 확인해야 합니다.</p></div></details><details class="faq"><summary>통장 가입기간은 어떻게 쌓이나요?</summary><div class="a"><p>청약통장 가입일부터 1년 단위로 1점씩 오르고, 15년 이상이면 17점 만점입니다. 미성년 가입기간은 5년까지만 인정됩니다.</p></div></details><details class="faq"><summary>청약 가점 34점이면 어느 정도인가요?</summary><div class="a"><p>84점 만점에서 40점대까지가 하위권, 45~59점이 중위권, 60점 이상이 상위권입니다. 수도권 인기 단지의 가점제 당첨선은 보통 60~70점대이므로 34점은 가점제보다는 추첨 물량이나 특별공급을 함께 노리는 편이 낫습니다.</p></div></details><details class="faq"><summary>통장 가입기간 점수는 어떻게 오르나요?</summary><div class="a"><p>6개월 미만 1점, 6개월~1년 2점, 1년~2년 3점, 2년~3년 4점으로 1년마다 1점씩 올라 15년 이상이면 17점 만점입니다. 계산기의 통장 가입기간 칸에 연수를 넣으면 이 배점표 그대로 점수가 나옵니다.</p></div></details><details class="faq"><summary>부양가족은 누구까지 인정되나요?</summary><div class="a"><p>신청자와 배우자를 제외한 같은 세대별 주민등록표 등재자 중 실제 같이 거주하는 직계존속·직계비속 등입니다. 2026년 11월 24일부터 따로 사는 세대원은 빠지고, 2027년 11월 25일 이후 공고분부터는 30세 이상 직계비속은 3년 이상 등재해야 인정됩니다.</p></div></details><details class="faq"><summary>신생아 특별공급은 혼인신고를 안 해도 되나요?</summary><div class="a"><p>네. 2세 미만 자녀(태아·입양 포함)가 있는 무주택세대구성원이면 혼인 여부와 관계없이 신청할 수 있습니다. 민영주택은 85㎡ 이하 건설량의 10%, 국민주택은 15% 범위에서 추첨으로 공급하고, 소득·재산 요건은 공고문에서 확인해야 합니다.</p></div></details>
 </section>
 
 
 <div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="year-end-tax.html">연말정산<span>2027년 귀속 환급액 미리보기</span></a><a href="welfare-changes.html">2027 복지 변화<span>달라지는 복지·건강보험 총정리</span></a><a href="car-tax.html">자동차세<span>차령 경감·연납 할인 계산</span></a></div></div>
-<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>주택공급에 관한 규칙 별표1(가점 배점표), 제35조의3(신생아 특별공급)</li><li>국토교통부, 주택공급에 관한 규칙 개정 시행(2026.6.15) — 민영주택 신생아 특별공급 신설</li><li>신생아 및 신혼부부 주택 특별공급 운용지침(국토교통부고시 제2026-360호)</li><li>청약홈 특별공급 유형별 공급비율·소득기준 안내</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>주택공급에 관한 규칙 별표1(가점 배점표), 제35조의3(신생아 특별공급)</li><li>국토교통부, 주택공급에 관한 규칙 개정 시행(2026.6.15) — 민영주택 신생아 특별공급 신설</li><li>신생아 및 신혼부부 주택 특별공급 운용지침(국토교통부고시 제2026-360호)</li><li>청약홈 특별공급 유형별 공급비율·소득기준 안내</li><li>주택공급에 관한 규칙 [시행 2026.11.24] [국토교통부령 제1635호] 별표1 제1호 나목 — 부양가족 인정 기준('같이 거주'·해외체류 90일 초과는 2027.11.25 시행)</li><li>주택공급에 관한 규칙 [시행 2026.6.15] [국토교통부령 제1592호] 제35조의3 — 신생아 특별공급 국민 15%·민영 10%</li></ul><p>모든 수치는 2026년 12월 24일 확인 기준입니다. 청약 제도는 입주자모집공고일 기준으로 적용되므로 공고문의 최신 기준을 함께 확인하세요.</p></div></div>
 </main>
 <footer class="site-foot">
   <div class="inner">
@@ -149,7 +183,7 @@ function calc(){
   var acctScore;
   if (acct < 0.5) acctScore = 1;
   else if (acct < 1) acctScore = 2;
-  else acctScore = Math.min(17, Math.floor(acct) + 3);
+  else acctScore = Math.min(17, Math.floor(acct) + 2);
   var total = ownScore + famScore + acctScore;
   T('pOwn', ownScore + '점'); T('pFam', famScore + '점'); T('pAcct', acctScore + '점');
   T('total', total + '점');
@@ -166,7 +200,7 @@ function calc(){
   if (newborn) tags.push('신생아 특별공급(2세 미만, 민영 10%)');
   if (married && mYears <= 7) tags.push('신혼부부 특별공급(혼인 7년 이내)');
   if (first) tags.push('생애최초 특별공급');
-  if (kids >= 3) tags.push('다자녀 특별공급');
+  if (kids >= 2) tags.push('다자녀 특별공급');
   if (married && mYears > 7 && !first) tags.push('신혼부부 특공 대상 아님(혼인 7년 초과)');
   T('sp', tags.length ? tags.join(' · ') : '해당 특별공급 없음');
 }

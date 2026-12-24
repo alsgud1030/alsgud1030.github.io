@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>2027 공휴일·대체공휴일 | 3일 이상 연휴 10번·연차로 최장 연휴 계산</title>
-<meta name="description" content="2027년 공휴일 24일(대체공휴일 7일) 전체 목록과 3일 이상 연휴 10번을 정리하고, 보유 연차로 만들 수 있는 최장 연휴를 계산합니다.">
+<title>2027 공휴일·대체공휴일 24일 | 연차 2일로 9일·5일로 11일 연휴 계산기</title>
+<meta name="description" content="2027년 공휴일은 24일(대체공휴일 7일), 3일 이상 연휴는 10번입니다. 연차 2일이면 추석까지 9일(9월 11~19일), 5일이면 설까지 11일(1월 30일~2월 9일) 쉬는 조합을 계산합니다.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://alsgud1030.github.io/2027/holidays-planner.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="2027 요양·생활 계산기">
-<meta property="og:title" content="2027 공휴일·대체공휴일 | 3일 이상 연휴 10번·연차로 최장 연휴 계산">
-<meta property="og:description" content="2027년 공휴일 24일(대체공휴일 7일) 전체 목록과 3일 이상 연휴 10번을 정리하고, 보유 연차로 만들 수 있는 최장 연휴를 계산합니다.">
+<meta property="og:title" content="2027 공휴일·대체공휴일 24일 | 연차 2일로 9일·5일로 11일 연휴 계산기">
+<meta property="og:description" content="2027년 공휴일은 24일(대체공휴일 7일), 3일 이상 연휴는 10번입니다. 연차 2일이면 추석까지 9일(9월 11~19일), 5일이면 설까지 11일(1월 30일~2월 9일) 쉬는 조합을 계산합니다.">
 <meta property="og:url" content="https://alsgud1030.github.io/2027/holidays-planner.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -26,6 +26,9 @@
 {"@type":"ListItem","position":2,"name":"공휴일 플래너","item":"https://alsgud1030.github.io/2027/holidays-planner.html"}]}
 </script>
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2027 공휴일·대체공휴일 24일 | 연차 2일로 9일·5일로 11일 연휴 계산기","description":"2027년 공휴일은 24일(대체공휴일 7일), 3일 이상 연휴는 10번입니다. 연차 2일이면 추석까지 9일(9월 11~19일), 5일이면 설까지 11일(1월 30일~2월 9일) 쉬는 조합을 계산합니다.","datePublished":"2026-12-08","dateModified":"2026-12-24","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"2027 요양·생활 계산기"},"mainEntityOfPage":"https://alsgud1030.github.io/2027/holidays-planner.html"}
+</script>
 </head>
 <body>
 <header class="site-head">
@@ -109,15 +112,47 @@
     </ul>
   </div>
 </section>
+<section class="sec">
+  <h2>실제 계산 사례</h2>
+  <div class="tw"><table><caption>주 5일 근무(토·일 휴무) 기준으로 계산기에 연차 일수를 넣은 결과입니다.</caption>
+  <thead><tr><th>보유 연차</th><th>최장 연휴</th><th>기간</th><th>쓰는 연차</th></tr></thead>
+  <tbody>
+  <tr><td><b>① 0일</b></td><td class="num">4일</td><td>2월 6일(토)~2월 9일(화)</td><td>연차 없이 설 연휴</td></tr>
+  <tr><td><b>② 1일</b></td><td class="num">6일</td><td>9월 11일(토)~9월 16일(목)</td><td>9월 13일(월) 1일</td></tr>
+  <tr class="hi"><td><b>③ 2일</b></td><td class="num"><b>9일</b></td><td>9월 11일(토)~9월 19일(일)</td><td>9월 13일(월)·9월 17일(금) 2일</td></tr>
+  <tr><td><b>④ 3일</b></td><td class="num">9일</td><td>9월 11~19일 / 2월 6~14일 / 5월 1~9일</td><td>평일 3일</td></tr>
+  <tr><td><b>⑤ 5일</b></td><td class="num">11일</td><td>1월 30일(토)~2월 9일(화)</td><td>2월 1~5일 5일</td></tr>
+  <tr><td><b>⑥ 7일</b></td><td class="num">16일</td><td>5월 1일(토)~5월 16일(일) / 9월 4일(토)~9월 19일(일)</td><td>평일 7일</td></tr>
+  <tr><td><b>⑦ 10일</b></td><td class="num">18일</td><td>1월 23일(토)~2월 9일(화)</td><td>평일 10일</td></tr>
+  </tbody></table></div>
+  <p><b>③</b> 연차가 2일뿐이어도 9월 13일(월)과 9월 17일(금)을 쓰면 주말·추석 연휴(9월 14~16일)·주말이 이어져 9월 11일(토)부터 19일(일)까지 <b>9일</b>을 쉴 수 있습니다. 연차 1일로는 9월 13일만 써서 9월 11~16일 6일이 최장입니다.</p>
+  <p><b>④</b> 연차 3일부터는 9일 연휴가 세 군데(9월 11~19일, 2월 6~14일, 5월 1~9일) 생기고, 계산기는 그중 가장 앞선 9월을 추천합니다.</p>
+  <p><b>⑤</b> 연차 5일이면 2월 1일~5일을 쓰고 앞뒤 주말과 설 연휴·대체공휴일(2월 6~9일)을 붙여 1월 30일부터 2월 9일까지 <b>11일</b>이 됩니다.</p>
+  <p><b>⑦</b> 연차 10일이면 1월 23일~2월 9일 18일이 가장 길고, 9월 25일~10월 11일(17일), 4월 17일~5월 3일(17일)이 뒤를 잇습니다.</p>
+  <p>남은 연차를 돈으로 정산하려면 <a href="../guides/annual-leave-pay-2027.html">연차수당 계산기</a>를 함께 확인하세요.</p>
+</section>
+<section class="sec">
+  <h2>현장 예외·주의사항</h2>
+  <ul>
+    <li><b>토요일 휴무를 가정</b>했습니다. 주 6일 근무이거나 격주 근무라면 결과가 달라지므로 회사 근무표를 함께 보세요.</li>
+    <li><b>연차 부여 기준</b>은 회계연도(1월 1일)와 입사일 기준이 다릅니다. 1년 미만 근로자는 1개월 개근당 1일, 1년 이상은 15일부터 시작해 3년 이상부터 2년마다 1일씩 늘어 최대 25일입니다(근로기준법 제60조).</li>
+    <li><b>임시공휴일은 빠져 있습니다.</b> 2027년에 임시공휴일이 추가 지정되면 연휴 조합이 바뀔 수 있습니다.</li>
+    <li><b>5인 이상 사업장만 공휴일 유급</b>입니다. 근로기준법 제55조 제2항에 따라 5인 이상 사업장은 관공서 공휴일을 유급으로 쉬게 해야 하고, 5인 미만은 의무가 없습니다.</li>
+    <li><b>회사 휴무일은 취업규칙·단체협약</b>에 따릅니다. 공휴일에 출근하면 5인 이상 사업장은 휴일근로 가산(8시간 이내 50%, 초과 100%)이 붙습니다.</li>
+    <li><b>연차를 못 쓰게 되면</b> 사용촉진 절차(근로기준법 제61조)를 거치지 않은 경우 미사용 연차수당을 받을 수 있습니다. 청구권 소멸시효는 3년입니다.</li>
+    <li><b>대체공휴일이 없는 날</b>은 신정(1월 1일)과 현충일(6월 6일)입니다. 토·일요일과 겹쳐도 다른 날로 옮기지 않습니다.</li>
+    <li><b>노동절·제헌절도 공휴일</b> — 2026년 4월 「관공서의 공휴일에 관한 규정」 개정으로 2026년부터 노동절(5월 1일)과 제헌절(7월 17일)이 공휴일이 됐고, 2027년에는 둘 다 토요일과 겹쳐 5월 3일·7월 19일이 각각 대체공휴일입니다.</li>
+  </ul>
+</section>
 
 <section class="sec">
   <h2>자주 묻는 질문</h2>
-  <details class="faq"><summary>노동절과 제헌절이 공휴일이 된 게 맞나요?</summary><div class="a"><p>네. 2026년 4월 「관공서의 공휴일에 관한 규정」 개정으로 2026년부터 노동절(5월 1일)과 제헌절(7월 17일)이 관공서 공휴일이 됐고, 대체공휴일도 적용됩니다.</p></div></details><details class="faq"><summary>대체공휴일은 어떤 규칙인가요?</summary><div class="a"><p>설·추석 연휴가 일요일이나 다른 공휴일과 겹치면 연휴 다음 첫 평일이, 국경일·노동절·어린이날·부처님오신날·기독탄신일이 토·일요일이나 다른 공휴일과 겹치면 다음 첫 평일이 대체공휴일이 됩니다. 신정과 현충일은 대체공휴일이 없습니다.</p></div></details><details class="faq"><summary>회사 휴무일도 같나요?</summary><div class="a"><p>공휴일은 관공서 기준입니다. 회사 휴무일은 취업규칙·단체협약에 따라 다르므로 회사 공지를 확인하세요. 근로기준법상 공휴일은 2022년부터 5인 이상 사업장에 유급으로 적용됩니다.</p></div></details>
+  <details class="faq"><summary>노동절과 제헌절이 공휴일이 된 게 맞나요?</summary><div class="a"><p>네. 2026년 4월 「관공서의 공휴일에 관한 규정」 개정으로 2026년부터 노동절(5월 1일)과 제헌절(7월 17일)이 관공서 공휴일이 됐고, 대체공휴일도 적용됩니다.</p></div></details><details class="faq"><summary>대체공휴일은 어떤 규칙인가요?</summary><div class="a"><p>설·추석 연휴가 일요일이나 다른 공휴일과 겹치면 연휴 다음 첫 평일이, 국경일·노동절·어린이날·부처님오신날·기독탄신일이 토·일요일이나 다른 공휴일과 겹치면 다음 첫 평일이 대체공휴일이 됩니다. 신정과 현충일은 대체공휴일이 없습니다.</p></div></details><details class="faq"><summary>회사 휴무일도 같나요?</summary><div class="a"><p>공휴일은 관공서 기준입니다. 회사 휴무일은 취업규칙·단체협약에 따라 다르므로 회사 공지를 확인하세요. 근로기준법상 공휴일은 2022년부터 5인 이상 사업장에 유급으로 적용됩니다.</p></div></details><details class="faq"><summary>2027년 연차로 가장 길게 쉬려면 며칠을 어디에 쓰면 되나요?</summary><div class="a"><p>연차가 2일이면 9월 13일(월)과 9월 17일(금)을 써서 9월 11일(토)~19일(일) 9일을 쉴 수 있습니다. 5일이면 2월 1일~5일을 써서 1월 30일~2월 9일 11일, 7일이면 5월 1~16일 또는 9월 4~19일 16일입니다.</p></div></details><details class="faq"><summary>2027년 공휴일은 모두 며칠인가요?</summary><div class="a"><p>공휴일은 24일(대체공휴일 7일 포함)입니다. 일요일까지 포함한 관공서 공휴일은 72일, 주 5일제 기준 실질 휴일은 119일이고 3일 이상 연휴는 10번입니다.</p></div></details><details class="faq"><summary>대체공휴일은 어떤 경우에 생기나요?</summary><div class="a"><p>설·추석 연휴가 일요일이나 다른 공휴일과 겹치면 연휴 다음 첫 평일이, 국경일·노동절·어린이날·부처님오신날·기독탄신일이 토·일요일이나 다른 공휴일과 겹치면 다음 첫 평일이 대체공휴일이 됩니다. 신정과 현충일은 대체공휴일이 없습니다.</p></div></details><details class="faq"><summary>연차를 다 못 쓰고 퇴사하면 돈으로 받을 수 있나요?</summary><div class="a"><p>사용촉진 절차를 거치지 않았다면 미사용 연차 전부를 연차수당(통상임금 1일분 × 미사용 일수)으로 받을 수 있습니다. 소멸시효는 3년이고, <a href="../guides/annual-leave-pay-2027.html">연차수당 계산기</a>에서 금액을 확인할 수 있습니다.</p></div></details>
 </section>
 
 
 <div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="minimum-wage.html">최저임금<span>주휴수당 포함 월급 환산</span></a><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="parental-leave.html">육아휴직·부모급여<span>휴직 급여와 2027 양육지원</span></a><a href="welfare-changes.html">2027 복지 변화<span>달라지는 복지·건강보험 총정리</span></a></div></div>
-<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>우주항공청, 「2027년 월력요항」 발표(2026.6.29) — 공휴일 72일, 주5일제 휴일 119일, 3일 이상 연휴 10번</li><li>「관공서의 공휴일에 관한 규정」 제2조·제3조 — 공휴일 종류와 대체공휴일 규칙</li><li>인사혁신처, 노동절·제헌절 공휴일 지정(2026.4)</li></ul><p>모든 수치는 2026년 12월 8일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>우주항공청, 「2027년 월력요항」 발표(2026.6.29) — 공휴일 72일, 주5일제 휴일 119일, 3일 이상 연휴 10번</li><li>「관공서의 공휴일에 관한 규정」 제2조·제3조 — 공휴일 종류와 대체공휴일 규칙</li><li>인사혁신처, 노동절·제헌절 공휴일 지정(2026.4)</li><li>근로기준법 제55조(휴일·공휴일 유급), 제60조(연차 유급휴가), 제61조(연차 유급휴가의 사용 촉진)</li><li>「관공서의 공휴일에 관한 규정」 제2조(공휴일)·제3조(대체공휴일) — 신정·현충일 제외</li></ul><p>모든 수치는 2026년 12월 24일 확인 기준입니다. 임시공휴일이 추가 지정되면 연휴 조합이 달라질 수 있습니다.</p></div></div>
 </main>
 <footer class="site-foot">
   <div class="inner">

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>비거주자 원천징수 20% 2027 | 거주자 판정 183일·3년 규칙 계산</title>
-<meta name="description" content="해외로 이주하면 거주자인지 비거주자인지에 따라 세금이 달라집니다. 국내 거주일수와 세대 기준으로 판정하고, 비거주자 소득의 20%(지방세 포함 22%) 원천징수액과 실수령액을 계산합니다.">
+<title>비거주자 원천징수 20% 2027 | 6,000만 원이면 1,320만 원·183일 경계 판정</title>
+<meta name="description" content="국내 체류 150일·국내 주소 없음이면 비거주자로 6,000만 원의 22%(1,320만 원)가 원천징수되고 실수령 4,680만 원입니다. 182일과 183일 경계, 국내 주소·세대 3년 규칙, 소득별 세율을 8가지 사례로.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="google-site-verification" content="EPOFE9DUFs3bPKzLYy37mzF7csOJ2Yekk0KOeHwQ-dA" />
 <meta name="naver-site-verification" content="50f87216de4be1b875da3f7301b66eb1fdd33782" />
@@ -15,8 +15,8 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="생활·금융 가이드">
-<meta property="og:title" content="183일을 넘으면 세금이 달라집니다">
-<meta property="og:description" content="해외로 이주하면 거주자인지 비거주자인지에 따라 세금이 달라집니다. 국내 거주일수와 세대 기준으로 판정하고, 비거주자 소득의 20%(지방세 포함 22%) 원천징수액과 실수령액을 계산합니다.">
+<meta property="og:title" content="비거주자 원천징수 20% 2027 | 6,000만 원이면 1,320만 원·183일 경계 판정">
+<meta property="og:description" content="국내 체류 150일·국내 주소 없음이면 비거주자로 6,000만 원의 22%(1,320만 원)가 원천징수되고 실수령 4,680만 원입니다. 182일과 183일 경계, 국내 주소·세대 3년 규칙, 소득별 세율을 8가지 사례로.">
 <meta property="og:url" content="https://alsgud1030.github.io/guides/nonresident-withholding-20.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -28,7 +28,7 @@
 {"@type":"ListItem","position":2,"name":"비거주자 20%","item":"https://alsgud1030.github.io/guides/nonresident-withholding-20.html"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"183일을 넘으면 세금이 달라집니다","description":"해외로 이주하면 거주자인지 비거주자인지에 따라 세금이 달라집니다. 국내 거주일수와 세대 기준으로 판정하고, 비거주자 소득의 20%(지방세 포함 22%) 원천징수액과 실수령액을 계산합니다.","datePublished":"2026-12-13","dateModified":"2026-12-13","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"생활·금융 가이드"},"mainEntityOfPage":"https://alsgud1030.github.io/guides/nonresident-withholding-20.html"}
+{"@context":"https://schema.org","@type":"Article","headline":"비거주자 원천징수 20% 2027 | 6,000만 원이면 1,320만 원·183일 경계 판정","description":"국내 체류 150일·국내 주소 없음이면 비거주자로 6,000만 원의 22%(1,320만 원)가 원천징수되고 실수령 4,680만 원입니다. 182일과 183일 경계, 국내 주소·세대 3년 규칙, 소득별 세율을 8가지 사례로.","datePublished":"2026-12-13","dateModified":"2026-12-30","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"생활·금융 가이드"},"mainEntityOfPage":"https://alsgud1030.github.io/guides/nonresident-withholding-20.html"}
 </script>
 </head>
 <body>
@@ -66,13 +66,17 @@
   <div class="flabel"><span class="num">01</span><span class="txt">연간 국내 체류일</span></div>
   <div class="inrow"><div class="moneyrow"><input id="days" class="num" type="number" inputmode="numeric" min="0" step="1" value="150" aria-label="체류일수"><span class="unit">일</span></div></div><p class="note">입국일과 출국일은 모두 국내 체류일로 셉니다.</p>
 </div><div class="field">
-  <div class="flabel"><span class="num">02</span><span class="txt">세대 전원이 국내에 3년 이상 살고 있나요</span></div>
+  <div class="flabel"><span class="num">02</span><span class="txt">국내에 주소(생활의 근거지)를 두고 있나요</span></div>
+  <div class="inrow"><div class="inrow"><div class="chips" data-group="addr"><button class="chip" type="button" data-v="n" aria-pressed="true">아니오 (해외 이주)</button><button class="chip" type="button" data-v="y" aria-pressed="false">예 (국내 주소 유지)</button></div></div></div><p class="note">국내에 집·가족·직장이 있으면 체류일과 관계없이 거주자입니다.</p>
+</div>
+<div class="field">
+  <div class="flabel"><span class="num">03</span><span class="txt">세대 전원이 국내에 3년 이상 살고 있나요</span></div>
   <div class="inrow"><div class="inrow"><div class="chips" data-group="home"><button class="chip" type="button" data-v="y" aria-pressed="false">예</button><button class="chip" type="button" data-v="n" aria-pressed="true">아니오</button></div></div></div><p class="note">세대 전원이 국내에 3년 이상 계속 거주했다면 체류일과 관계없이 거주자로 봅니다.</p>
 </div><div class="field">
-  <div class="flabel"><span class="num">03</span><span class="txt">소득 종류</span></div>
+  <div class="flabel"><span class="num">04</span><span class="txt">소득 종류</span></div>
   <div class="inrow"><div class="inrow"><div class="chips" data-group="kind"><button class="chip" type="button" data-v="work" aria-pressed="true">근로·사업</button><button class="chip" type="button" data-v="fin" aria-pressed="false">이자·배당</button><button class="chip" type="button" data-v="other" aria-pressed="false">기타·연금</button></div></div></div>
 </div><div class="field">
-  <div class="flabel"><span class="num">04</span><span class="txt">연간 소득금액</span></div>
+  <div class="flabel"><span class="num">05</span><span class="txt">연간 소득금액</span></div>
   <div class="inrow"><div class="moneyrow"><input id="income" class="num" type="number" inputmode="numeric" min="0" step="1000000" value="60000000" aria-label="소득금액"><span class="unit">원</span></div></div><p class="note">비거주자는 국내 원천소득에만 과세됩니다.</p>
 </div>
     </div>
@@ -110,18 +114,55 @@
       <p>비거주자는 국내 원천소득만 과세 대상입니다. 해외에서 번 소득은 그 나라 세법을 따릅니다. 반대로 거주자는 해외 소득까지 합산해 신고하고, 외국납부세액공제를 받아야 합니다.</p></div>
   </div>
 </section>
+<section class="sec">
+  <h2>실제 계산 사례 8가지</h2>
+  <div class="tw"><table><caption>위 계산기에 체류일·국내 주소·세대 기준과 소득금액을 넣은 결과입니다(거주자 추정은 소득공제 20%·기본공제 150만 원 가정).</caption>
+  <thead><tr><th>사례</th><th>판정</th><th>판정 근거</th><th class="num">원천징수(22%)</th><th class="num">실수령</th><th class="num">거주자 추정 세액</th></tr></thead>
+  <tbody>
+  <tr class="hi"><td><b>① </b>체류 150일·주소 없음·세대 해외 · 6,000만(기본값)</td><td><b>비거주자</b></td><td>183일 미만</td><td class="num"><b>1,320만 원</b></td><td class="num">4,680만 원</td><td class="num">628만 6,500원</td></tr>
+  <tr><td><b>② </b>체류 183일 · 6,000만</td><td>거주자</td><td>183일 이상</td><td class="num">—</td><td class="num">5,371만 3,500원</td><td class="num">628만 6,500원</td></tr>
+  <tr><td><b>③ </b>체류 182일 · 6,000만</td><td>비거주자</td><td>183일 미만</td><td class="num">1,320만 원</td><td class="num">4,680만 원</td><td class="num">628만 6,500원</td></tr>
+  <tr><td><b>④ </b>체류 100일·세대 전원 3년 국내 거주</td><td>거주자</td><td>세대 3년 이상</td><td class="num">—</td><td class="num">5,371만 3,500원</td><td class="num">628만 6,500원</td></tr>
+  <tr><td><b>⑤ </b>체류 100일·국내 주소 유지</td><td>거주자</td><td>국내 주소 있음</td><td class="num">—</td><td class="num">5,371만 3,500원</td><td class="num">628만 6,500원</td></tr>
+  <tr><td><b>⑥ </b>비거주자 · 1억 2,000만</td><td>비거주자</td><td>183일 미만</td><td class="num">2,640만 원</td><td class="num">9,360만 원</td><td class="num">1,939만 8,500원</td></tr>
+  <tr><td><b>⑦ </b>거주자 · 체류 200일 · 1억 2,000만</td><td>거주자</td><td>183일 이상</td><td class="num">—</td><td class="num">1억 60만 1,500원</td><td class="num">1,939만 8,500원</td></tr>
+  <tr><td><b>⑧ </b>비거주자 · 3,000만</td><td>비거주자</td><td>183일 미만</td><td class="num">660만 원</td><td class="num">2,340만 원</td><td class="num">232만 6,500원</td></tr>
+  </tbody></table></div>
+  <p><b>①</b> 기본값입니다. 체류 150일·국내 주소 없음·세대 해외 이주이면 비거주자로, 국내 원천소득 6,000만 원에 20%(1,200만 원)와 지방소득세 10%(120만 원)를 뗀 <b>1,320만 원</b>이 원천징수되고 실수령은 4,680만 원입니다. 같은 소득을 거주자로 누진과세하면 628만 6,500원(추정)이라, 고소득일수록 비거주자 원천징수가 불리합니다.</p>
+  <p><b>②</b> 체류일이 183일에 닿으면 거주자입니다. 6,000만 원이면 누진세율로 628만 6,500원(추정)이 되어 비거주자(1,320만 원)보다 691만 3,500원 적습니다. <b>③</b> 182일이면 하루 차이로 비거주자가 되어 1,320만 원이 원천징수됩니다.</p>
+  <p><b>④</b> 체류가 100일뿐이어도 세대 전원이 국내에 3년 이상 계속 거주했으면 거주자입니다. <b>⑤</b> 국내에 주소(생활의 근거지)를 두고 있으면 체류일과 관계없이 거주자입니다. 해외로 이주해 비거주자가 되려면 국내 주소를 말소하고 세대 전원이 옮겨야 합니다.</p>
+  <p><b>⑥</b> 소득이 1억 2,000만 원으로 늘면 비거주자는 22%인 <b>2,640만 원</b>이 원천징수됩니다. <b>⑦</b> 같은 소득의 거주자는 누진세율(35% 구간)로 1,939만 8,500원(추정)이라 차이가 700만 1,500원으로 벌어집니다. 반대로 <b>⑧</b> 3,000만 원처럼 소득이 적으면 비거주자 660만 원, 거주자 232만 6,500원(추정)으로 거주자가 유리합니다.</p>
+</section>
+
+<section class="sec">
+  <h2>현장 예외·주의사항</h2>
+  <ul>
+    <li><b>거주자는 '국내 주소 또는 183일 이상 거소'로 정합니다.</b> 1월 1일부터 12월 31일까지 국내에 183일 이상 머물거나 국내에 주소를 두면 거주자입니다(소득세법 §1의2①). 입국일과 출국일은 모두 국내 체류일로 셉니다.</li>
+    <li><b>세대 전원이 3년 이상 국내 거주하면 거주자입니다.</b> 체류일이 183일보다 짧아도 세대 구성원 전원이 국내에 3년 이상 계속 거주한 기록이 있으면 거주자로 봅니다. 반대로 세대 전체가 해외로 이주하고 국내 주소를 말소하면 비거주자가 될 수 있습니다.</li>
+    <li><b>유학·질병 치료 기간은 체류일에서 뺍니다.</b> 해외에서 183일 이상 거주할 목적으로 출국해 유학·질병 치료 등 부득이한 사유로 머문 기간은 국내 거소 기간에 넣지 않습니다. 출입국 사실증명과 재학증명·진단서로 소명합니다.</li>
+    <li><b>비거주자 원천징수세율은 20%, 지방소득세를 더하면 22%입니다.</b> 국내 원천소득 지급 시 지급액의 20%를 소득세로, 그 10%를 지방소득세로 원천징수합니다(소득세법 §156①, 지방소득세법 §103의2). 근로·사업·이자·배당·연금·기타소득 모두 같습니다.</li>
+    <li><b>조세조약이 있으면 제한세율이 우선합니다.</b> 미국·일본·중국 등 대부분 조약에서 이자·배당은 10~15%, 근로소득은 원칙적으로 근무지 과세입니다. 조약을 적용받으려면 지급자에게 거주자증명서를 내야 하고, 이미 20%를 뗐다면 환급을 따로 청구해야 합니다.</li>
+    <li><b>거주자에서 비거주자로 바뀌는 해는 정산이 필요합니다.</b> 1~6월에 거주자로 급여를 받고 7월에 이주했다면, 이주 전 소득은 거주자로 연말정산하고 이후 소득은 비거주자 원천징수로 처리합니다. 출국 전에 연말정산·퇴직금·건강보험 자격상실을 정리하세요.</li>
+    <li><b>비거주자는 국내 원천소득만 과세합니다.</b> 해외에서 번 소득에는 우리나라 세금이 붙지 않고 그 나라 세법을 따릅니다. 반대로 거주자는 해외 소득까지 합산해 신고하고 외국납부세액공제를 받아야 합니다.</li>
+    <li><b>양도소득은 원천징수와 별도로 신고합니다.</b> 비거주자가 국내 부동산·주식을 팔면 양도소득세를 내고, 부동산의 경우 20%(지방세 포함 22%)를 원천징수합니다. 1세대1주택 비과세는 거주 요건을 채워야 하므로 출국 전에 보유·거주 기간을 확인하세요.</li>
+    <li><b>국민연금은 반환일시금·연금 과세가 나뉩니다.</b> 비거주자의 연금소득은 국내 원천소득으로 20% 원천징수됩니다. 조약에 따라 연금 과세권이 거주국에 있으면 제한세율이나 면세가 적용될 수 있으니 연금공단·세무서에 확인하세요.</li>
+    <li><b>금융소득 원천징수 방식도 달라집니다.</b> 거주자에서 비거주자로 바뀌면 금융회사가 비거주자 계정으로 전환해 이자·배당을 22%로 원천징수합니다. 계좌를 정리하지 않으면 비거주자 과세가 누락될 수 있으니 금융회사에 거주자 상태를 알려야 합니다.</li>
+    <li><b>추정 세액은 실제와 다릅니다.</b> 계산기의 거주자 추정액은 소득공제를 소득의 20%, 기본공제를 150만 원으로 가정한 값입니다. 실제 거주자 세액은 소득 종류, 부양가족, 연금계좌 납입, 의료비·신용카드 공제에 따라 달라집니다.</li>
+    <li><b>거주자 판정은 해마다 다시 합니다.</b> 올해 183일 이상 체류했으면 거주자, 내년에 182일 이하면 그다음 해 비거주자가 될 수 있습니다. 이주 시점과 다음 해 체류 계획을 함께 보고 판단하세요.</li>
+  </ul>
+</section>
 <div class="sec">
   <h2>자주 묻는 질문</h2>
-<details class="faq"><summary>해외에 1년 살면 자동으로 비거주자가 되나요?</summary><div class="a"><p>아니요. 체류일이 183일 미만이더라도 세대 전원이 국내에 3년 이상 살았던 기록이 있거나, 국내에 직장·가족이 남아 있으면 거주자입니다. 반대로 183일을 넘겨도 세대 전체가 해외로 이주했다면 비거주자로 볼 수 있습니다.</p></div></details><details class="faq"><summary>비거주자도 연말정산을 하나요?</summary><div class="a"><p>비거주자는 연말정산 대상이 아니라 지급할 때 20% 원천징수로 끝납니다. 다만 조세조약에 따라 환급을 받으려면 따로 신청해야 합니다.</p></div></details><details class="faq"><summary>국내 부동산을 팔면 세율이 다른가요?</summary><div class="a"><p>비거주자도 양도소득세를 내고, 원천징수는 20%(지방세 포함 22%)입니다. 1세대1주택 비과세는 거주 요건을 채우지 못하면 적용되지 않으므로, 출국 전에 보유·거주 기간을 확인해야 합니다.</p></div></details><details class="faq"><summary>거주자였다면 세금이 더 많을 수도 있나요?</summary><div class="a"><p>소득이 크면 그렇습니다. 거주자는 누진세율(6~45%)로 합산 과세되므로, 20% 원천징수보다 높아질 수 있습니다. 반대로 소득이 적으면 거주자 쪽이 공제를 받아 유리합니다.</p></div></details><details class="faq"><summary>출국 후 받는 국민연금은 어떻게 과세되나요?</summary><div class="a"><p>비거주자의 연금소득은 국내 원천소득으로 20% 원천징수됩니다. 조약에 따라 연금 과세권이 거주국에 있으면 제한세율이나 면세가 적용될 수 있으니 연금공단과 세무서에 확인하세요.</p></div></details>
+<details class="faq"><summary>해외에 1년 살면 자동으로 비거주자가 되나요?</summary><div class="a"><p>아니요. 체류일이 183일 미만이더라도 세대 전원이 국내에 3년 이상 살았던 기록이 있거나, 국내에 직장·가족이 남아 있으면 거주자입니다. 반대로 183일을 넘겨도 세대 전체가 해외로 이주했다면 비거주자로 볼 수 있습니다.</p></div></details><details class="faq"><summary>비거주자도 연말정산을 하나요?</summary><div class="a"><p>비거주자는 연말정산 대상이 아니라 지급할 때 20% 원천징수로 끝납니다. 다만 조세조약에 따라 환급을 받으려면 따로 신청해야 합니다.</p></div></details><details class="faq"><summary>국내 부동산을 팔면 세율이 다른가요?</summary><div class="a"><p>비거주자도 양도소득세를 내고, 원천징수는 20%(지방세 포함 22%)입니다. 1세대1주택 비과세는 거주 요건을 채우지 못하면 적용되지 않으므로, 출국 전에 보유·거주 기간을 확인해야 합니다.</p></div></details><details class="faq"><summary>거주자였다면 세금이 더 많을 수도 있나요?</summary><div class="a"><p>소득이 크면 그렇습니다. 거주자는 누진세율(6~45%)로 합산 과세되므로, 20% 원천징수보다 높아질 수 있습니다. 반대로 소득이 적으면 거주자 쪽이 공제를 받아 유리합니다.</p></div></details><details class="faq"><summary>출국 후 받는 국민연금은 어떻게 과세되나요?</summary><div class="a"><p>비거주자의 연금소득은 국내 원천소득으로 20% 원천징수됩니다. 조약에 따라 연금 과세권이 거주국에 있으면 제한세율이나 면세가 적용될 수 있으니 연금공단과 세무서에 확인하세요.</p></div></details><details class="faq"><summary>183일은 어떻게 세나요?</summary><div class="a"><p>1월 1일부터 12월 31일까지 국내에서 머문 날수를 세며 입국일과 출국일을 모두 포함합니다. 출입국 사실증명으로 확인하고, 해외 유학·질병 치료 등 부득이한 기간은 체류일에서 뺍니다. 국내에 주소가 있으면 체류일과 관계없이 거주자입니다.</p></div></details><details class="faq"><summary>국내에 집만 남아 있으면 거주자인가요?</summary><div class="a"><p>국내에 집·가족·직장 등 생활의 근거지가 남아 있으면 거주자로 봅니다. 해외로 이주해 비거주자가 되려면 국내 주소를 말소하고 세대 전원이 해외로 옮겨야 합니다. 국내 주소가 유지되면 체류일이 짧아도 거주자입니다.</p></div></details><details class="faq"><summary>조세조약의 제한세율은 어떻게 적용하나요?</summary><div class="a"><p>지급받는 사람이 조약 체약국의 거주자이면 지급자에게 거주자증명서를 제출해 이자·배당 10~15% 같은 제한세율을 적용받습니다. 이미 20%(지방세 포함 22%)를 원천징수당했다면 차액을 세무서에 환급 청구하거나 지급자에게 환급을 요청해야 합니다.</p></div></details><details class="faq"><summary>소득이 적을 때도 비거주자가 불리한가요?</summary><div class="a"><p>아니요. 소득이 적으면 거주자의 공제·누진세율 덕분에 거주자가 유리할 수도 있습니다. 예로 3,000만 원이면 비거주자 원천징수 660만 원(22%)보다 거주자 추정 세액이 232만 6,500원으로 적습니다. 반대로 1억 2,000만 원이면 비거주자 2,640만 원, 거주자 1,939만 8,500원(추정)이라 비거주자가 700만 원가량 불리합니다.</p></div></details><details class="faq"><summary>국내에 다시 돌아오면 바로 거주자인가요?</summary><div class="a"><p>그 해에 183일 이상 체류하거나 국내에 주소를 두면 그 해부터 거주자입니다. 해외 체류 중 비거주자로 원천징수된 소득은 있던 그대로이고, 귀국한 해의 소득부터 거주자로 종합과세·연말정산을 합니다.</p></div></details>
 </div>
 <div class="sec">
   <h2>함께 보면 좋은 자료</h2>
-  <div class="rel"><a href="health-insurance-continued-vs-regional.html">건강보험 임의계속가입<span>출국·퇴직 후 보험료</span></a><a href="overseas-stock-isa-tax.html">해외주식·ISA 세금<span>거주자 기준 과세</span></a><a href="multi-home-capital-gains-2027.html">다주택 양도세<span>출국 전 매도 판단</span></a><a href="national-pension-early-vs-deferred.html">국민연금 조기·연기<span>수령 시점과 세금</span></a></div>
+  <div class="rel"><a href="overseas-financial-account-report.html">해외금융계좌 신고<span>5억 초과·과태료 10%</span></a><a href="tax-correction-claim-refund.html">경정청구 환급<span>조약 제한세율 차액</span></a><a href="health-insurance-continued-vs-regional.html">건강보험 임의계속가입<span>출국·퇴직 후 보험료</span></a><a href="overseas-stock-isa-tax.html">해외주식·ISA 세금<span>거주자 기준 과세</span></a><a href="multi-home-capital-gains-2027.html">다주택 양도세<span>출국 전 매도 판단</span></a><a href="national-pension-early-vs-deferred.html">국민연금 조기·연기<span>수령 시점과 세금</span></a></div>
 </div>
 <div class="sec">
   <h2>자료와 기준</h2>
-  <div class="src"><ul><li>소득세법 제1조의2 — 거주자와 비거주자의 정의(183일, 세대 기준)</li><li>소득세법 제119조 — 비거주자의 국내원천소득 범위</li><li>소득세법 제156조 — 비거주자 원천징수세율 20%</li><li>국세청 「비거주자의 국내원천소득」 안내 — 조세조약 제한세율과 환급 절차</li></ul>
-  <p>2026년 12월 13일 확인 기준입니다. 개별 사안은 체류일·세대 구성·조약에 따라 결론이 달라지므로 세무대리인 확인을 권합니다.</p></div>
+  <div class="src"><ul><li>소득세법 제1조의2(거주자와 비거주자의 정의 — 국내 주소, 183일 이상 거소, 세대 3년 기준)</li><li>소득세법 제119조(비거주자의 국내원천소득 범위)</li><li>소득세법 제156조(비거주자 원천징수세율 20%)·지방소득세법 제103조의2(지방소득세 10%)</li><li>국세청 「비거주자의 국내원천소득」 안내 — 조세조약 제한세율과 환급 절차</li><li>국세청 「거주자·비거주자 판정」 안내 — 출입국 사실증명, 유학·질병 기간 제외</li></ul>
+  <p>2026년 12월 30일 확인 기준입니다. 모든 사례는 위 계산기에 입력값을 넣어 나온 결과와 같고, 거주자 추정 세액은 소득공제 20%·기본공제 150만 원을 가정한 값입니다. 개별 사안은 체류일·세대 구성·조약에 따라 달라집니다.</p></div>
 </div>
 </main>
 <footer class="site-foot">
@@ -135,6 +176,7 @@
 <script src="assets/app.js?v=2026-12-13"></script>
 <script>
 var getHome = group('home', function(){ calc(); });
+var getAddr = group('addr', function(){ calc(); });
 var getKind = group('kind', function(){ calc(); });
 
 function bracket(x){
@@ -156,10 +198,11 @@ function calc(){
 
   var daysHit = days >= 183;
   var homeHit = home === 'y';
-  var resident = daysHit || homeHit;
+  var addrHit = (getAddr() || 'n') === 'y';
+  var resident = daysHit || homeHit || addrHit;
 
   var kindName = kind === 'work' ? '근로·사업소득' : (kind === 'fin' ? '이자·배당소득' : '기타·연금소득');
-  var rate = kind === 'work' ? 0.20 : 0.20;
+  var rate = 0.20;
   var tax = income * rate;
   var local = tax * 0.1;
   var total = tax + local;
@@ -167,7 +210,7 @@ function calc(){
   var est = bracket(Math.max(0, income * 0.8 - 1500000)) * 1.1;
 
   T('verdict', resident ? '거주자' : '비거주자');
-  T('why', daysHit ? days + '일 체류 (183일 이상)' : (homeHit ? '세대 3년 이상 국내 거주' : '체류 183일 미만 · 세대 해외 이주'));
+  T('why', daysHit ? days + '일 체류 (183일 이상)' : (addrHit ? '국내 주소(생활 근거지) 있음' : (homeHit ? '세대 3년 이상 국내 거주' : '체류 183일 미만 · 국내 주소 없음 · 세대 해외 이주')));
   T('rate', resident ? '누진세율 6~45% (종합과세)' : '20% + 지방소득세 10% = 22%');
   T('tax', resident ? '종합과세로 계산' : num(tax) + '원');
   T('local', resident ? '–' : num(local) + '원');
@@ -186,6 +229,7 @@ function calc(){
   } else {
     msg = '거주자로 판정되어도 소득이 크지 않으면 공제 덕분에 추정 세액이 ' + num(est) + '원으로 원천징수보다 적습니다. 연말정산이나 종합소득세 신고로 돌려받을 수 있습니다.';
   }
+  if (resident && !daysHit && addrHit) msg += ' 해외로 이주해 비거주자가 되려면 국내 주소를 말소하고 세대 전원이 해외로 옮겨야 합니다.';
   T('detail', msg);
 }
 initCalc(calc);

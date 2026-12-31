@@ -30,8 +30,13 @@
 <script type="application/ld+json">
 {"type":"FAQPage","@context":"https://schema.org","mainEntity":[
 {"@type":"Question","name":"What is the SALT deduction cap for 2027?","acceptedAnswer":{"@type":"Answer","text":"$40,804 for a single filer or a joint return, half that for married filing separately, reduced by 30% of MAGI above $510,050 and never below $10,000."}},
-{"@type":"Question","name":"Should I itemize in 2027?","acceptedAnswer":{"@type":"Answer","text":"Only if state and local taxes, mortgage interest, charitable gifts and other eligible items exceed the standard deduction — $16,600 single, $33,200 joint, $24,925 head of household."}},
-{"@type":"Question","name":"Do the higher SALT caps last?","acceptedAnswer":{"@type":"Answer","text":"Through 2029. For tax years beginning after 2029 the cap returns to a flat $10,000 with no phase-down."}}]}
+{"@type":"Question","name":"Should I itemize in 2027?","acceptedAnswer":{"@type":"Answer","text":"Only if state and local taxes, mortgage interest, charitable gifts and other eligible items exceed the standard deduction — $16,600 single, $33,200 joint, $24,925 head of household — after the 0.5% charitable floor trims gifts and the 2/37 section 68 cut applies above the 37% bracket line."}},
+{"@type":"Question","name":"Do the higher SALT caps last?","acceptedAnswer":{"@type":"Answer","text":"Through 2029. For tax years beginning after 2029 the cap returns to a flat $10,000 with no phase-down."}},
+{"@type":"Question","name":"Does the 0.5% charitable floor apply?","acceptedAnswer":{"@type":"Answer","text":"Yes, from 2026. Itemized gifts are deductible only to the extent the total exceeds 0.5% of AGI — $2,100 at $420,000 of AGI — and the floor takes capital gain property first and cash last. The 60% cash ceiling is permanent and appreciated stock stays at 30%."}},
+{"@type":"Question","name":"What is the section 68 2/37 limitation?","acceptedAnswer":{"@type":"Answer","text":"Above the 37% bracket start — $661,375 single, $793,650 joint, $661,350 head of household, $396,825 married filing separately — itemized deductions are reduced by 2/37 (5.405%) of the lesser of the deductions or the income above that line. A 37% taxpayer keeps 35 cents on the dollar; the standard deduction is never reduced."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"SALT Cap 2027 Calculator | $40,804 Limit and Itemize vs Standard Deduction","description":"The 2027 SALT cap is $40,804, phasing down 30% of MAGI above $510,050 to a $10,000 floor; the calculator also applies the 0.5% charitable floor and the 2/37 section 68 limitation above the 37% bracket start.","datePublished":"2026-12-12","dateModified":"2026-12-31","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/salt-cap-itemize-vs-standard-calculator.html"}
 </script>
 </head>
 <body>
@@ -108,7 +113,7 @@
             <div class="rrow"><span class="l">SALT cap for this year</span><span class="v" id="cap">–</span></div>
             <div class="rrow"><span class="l">Phase-down on MAGI</span><span class="v" id="phase">–</span></div>
             <div class="rrow strong"><span class="l">SALT allowed</span><span class="v" id="saltOk">–</span></div>
-            <div class="rrow"><span class="l">Itemized total</span><span class="v" id="item">–</span></div>
+            <div class="rrow"><span class="l">Itemized total — after floor &amp; §68</span><span class="v" id="item">–</span></div>
             <div class="rrow"><span class="l">Standard deduction</span><span class="v" id="std">–</span></div>
             <div class="rrow strong"><span class="l">Itemize or take the standard</span><span class="v" id="pick">–</span></div>
             <div class="rrow"><span class="l">Amount above the standard</span><span class="v" id="excess">–</span></div>
@@ -122,11 +127,17 @@
     </div>
   </section>
 
-  <p class="disclaim"><b>Federal estimate.</b> Assumes you are under 65, not blind, and that a dependent does not claim you. It ignores the charitable limit for high earners, the mortgage-debt grandfathering tiers, the 3.8% surtax on net investment income and state-level deduction rules.</p>
-<section class="promo-duo" aria-label="Download">
+  <p class="disclaim"><b>Federal estimate.</b> Assumes you are under 65, not blind, and that a dependent does not claim you. It applies the 0.5% charitable floor (§170(b)(1)(I), from 2026) and the 2/37 section 68 limitation above the 37% bracket start (the 37% line is read against MAGI here, without above-the-line deductions), but not the charitable 30%/60% ceilings, the mortgage-debt grandfathering tiers, the 3.8% surtax on net investment income, the §170(p) non-itemizer deduction or state-level deduction rules.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo wide">
+    <span class="promo-tag">Excel · 7 sheets + 6-page guide · US$14</span>
+    <h3>The first $2,100 of giving buys nothing: itemized <b>$53,900</b>, $37,300 above the standard — the master planner behind this calculator</h3>
+    <p>On the planner's default — single, $420,000 of AGI, $32,000 of SALT ($24,000 income tax + $8,000 property tax), $18,000 of mortgage interest, $6,000 of cash gifts, 24% — the 2027 cap is untouched at <b>$40,804</b>, but 0.5% of AGI is a <b>$2,100 floor</b> that trims the charitable line to <b>$3,900</b>: itemized deductions are <b>$53,900</b> against the $16,600 standard — <b>$37,300 above</b>, worth <b>$8,952</b> at 24% ($13,055 at the 35% bracket this income reaches) — and section 68's 2/37 cut has $241,375 of room before it starts at $661,375. Seven sheets: the <b>2026 draft Schedule A lines 1–19</b> with the State and Local Tax Deduction Worksheet lines 1–10 (<b>$40,804</b>, 30% above <b>$510,050</b>, the <b>$10,000</b> floor at <b>$612,730</b>), the Charitable Contribution Limitation Worksheet 1–7 and the Itemized Deduction Worksheet — Line 18, 1–9 (2/37 = 5.405% against the draft's 5.4%: $35,000 from $37,000); the cap year by year 2025–2030 and the MAGI ladder to $650,000 (at $560,000 the cap is $25,819); the 37% line by status and a $700,000 worked return (cut $2,087.84); the floor by AGI, stock vs cash ($1,128 ahead) and a QCD of $114,000 against a DAF's $0; bunching $10,000 × 3 years with the floor ($18,900 extra, $4,536 at 24%), a property-tax prepay table ($8,804 of room) and five scenarios; 28 constants with authority, 15 rules and an 18-step checklist. $14.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/schedule-a-salt-itemize-master-planner-2027" target="_blank" rel="noopener noreferrer">Download the master planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
+  </aside>
   <aside class="promo">
     <span class="promo-tag">Excel template · US$14</span>
-    <h2>The whole Schedule A, one sheet</h2>
+    <h3>The whole Schedule A, one sheet</h3>
     <p>The <b>2027 Freelancer &amp; Solo Business Tax &amp; Cashflow Planner</b> keeps the itemized-versus-standard decision beside the business numbers, so the deduction in this calculator becomes one line in a single tax estimate rather than a separate guess.</p>
     <a class="promo-btn" href="https://alsgud0.gumroad.com/l/freelancer-tax-planner-2027" target="_blank" rel="noopener noreferrer">Download the Excel planner — $14 <span class="arw" aria-hidden="true">&rarr;</span></a>
   </aside>
@@ -163,6 +174,8 @@
     <details class="faq"><summary>Does the standard deduction change with age?</summary><div class="a"><p>Yes. Each spouse 65 or older adds $1,700, or $2,100 if unmarried and not a surviving spouse, on top of the $16,600 / $33,200 / $24,925 figures used here.</p></div></details>
     <details class="faq"><summary>Is a home office deduction itemized?</summary><div class="a"><p>No. For the self-employed it is a Schedule C expense, separate from Schedule A, so it stacks with the standard deduction.</p></div></details>
     <details class="faq"><summary>What happens after 2029?</summary><div class="a"><p>The cap reverts to $10,000 with no phase-down, so most itemizers in high-tax states will face a larger federal bill unless the law changes again.</p></div></details>
+    <details class="faq"><summary>Does the 0.5% charitable floor apply?</summary><div class="a"><p>Yes, from 2026. Itemized gifts are deductible only to the extent the total exceeds 0.5% of AGI — $2,100 at $420,000 — so the $6,000 gift in the default example deducts $3,900. The floor takes capital gain property first and cash last; the 60% cash ceiling is permanent and appreciated stock stays at 30%.</p></div></details>
+    <details class="faq"><summary>What is the section 68 2/37 limitation?</summary><div class="a"><p>Above the 37% bracket start — $661,375 single, $793,650 joint, $661,350 head of household, $396,825 married filing separately — itemized deductions are reduced by 2/37 (5.405%) of the lesser of the deductions or the income above that line. A 37% taxpayer keeps 35 cents on the dollar: $37,000 of deductions becomes $35,000. The 2026 draft worksheet prints the fraction as 5.4%, and the standard deduction is never reduced.</p></div></details>
   </section>
 
   <section class="sec">
@@ -172,8 +185,8 @@
 
   <section class="sec">
     <h2>Sources and assumptions</h2>
-    <div class="src"><ul><li>26 U.S.C. §164(b)(6)-(7) — SALT cap, 101% annual escalator, 30% phase-down, $10,000 floor, 2029 sunset</li><li>IRS Rev. Proc. 2026-35 — 2027 standard deduction ($16,600 / $33,200 / $24,925) and additional amounts for age</li><li>IRC §163(h) — qualified residence interest limits</li><li>IRC §170 — charitable contribution rules and limits</li></ul>
-    <p>Compiled December 12, 2026. Federal estimate; confirm with a preparer before relying on a phase-down calculation at high income.</p></div>
+    <div class="src"><ul><li>26 U.S.C. §164(b)(6)-(7) — SALT cap, 101% annual escalator, 30% phase-down, $10,000 floor, 2029 sunset</li><li>IRS Rev. Proc. 2026-35 — 2027 standard deduction ($16,600 / $33,200 / $24,925), additional amounts for age and the 37% bracket start</li><li>IRC §163(h) — qualified residence interest limits</li><li>IRC §170(b)(1)(I) — 0.5% charitable floor from 2026 (P.L. 119-21 §70425); §170(b)(1)(A), (C), (G) — 60% cash / 30% stock ceilings</li><li>IRC §68 — 2/37 overall limitation above the 37% bracket start (P.L. 119-21 §70111)</li><li>Schedule A (Form 1040) 2026 draft (Created 12/9/26) — lines 15 and 18, Charitable Contribution Limitation Worksheet, Itemized Deduction Worksheet — Line 18</li></ul>
+    <p>Compiled December 12, 2026; revised December 31, 2026 (0.5% charitable floor, section 68 2/37, tax-saved line fixed to excess × rate). Federal estimate; confirm with a preparer before relying on a phase-down calculation at high income.</p></div>
   </section>
 </main>
 <footer class="site-foot">
@@ -204,20 +217,27 @@ function calc(){
   var allowed = Math.max(floor, baseCap - reduction);
   var saltOk = Math.min(salt, allowed);
 
-  var item = saltOk + mort + char + other;
+  // 0.5% charitable floor — IRC §170(b)(1)(I), from 2026
+  var charOk = Math.max(0, char - 0.005 * magi);
+
+  var item = saltOk + mort + charOk + other;
   var std = st === 'mfj' ? 33200 : (st === 'hoh' ? 24925 : 16600);
-  var useItem = item > std;
-  var chosen = useItem ? item : std;
-  var excess = Math.max(0, item - std);
-  var save = excess * marg * 1.1;
-  var need = useItem ? 0 : Math.max(0, std - (mort + char + other));
+  // Section 68 — 2/37 of the lesser of itemized deductions or income above the 37% bracket start
+  var thr37 = st === 'mfj' ? 793650 : (st === 'hoh' ? 661350 : 661375);
+  var cut68 = (2 / 37) * Math.min(item, Math.max(0, magi - thr37));
+  var itemAfter = item - cut68;
+  var useItem = itemAfter > std;
+  var chosen = useItem ? itemAfter : std;
+  var excess = Math.max(0, itemAfter - std);
+  var save = excess * marg;
+  var need = useItem ? 0 : Math.max(0, std - (mort + charOk + other));
 
   T('big', usd(chosen));
   T('sub', useItem ? 'Itemize — ' + usd(excess) + ' above the ' + usd(std) + ' standard' : 'Take the standard deduction of ' + usd(std));
   T('cap', usd(baseCap));
   T('phase', usd(reduction) + ' (allowed floor ' + usd(allowed) + ')');
   T('saltOk', usd(saltOk) + ' of ' + usd(salt));
-  T('item', usd(item));
+  T('item', usd(itemAfter));
   T('std', usd(std));
   T('pick', useItem ? 'Itemize' : 'Standard');
   T('excess', usd(excess));
@@ -226,14 +246,20 @@ function calc(){
   T('wasted', usd(Math.max(0, salt - allowed)));
 
   var msg;
-  if (magi > 612730 && st !== 'mfj') {
+  if (magi > 612730) {
     msg = 'At this MAGI the cap has fallen to the $10,000 floor, so ' + usd(Math.max(0, salt - 10000)) + ' of state and local tax is not deductible. Only income reduction below the phase-down helps.';
   } else if (magi > thr) {
     msg = 'MAGI above ' + usd(thr) + ' cuts the cap by ' + usd(reduction) + ', leaving ' + usd(allowed) + ' of SALT deductible out of ' + usd(salt) + ' paid.';
   } else if (!useItem) {
-    msg = 'The standard deduction wins by ' + usd(std - item) + '. You would need ' + usd(need) + ' more of SALT to reach it — bunching charitable gifts into one year is the usual way to get there.';
+    msg = 'The standard deduction wins by ' + usd(std - itemAfter) + '. You would need ' + usd(need) + ' more of SALT to reach it — bunching charitable gifts into one year is the usual way to get there.';
   } else {
     msg = 'Itemizing adds ' + usd(excess) + ' to your deductions, worth about ' + usd(save) + ' at ' + (marg * 100).toFixed(0) + '%. Every extra dollar of SALT below the cap is worth ' + (marg * 100).toFixed(0) + ' cents.';
+  }
+  if (cut68 > 0) {
+    msg += ' Section 68 cuts ' + usd(cut68) + ' above the ' + usd(thr37) + ' line.';
+  }
+  if (char > 0 && char - charOk > 0) {
+    msg += ' The 0.5% charitable floor leaves ' + usd(charOk) + ' of your ' + usd(char) + ' of gifts.';
   }
   T('detail', msg);
 }

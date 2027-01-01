@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>2027 퇴직금·퇴직소득세 계산기 | 세후 수령액·근속연수공제 반영</title>
-<meta name="description" content="2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다. 11년·9년 근속 계산 예시 포함.">
+<title>2027 퇴직금 계산기 | 11년 근속 2,935만 원·퇴직소득세 10만 8,541원</title>
+<meta name="description" content="2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다. 통상임금 하한, 1년 미만 0원, 11년·9년·16년 계산 예시 포함.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://alsgud1030.github.io/2027/severance-pay.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231F6B4E'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='30' font-weight='700' fill='%23FFFDF7' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E">
@@ -13,8 +13,8 @@
 <meta name="theme-color" content="#14181A" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="2027 요양·생활 계산기">
-<meta property="og:title" content="2027 퇴직금·퇴직소득세 계산기 | 세후 수령액·근속연수공제 반영">
-<meta property="og:description" content="2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다. 11년·9년 근속 계산 예시 포함.">
+<meta property="og:title" content="2027 퇴직금 계산기 | 11년 근속 2,935만 원·퇴직소득세 10만 8,541원">
+<meta property="og:description" content="2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다. 통상임금 하한, 1년 미만 0원, 11년·9년·16년 계산 예시 포함.">
 <meta property="og:url" content="https://alsgud1030.github.io/2027/severance-pay.html">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
@@ -26,6 +26,9 @@
 {"@type":"ListItem","position":2,"name":"퇴직금","item":"https://alsgud1030.github.io/2027/severance-pay.html"}]}
 </script>
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"2027 퇴직금 계산기 | 11년 근속 2,935만 원·퇴직소득세 10만 8,541원","description":"2027년 퇴직금을 평균임금과 재직일수로 계산하고 근속연수공제·환산급여공제를 적용해 퇴직소득세와 세후 수령액을 보여 줍니다. 통상임금 하한, 1년 미만 0원, 11년·9년·16년 계산 예시 포함.","datePublished":"2026-12-08","dateModified":"2027-01-01","inLanguage":"ko-KR","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"2027 요양·생활 계산기"},"mainEntityOfPage":"https://alsgud1030.github.io/2027/severance-pay.html"}
+</script>
 </head>
 <body>
 <header class="site-head">
@@ -80,13 +83,17 @@
   <div class="flabel"><span class="num">04</span><span class="txt">연간 연차수당</span></div>
   <div class="inrow"><div class="moneyrow"><input id="leave" class="num" type="number" inputmode="numeric" min="0" step="100000" value="0" aria-label="연간 연차수당"><span class="unit">원</span></div></div><p class="note">연차휴가미사용수당도 평균임금에 포함됩니다.</p>
 </div>
+      <div class="field">
+  <div class="flabel"><span class="num">05</span><span class="txt">월 통상임금(선택)</span><span class="hint">하한 적용</span></div>
+  <div class="inrow"><div class="moneyrow"><input id="usual" class="num" type="number" inputmode="numeric" min="0" step="100000" value="0" aria-label="월 통상임금"><span class="unit">원</span></div></div><p class="note">평균임금이 통상임금보다 낮으면 통상임금을 1일 평균임금으로 봅니다(근로기준법 시행령 제2조). 월 통상임금 ÷ 209 × 8로 환산하며, 0이면 적용하지 않습니다.</p>
+</div>
     </div>
     <div class="rescol">
       <div class="res" aria-live="polite">
   <div class="res-top">
     <div class="k" id="sevLabel">퇴직금</div>
     <div class="big"><span id="sev">–</span><small>원</small></div>
-    
+    <div class="sub" id="sub">–</div>
   </div>
   <div class="res-body"><div class="rrow"><span class="l">재직일수</span><span class="v" id="days">–</span></div><div class="rrow"><span class="l">근속연수</span><span class="v" id="years">–</span></div><div class="rrow"><span class="l">1일 평균임금</span><span class="v" id="avg">–</span></div><div class="rrow"><span class="l">근속연수공제</span><span class="v" id="ded">–</span></div><div class="rrow"><span class="l">환산급여</span><span class="v" id="conv">–</span></div><div class="rrow"><span class="l">환산급여공제</span><span class="v" id="cd">–</span></div><div class="rrow"><span class="l">퇴직소득세</span><span class="v" id="tax">–</span></div><div class="rrow"><span class="l">지방소득세</span><span class="v" id="local">–</span></div><div class="rrow strong"><span class="l">세후 수령액</span><span class="v" id="net">–</span></div></div>
   <div class="res-note">퇴직급여를 연금계좌(IRP)로 이체하면 과세가 이연되고, 이후 연금 수령 방식에 따라 세금이 달라집니다.</div>
@@ -115,15 +122,14 @@
 <section class="sec">
   <h2>실제 계산 사례</h2>
   <div class="tw"><table><caption>2027년 퇴직금·퇴직소득세 계산 예시 (2027년 세율 기준)</caption>
-  <thead><tr><th>사례</th><th>재직기간</th><th>최근 3개월 급여</th><th>1일 평균임금</th><th>퇴직금</th><th>퇴직소득세</th><th>세후 수령액</th></tr></thead>
+  <thead><tr><th>사례</th><th class="num">재직기간</th><th class="num">최근 3개월 급여</th><th class="num">1일 평균임금</th><th class="num">퇴직금</th><th class="num">퇴직소득세</th><th class="num">세후 수령액</th></tr></thead>
   <tbody>
-  <tr class="hi"><td><b>① 11년 근속</b></td><td>2017.3.2~2027.2.28 (3,651일)</td><td class="num">900만 원</td><td class="num">97,826원</td><td class="num">29,355,867원</td><td class="num">108,541원</td><td class="num">29,236,472원</td></tr>
-  <tr><td><b>② 상여·연차 포함</b></td><td>같은 기간</td><td class="num">900만 + 상여 600만·연차 200만</td><td class="num">119,565원</td><td class="num">35,879,392원</td><td class="num">265,105원</td><td class="num">35,587,777원</td></tr>
-  <tr><td><b>③ 9년 근속</b></td><td>2020.1.1~2027.12.31 (2,922일)</td><td class="num">1,200만 원</td><td class="num">131,868원</td><td class="num">31,670,029원</td><td class="num">304,081원</td><td class="num">31,335,540원</td></tr>
+  <tr class="hi"><td><b>① 11년 근속</b></td><td class="num">2017.3.2~2027.2.28 (3,651일)</td><td class="num">900만 원</td><td class="num">97,826원</td><td class="num">29,355,867원</td><td class="num">108,541원</td><td class="num">29,236,472원</td></tr><tr><td><b>② 상여·연차 포함</b></td><td class="num">같은 기간</td><td class="num">900만+상여 600만·연차 200만</td><td class="num">119,565원</td><td class="num">35,879,392원</td><td class="num">265,105원</td><td class="num">35,587,777원</td></tr><tr><td><b>③ 9년 근속</b></td><td class="num">2020.1.1~2027.12.31 (2,922일)</td><td class="num">1,200만 원</td><td class="num">130,435원</td><td class="num">31,325,789원</td><td class="num">295,819원</td><td class="num">31,000,388원</td></tr><tr><td><b>④ 6년 근속</b></td><td class="num">2022.1.1~2026.12.31 (1,826일)</td><td class="num">1,200만 원</td><td class="num">130,435원</td><td class="num">19,575,938원</td><td class="num">205,823원</td><td class="num">19,349,533원</td></tr><tr><td><b>⑤ 16년 근속</b></td><td class="num">2012.1.1~2026.12.31 (5,479일)</td><td class="num">1,500만 원</td><td class="num">163,043원</td><td class="num">73,423,169원</td><td class="num">786,156원</td><td class="num">72,558,397원</td></tr><tr><td><b>⑥ 1년 미만</b></td><td class="num">2026.6.1~2027.1.31 (245일)</td><td class="num">900만 원</td><td class="num">–</td><td class="num">0원</td><td class="num">0원</td><td class="num">0원</td></tr><tr><td><b>⑦ 통상임금 하한</b></td><td class="num">2017.3.2~2027.2.28 (3,651일)</td><td class="num">900만 원·통상임금 350만</td><td class="num">133,971원</td><td class="num">40,202,399원</td><td class="num">368,858원</td><td class="num">39,796,656원</td></tr><tr><td><b>⑧ 월말 퇴사</b></td><td class="num">2022.5.31~2027.5.31 (1,827일)</td><td class="num">1,200만 원</td><td class="num">130,435원</td><td class="num">19,586,659원</td><td class="num">206,080원</td><td class="num">19,359,971원</td></tr>
   </tbody></table></div>
-  <p><b>① 2017년 3월 입사·2027년 2월 퇴사(11년), 최근 3개월 급여 900만 원</b> — 1일 평균임금 97,826원, 퇴직금 29,355,867원입니다. 근속연수공제 1,750만 원을 빼고 환산급여 12,933,673원에 환산급여공제 10,960,204원을 적용하면 과세표준이 1,973,469원으로 줄어 퇴직소득세는 108,541원, 지방소득세 10,854원을 뺀 세후 29,236,472원입니다.</p>
-  <p><b>② 상여·연차수당을 포함하면</b> — 연간 상여 600만 원과 연차수당 200만 원의 3/12씩을 3개월 임금에 더해 1일 평균임금이 119,565원으로 오릅니다. 퇴직금은 35,879,392원, 퇴직소득세는 265,105원입니다.</p>
-  <p><b>③ 9년 근속·최근 3개월 1,200만 원</b> — 퇴직금 31,670,029원, 세후 31,335,540원입니다. 근속연수공제 1,300만 원이 적용되고 환산급여공제 뒤 과세표준이 6,757,348원이라 6% 구간에서 퇴직소득세 304,081원이 나옵니다.</p>
+  <p><b>① 2017년 3월 입사·2027년 2월 퇴사(11년, 3,651일)</b> — 최근 3개월 급여 900만 원을 3개월 일수 92일로 나눈 1일 평균임금 97,826원, 퇴직금은 29,355,867원입니다. 근속연수공제 1,750만 원을 빼고 환산급여 12,933,673원에 환산급여공제 10,960,204원을 적용하면 과세표준이 1,973,469원으로 줄어 퇴직소득세는 108,541원, 지방소득세 10,854원을 뺀 세후 29,236,472원입니다.</p>
+  <p><b>② 상여·연차수당 포함</b> — 연간 상여 600만 원과 연차수당 200만 원의 3/12씩을 3개월 임금에 더해 1일 평균임금이 119,565원으로 오릅니다. 퇴직금은 35,879,392원, 퇴직소득세는 265,105원입니다.</p>
+  <p><b>③ 9년 근속</b> — 2,922일(8년 + 1일)은 1년 미만 단수를 올려 9년으로 계산합니다. 근속연수공제 1,300만 원이 적용되고 환산급여공제 뒤 과세표준 6,757,348원, 6% 구간에서 퇴직소득세 295,819원이 나옵니다. <b>④</b> 1,826일은 6년으로 계산해 퇴직금 19,575,938원·세후 19,349,533원, <b>⑤</b> 16년·1,500만 원은 퇴직금 73,423,169원·세후 72,558,397원입니다.</p>
+  <p><b>⑥ 1년 미만</b> — 245일 근무는 계속근로 1년 미만이라 퇴직금이 0원입니다. <b>⑦ 통상임금 하한</b> — 최근 3개월 급여가 낮아 평균임금(97,826원)이 통상임금 350만 원의 1일분(133,971원)보다 낮으면 통상임금을 1일 평균임금으로 봅니다(근로기준법 시행령 제2조). 이 경우 퇴직금이 40,202,399원으로 늘어납니다. <b>⑧ 월말 퇴사</b> — 5월 31일 퇴사처럼 3개월 전 같은 날이 없는 달도 2월 말일로 보정해 3개월 일수 92일을 정확히 계산합니다.</p>
 </section>
 <section class="sec">
   <h2>현장 예외·주의사항</h2>
@@ -134,17 +140,20 @@
     <li><b>근속연수는 1년 단위 올림</b> — 이 계산기는 재직일수를 365로 나눠 올림합니다(3,651일 → 11년). 실제 원천징수는 세부 규정에 따라 몇 원 차이가 날 수 있습니다.</li>
     <li><b>IRP 이체는 과세이연</b> — 퇴직급여를 IRP 등 연금계좌로 옮기면 당장 퇴직소득세를 떼지 않고, 연금으로 받을 때 수령연차에 따라 30~50%를 감면합니다.</li>
     <li><b>중간정산 후에는 근속연수가 새로 시작</b> — 주택 구입·전세보증금·6개월 이상 요양 등 시행령 제3조의 사유가 아니면 중간정산은 인정되지 않습니다.</li>
-  </ul>
+  
+    <li><b>통상임금 하한 적용</b> — 평균임금이 통상임금보다 낮으면 통상임금을 1일 평균임금으로 봅니다(근로기준법 시행령 제2조). 계산기의 ‘월 통상임금’에 월 통상임금을 넣으면 월 209시간 기준으로 1일분을 환산해 자동 적용합니다.</li>
+    <li><b>3개월 급여에는 지급된 임금 전액</b> — 기본급·수당·연장근로수당뿐 아니라 퇴직 전 3개월에 지급된 상여·연차수당도 포함됩니다. 연간 상여·연차수당은 3/12로 나눠 더합니다.</li></ul>
   <div class="card warn"><h3>주의</h3><p>임원의 퇴직금은 정관·주주총회 결의로 정한 급여 지급 기준에 따라야 하며, 손금 한도를 넘으면 상여로 과세됩니다. 퇴직금을 체불하면 지연이자와 형사처벌 대상이 될 수 있습니다.</p></div>
 </section>
 <section class="sec">
   <h2>자주 묻는 질문</h2>
-  <details class="faq"><summary>퇴직금과 퇴직연금은 어떻게 다른가요?</summary><div class="a"><p>퇴직금은 회사가 직접 적립·지급하는 제도이고, 퇴직연금(DB·DC)은 금융기관에 적립하는 제도입니다. DC형은 운용 성과에 따라 퇴직금이 달라질 수 있습니다.</p></div></details><details class="faq"><summary>중간정산을 받으면 어떻게 되나요?</summary><div class="a"><p>중간정산 이후 기간만 퇴직금으로 계산됩니다. 과거 지급분은 이미 정산됐으므로 합산하지 않습니다. 원천징수영수증의 근속연수를 확인하세요.</p></div></details><details class="faq"><summary>퇴직소득세를 줄이려면?</summary><div class="a"><p>퇴직급여를 IRP 등 연금계좌로 이체하고 연금으로 수령하면 퇴직소득세의 70%(10년 초과 60%)가 감면됩니다. 다만 연금 외 수령 시 다시 과세됩니다.</p></div></details><details class="faq"><summary>퇴직금 세금이 이렇게 적은 이유가 뭔가요?</summary><div class="a"><p>퇴직소득에는 근속연수공제와 환산급여공제가 적용되고, 산출세액을 다시 근속연수÷12로 나눕니다. 11년·퇴직금 2,900만 원 기준 실제 부담은 108,541원(약 0.37%)입니다.</p></div></details><details class="faq"><summary>상여금·연차수당도 퇴직금에 들어가나요?</summary><div class="a"><p>네. 퇴직 전 3개월에 받은 임금과 연간 상여금·연차수당의 3/12을 더해 평균임금을 계산합니다(근로기준법 시행령 제2조).</p></div></details><details class="faq"><summary>1년 미만으로 그만두면 퇴직금은?</summary><div class="a"><p>계속근로 1년 미만이면 퇴직금이 발생하지 않습니다. 다만 1년 기간제 계약을 연장해 1년을 넘긴 경우에는 전체 기간을 합산합니다.</p></div></details>
+  <details class="faq"><summary>퇴직금과 퇴직연금은 어떻게 다른가요?</summary><div class="a"><p>퇴직금은 회사가 직접 적립·지급하는 제도이고, 퇴직연금(DB·DC)은 금융기관에 적립하는 제도입니다. DC형은 운용 성과에 따라 퇴직금이 달라질 수 있습니다.</p></div></details><details class="faq"><summary>중간정산을 받으면 어떻게 되나요?</summary><div class="a"><p>중간정산 이후 기간만 퇴직금으로 계산됩니다. 과거 지급분은 이미 정산됐으므로 합산하지 않습니다. 원천징수영수증의 근속연수를 확인하세요.</p></div></details><details class="faq"><summary>퇴직소득세를 줄이려면?</summary><div class="a"><p>퇴직급여를 IRP 등 연금계좌로 이체하고 연금으로 수령하면 퇴직소득세의 70%(10년 초과 60%)가 감면됩니다. 다만 연금 외 수령 시 다시 과세됩니다.</p></div></details><details class="faq"><summary>퇴직금 세금이 이렇게 적은 이유가 뭔가요?</summary><div class="a"><p>퇴직소득에는 근속연수공제와 환산급여공제가 적용되고, 산출세액을 다시 근속연수÷12로 나눕니다. 11년·퇴직금 2,900만 원 기준 실제 부담은 108,541원(약 0.37%)입니다.</p></div></details><details class="faq"><summary>상여금·연차수당도 퇴직금에 들어가나요?</summary><div class="a"><p>네. 퇴직 전 3개월에 받은 임금과 연간 상여금·연차수당의 3/12을 더해 평균임금을 계산합니다(근로기준법 시행령 제2조).</p></div></details><details class="faq"><summary>1년 미만으로 그만두면 퇴직금은?</summary><div class="a"><p>계속근로 1년 미만이면 퇴직금이 발생하지 않습니다. 다만 1년 기간제 계약을 연장해 1년을 넘긴 경우에는 전체 기간을 합산합니다.</p></div></details><details class="faq"><summary>통상임금이 평균임금보다 높으면 퇴직금이 늘어나나요?</summary><div class="a"><p>네. 평균임금이 통상임금보다 낮으면 통상임금을 1일 평균임금으로 보고 퇴직금을 계산합니다(근로기준법 시행령 제2조). 계산기에 월 통상임금을 넣으면 월 209시간 기준으로 환산해 자동으로 큰 금액을 적용합니다.</p></div></details><details class="faq"><summary>1년 미만으로 그만두면 퇴직금이 정말 0원인가요?</summary><div class="a"><p>계속근로기간이 1년 미만이면 퇴직금이 발생하지 않습니다. 다만 1년 기간제 계약을 연장해 1년을 넘긴 경우에는 전체 기간을 합산하고, 1년 이상이면 수습기간도 재직기간에 포함합니다.</p></div></details><details class="faq"><summary>퇴직금 계산에서 ‘최근 3개월’은 언제부터 언제까지인가요?</summary><div class="a"><p>퇴직일 이전 3개월 동안 지급된 임금 총액을 그 기간의 총일수로 나눕니다. 예를 들어 2027년 2월 28일 퇴사면 2026년 11월 28일부터 2027년 2월 28일까지 92일이 기준이며, 5월 31일 퇴사처럼 말일이 있는 달도 달력에 맞게 계산합니다.</p></div></details><details class="faq"><summary>2027년 퇴직소득세율이 바뀌나요?</summary><div class="a"><p>2027년에도 퇴직소득세 계산 구조와 기본세율(6~45%)은 종전과 같습니다. 2026년 12월 22일 공포된 소득세법 개정은 부양가족 공제·월세 세액공제 등 근로소득 과세에 관한 내용이 중심이고, 퇴직소득공제·환산급여공제는 유지됩니다.</p></div></details>
 </section>
 
 
-<div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="unemployment-benefit.html">실업급여<span>구직급여 일액·수급일수 계산</span></a><a href="freelancer-tax.html">프리랜서 세금<span>2.2% 원천징수와 5월 환급</span></a><a href="year-end-tax.html">연말정산<span>2027년 귀속 환급액 미리보기</span></a></div></div>
-<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>근로자퇴직급여 보장법 제8조 — 퇴직금 지급 기준</li><li>소득세법 제48조(퇴직소득공제)·제55조(세율), 같은 법 시행령 — 퇴직소득세 계산</li><li>소득세법 시행령 제40조의2 — 퇴직소득세액의 연금계좌 과세이연</li><li>근로자퇴직급여 보장법 제4조(퇴직급여제도)·제9조(14일 이내 지급)</li><li>근로기준법 제2조 제2항 — 평균임금이 통상임금보다 낮을 때</li></ul><p>모든 수치는 2026년 12월 18일 확인 기준입니다. 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
+<div class="sec"><h2>함께 보면 좋은 계산기</h2><div class="rel"><a href="../guides/severance-lump-vs-pension.html">퇴직금 vs 연금 수령<span>일시금·IRP 세후 비교</span></a><a href="../guides/ordinary-vs-average-wage.html">통상임금 vs 평균임금<span>퇴직금 하한·평균임금 계산</span></a><a href="salary-net.html">연봉 실수령액<span>2027 4대보험료 반영 월 실수령액</span></a><a href="unemployment-benefit.html">실업급여<span>구직급여 일액·수급일수 계산</span></a><a href="freelancer-tax.html">프리랜서 세금<span>2.2% 원천징수와 5월 환급</span></a><a href="year-end-tax.html">연말정산<span>2027년 귀속 환급액 미리보기</span></a></div></div>
+<div class="sec"><h2>자료와 기준</h2><div class="src"><ul><li>근로자퇴직급여 보장법 제4조(퇴직급여제도)·제8조(퇴직금 지급 기준)·제9조(14일 이내 지급)</li><li>근로기준법 제2조 제2항·시행령 제2조 — 평균임금이 통상임금보다 낮을 때의 하한</li><li>소득세법 제48조(퇴직소득공제)·제55조(세율), 같은 법 시행령 제40조의2(연금계좌 과세이연)</li><li>소득세법 제48조(근속연수공제·환산급여공제), 국세청 퇴직소득세 계산 안내</li><li>소득세법 일부개정(법률 제22151호, 2026.12.22 공포, 2027.1.1 시행) — 퇴직소득 과세 구조 유지</li></ul>
+  <p>모든 수치는 2027년 1월 1일 확인 기준입니다. 퇴직소득세 구조는 2027년에도 종전과 같으며, 고시·법령이 바뀌면 이 페이지의 금액도 달라질 수 있습니다.</p></div></div>
 </main>
 <footer class="site-foot">
   <div class="inner">
@@ -167,20 +176,41 @@ function bracket(x) {
   if (x <= 1000000000) return 174060000 + (x - 500000000) * 0.42;
   return 384060000 + (x - 1000000000) * 0.45;
 }
+function parseD(v) {
+  var p = String(v).split('-');
+  if (p.length !== 3) return null;
+  var d = new Date(+p[0], +p[1] - 1, +p[2]);
+  return isNaN(d.getTime()) ? null : d;
+}
+function addMonths(d, n) {
+  var y = d.getFullYear(), m = d.getMonth() + n, day = d.getDate();
+  var last = new Date(y, m + 1, 0).getDate();
+  return new Date(y, m, Math.min(day, last));
+}
 function calc(){
-  var inD = new Date(V('start')), outD = new Date(V('end'));
-  var ok = !isNaN(inD) && !isNaN(outD) && outD > inD;
+  var inD = parseD(V('start')), outD = parseD(V('end'));
+  var ok = inD && outD && outD > inD;
   if (!ok) {
     T('sev', '–'); T('sub', '입사일과 퇴사일을 입력하세요');
     return;
   }
   var days = Math.round((outD - inD) / 86400000) + 1;
+  if (days < 365) {
+    T('sev', '0'); T('days', W(days) + '일'); T('years', '1년 미만');
+    T('avg', '–'); T('ded', '–'); T('conv', '–'); T('cd', '–');
+    T('tax', '0'); T('local', '0'); T('net', '0'); T('qDays', '–');
+    T('sub', '1년 미만 — 퇴직금이 발생하지 않습니다');
+    return;
+  }
   var years = Math.max(1, Math.ceil(days / 365));
-  var threeAgo = new Date(outD); threeAgo.setMonth(threeAgo.getMonth() - 3);
+  var threeAgo = addMonths(outD, -3);
   var qDays = Math.max(1, Math.round((outD - threeAgo) / 86400000));
-  var qPay = N('qpay'), bonus = N('bonus'), leave = N('leave');
+  var qPay = Math.max(0, N('qpay')), bonus = Math.max(0, N('bonus')), leave = Math.max(0, N('leave'));
   var total3 = qPay + bonus * 3 / 12 + leave * 3 / 12;
-  var avg = total3 / qDays;
+  var avgRaw = total3 / qDays;
+  var usual = Math.max(0, N('usual'));
+  var usualDaily = usual / 209 * 8;
+  var avg = Math.max(avgRaw, usualDaily);
   var sev = avg * 30 * days / 365;
 
   var ded;
@@ -202,7 +232,7 @@ function calc(){
   T('sev', W(sev)); T('days', W(days) + '일'); T('years', years + '년');
   T('avg', W(avg)); T('ded', W(ded)); T('conv', W(conv)); T('cd', W(cd));
   T('tax', W(tax)); T('local', W(local)); T('net', W(sev - tax - local));
-  T('sub', '재직 ' + W(days) + '일 · 근속 ' + years + '년 · 평균임금 ' + W(avg) + '원');
+  T('sub', '재직 ' + W(days) + '일 · 근속 ' + years + '년 · 평균임금 ' + W(avg) + '원' + (usual > 0 && usualDaily > avgRaw ? ' (통상임금 하한 적용)' : ''));
   T('qDays', qDays + '일');
 }
 initCalc(calc);

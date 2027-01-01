@@ -28,10 +28,15 @@
 {"@type":"ListItem","position":2,"name":"Section 121 exclusion","item":"https://alsgud1030.github.io/en/section-121-home-sale-exclusion.html"}]}
 </script>
 <script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Section 121 Home Sale Exclusion 2027 | $250,000 / $500,000 Test and Taxable Gain","description":"The §121 exclusion wipes out $250,000 of home gain ($500,000 joint) if you owned and lived there two of the last five years. Enter the numbers to see the gain, the exclusion, the reduced exclusion, depreciation recapture and the tax left over.","datePublished":"2026-12-12","dateModified":"2027-01-01","inLanguage":"en-US","author":{"@type":"Person","name":"성민형"},"publisher":{"@type":"Organization","name":"Money Tools"},"mainEntityOfPage":"https://alsgud1030.github.io/en/section-121-home-sale-exclusion.html"}
+</script>
+<script type="application/ld+json">
 {"@type":"FAQPage","@context":"https://schema.org","mainEntity":[
 {"@type":"Question","name":"How much gain can I exclude on a home sale?","acceptedAnswer":{"@type":"Answer","text":"$250,000 for a single filer and $500,000 for a married couple filing jointly, if you owned the home and used it as your main home for at least two of the five years before the sale."}},
-{"@type":"Question","name":"Is depreciation excluded too?","acceptedAnswer":{"@type":"Answer","text":"No. Depreciation taken after May 6, 1997 on a home used for business or rental, or a home office, is recaptured and taxed at up to 25% even if the rest of the gain is excluded."}},
-{"@type":"Question","name":"Can I use the exclusion more than once?","acceptedAnswer":{"@type":"Answer","text":"Yes, but not more often than once every two years. A partial exclusion is available for a change in employment, health or unforeseen circumstances."}}]}
+{"@type":"Question","name":"Is depreciation excluded too?","acceptedAnswer":{"@type":"Answer","text":"No. Depreciation allowed or allowable after May 6, 1997 on a home used for business or rental, or a home office, is recaptured and taxed at up to 25% even if the rest of the gain is excluded."}},
+{"@type":"Question","name":"Can I use the exclusion more than once?","acceptedAnswer":{"@type":"Answer","text":"Yes, but not more often than once every two years. A reduced exclusion is available for a change in employment, health or unforeseen circumstances: the shortest of residence, ownership and look-back months divided by 24, times the cap."}},
+{"@type":"Question","name":"Does renting the home after I move out reduce the exclusion?","acceptedAnswer":{"@type":"Answer","text":"No. A rental after the last date you used the home as your principal residence is not nonqualified use (IRC §121(b)(5)(C)(ii)(I)). Only a rental before you moved in allocates gain away from the exclusion, and the depreciation claimed or allowable is recaptured at up to 25%."}},
+{"@type":"Question","name":"What if I sell before owning and living there two years?","acceptedAnswer":{"@type":"Answer","text":"Without a qualifying reason the whole gain is taxable. A move for a change in workplace location (at least 50 miles farther), a health issue or an unforeseen event such as a death, divorce or disaster gives a reduced exclusion prorated over 24 months."}}]}
 </script>
 </head>
 <body>
@@ -96,19 +101,23 @@
           <div class="inrow"><div class="moneyrow"><input id="months" class="num" type="number" inputmode="numeric" min="0" max="60" step="1" value="48" aria-label="Months lived"><span class="unit">months</span></div></div>
         </div>
         <div class="field">
-          <div class="flabel"><span class="num">08</span><span class="txt">Owned at least 24 months</span></div>
-          <div class="inrow"><div class="chips" data-group="own"><button class="chip" type="button" data-v="1" aria-pressed="true">Yes</button><button class="chip" type="button" data-v="0" aria-pressed="false">No</button></div></div>
+          <div class="flabel"><span class="num">08</span><span class="txt">Months you owned it in the last 60</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="owned" class="num" type="number" inputmode="numeric" min="0" max="60" step="1" value="60" aria-label="Months owned"><span class="unit">months</span></div></div><p class="note">The ownership test — 24 months in the last 60.</p>
         </div>
         <div class="field">
-          <div class="flabel"><span class="num">09</span><span class="txt">Used the exclusion in the last 2 years</span></div>
-          <div class="inrow"><div class="chips" data-group="used"><button class="chip" type="button" data-v="0" aria-pressed="true">No</button><button class="chip" type="button" data-v="1" aria-pressed="false">Yes</button></div></div>
+          <div class="flabel"><span class="num">09</span><span class="txt">Months since the last sale where you used the exclusion</span></div>
+          <div class="inrow"><div class="moneyrow"><input id="since" class="num" type="number" inputmode="numeric" min="0" max="60" step="1" value="60" aria-label="Months since the last excluded sale"><span class="unit">months</span></div></div><p class="note">60 = no excluded sale in the last five years. The look-back is 24 months.</p>
         </div>
         <div class="field">
-          <div class="flabel"><span class="num">10</span><span class="txt">Long-term capital gain rate</span></div>
+          <div class="flabel"><span class="num">10</span><span class="txt">Qualifying reason to sell before 24 months</span></div>
+          <div class="inrow"><div class="chips" data-group="reason"><button class="chip" type="button" data-v="0" aria-pressed="true">No</button><button class="chip" type="button" data-v="1" aria-pressed="false">Yes — employment, health or unforeseen</button></div></div><p class="note">Without one, a sale before the two-of-five test is fully taxable.</p>
+        </div>
+        <div class="field">
+          <div class="flabel"><span class="num">11</span><span class="txt">Long-term capital gain rate</span></div>
           <div class="inrow"><div class="moneyrow"><input id="ltcg" class="num" type="number" inputmode="decimal" min="0" max="30" step="0.1" value="15" aria-label="Capital gain rate"><span class="unit">%</span></div></div>
         </div>
         <div class="field">
-          <div class="flabel"><span class="num">11</span><span class="txt">State rate</span></div>
+          <div class="flabel"><span class="num">12</span><span class="txt">State rate</span></div>
           <div class="inrow"><div class="moneyrow"><input id="state" class="num" type="number" inputmode="decimal" min="0" max="15" step="0.1" value="5" aria-label="State rate"><span class="unit">%</span></div></div>
         </div>
 
@@ -138,11 +147,18 @@
     </div>
   </section>
 
-  <p class="disclaim"><b>Federal and state estimate.</b> Assumes the home was your main home for the months entered and that no nonqualified-use apportionment applies beyond the depreciation shown. The 3.8% net investment income tax, the $250,000/$500,000 phase-down for high income and any state-specific exclusion are not included.</p>
-<section class="promo-duo" aria-label="Download">
+  <p class="disclaim"><b>Federal and state estimate.</b> Assumes the home was your main home for the months entered and that no nonqualified-use apportionment applies (rental before you moved in — see Publication 523 Worksheet 3). The 3.8% net investment income tax on the taxable gain above $200,000 / $250,000 of MAGI, state tax on recaptured depreciation and any state-specific exclusion are not included. The §121 exclusion does not phase down for high income.</p>
+<section class="promo-duo" aria-label="Downloads">
+  <aside class="promo wide">
+    <span class="promo-tag">Excel · 5 sheets + 5-page guide · Free — pay what you want</span>
+    <h3>Two of five years buys <b>$250,000</b> — and depreciation is never excluded: claim $20,000 on this sale and the tax goes from $2,200 to <b>$7,200</b></h3>
+    <p>On this calculator's default — single, $820,000 sale less $49,000 costs, $450,000 paid, $60,000 of improvements — the gain is <b>$261,000</b>, the exclusion <b>$250,000</b>, the taxable gain <b>$11,000</b> and the tax about <b>$2,200</b> (15% federal + 5% state). Claim <b>$20,000</b> of depreciation and the gain rises to $281,000: the taxable gain is <b>$31,000</b> and the tax <b>$7,200</b> — the deduction never touches the exclusion. Sell at <b>12 months</b> with a qualifying reason and the cap is <b>$125,000</b>, not $250,000; an excluded sale 8 months ago leaves <b>$83,333.33</b>. The kit rebuilds Publication 523 (2026): the Eligibility Test, Worksheet 1 Section B (reduced exclusion), and <b>Worksheet 3</b> Sections A–D — depreciation after May 6, 1997 recaptured at 25%, nonqualified use only for a rental <i>before</i> you moved in (Finley: 40% of $300,000 = $120,000 taxable; Taylor: a rental after moving out is not nonqualified use), and the 2027 0% / 15% / 20% breakpoints ($51,050 / $563,200 single, $102,100 / $633,600 joint; 20% starts at $693,200 of gain with $120,000 of other income). Two ladders to $700,000 single and $850,000 joint, a depreciation ladder ($0 → $80,000), a nonqualified-use ladder (0 → 60 months), 27 constants with authority, an 18-step checklist and the sources. $0+ — name a fair price.</p>
+    <a class="promo-btn" href="https://alsgud0.gumroad.com/l/s121-home-sale-exclusion-kit-2027" target="_blank" rel="noopener noreferrer">Download the free kit — $0+ <span class="arw" aria-hidden="true">&rarr;</span></a>
+    <p class="promo-note">Free download from the same publisher. Every calculator on this site stays free.</p>
+  </aside>
   <aside class="promo">
     <span class="promo-tag">Excel + guide · US$15</span>
-    <h2>And the loan you are about to pay off</h2>
+    <h3>And the loan you are about to pay off</h3>
     <p>The <b>Mortgage Refinance &amp; HELOC Break-Even Calculator</b> takes the payoff and the next loan: remaining interest, the break-even on a refinance, and what a HELOC on the new home costs over ten years.</p>
     <a class="promo-btn" href="https://alsgud0.gumroad.com/l/mortgage-refi-heloc-breakeven" target="_blank" rel="noopener noreferrer">Download the calculator — $15 <span class="arw" aria-hidden="true">&rarr;</span></a>
   </aside>
@@ -164,7 +180,7 @@
 
     <div class="grid2">
       <div class="card"><h3>The partial exclusion</h3>
-        <p>A sale before 24 months can still get a prorated exclusion — 24 months of use buys the full amount, so 12 months buys half — if the move is because of a change in employment, health, or an unforeseen circumstance such as a divorce, death or disaster. The IRS safe harbors are specific; keep the documentation.</p></div>
+        <p>A sale before 24 months can still get a prorated exclusion if the move is because of a change in employment (a new workplace at least 50 miles farther), a health issue, or an unforeseen circumstance such as a divorce, death or disaster. The cap is the shortest of the months you lived there, the months you owned it and the months since the last excluded sale, divided by 24 — 12 months buys half, 18 months three-quarters. The IRS safe harbors are specific; keep the documentation.</p></div>
       <div class="card warn"><h3>Once every two years</h3>
         <p>The exclusion is available only if you did not exclude gain on another home sale in the two years before this one. Two owners who are not married each get their own $250,000, which is often better than a joint $500,000 when only one meets the test.</p></div>
     </div>
@@ -180,10 +196,12 @@
   <section class="sec">
     <h2>Frequently asked</h2>
     <details class="faq"><summary>Do I have to buy another house?</summary><div class="a"><p>No. The §121 exclusion is not a deferral — the gain is simply not taxed, and you can rent, buy smaller, or move anywhere.</p></div></details>
-    <details class="faq"><summary>What if I rented it out for a year before selling?</summary><div class="a"><p>You can still qualify if it was your main home for 24 of the last 60 months. The rental period after you moved out counts as nonqualified use and reduces the exclusion proportionally.</p></div></details>
-    <details class="faq"><summary>Is a home office a problem?</summary><div class="a"><p>Only the depreciation claimed for it is recaptured, and since 1997 that recapture is taxed at up to 25% regardless of the exclusion. The rest of the home gain is still excluded.</p></div></details>
-    <details class="faq"><summary>What about a inherited home?</summary><div class="a"><p>Heirs get a stepped-up basis to the value at death, which usually removes most of the gain. If the estate sells, the estate may use the exclusion if the decedent met the use test.</p></div></details>
+    <details class="faq"><summary>What if I rented it out for a year before selling?</summary><div class="a"><p>You can still qualify if it was your main home for 24 of the last 60 months. A rental after you moved out is <b>not</b> nonqualified use — IRC §121(b)(5)(C)(ii)(I) leaves out any part of the five-year period after your last use as a principal residence — so it does not shrink the exclusion. What it does do is make the depreciation you claimed, or could have claimed, after May 6, 1997 recapturable at up to 25%. A rental <i>before</i> you moved in is different: it allocates gain away from the exclusion by the months rented ÷ months owned (Publication 523 Worksheet 3).</p></div></details>
+    <details class="faq"><summary>Is a home office a problem?</summary><div class="a"><p>Only the depreciation allowed or allowable for it after May 6, 1997 is recaptured, and that recapture is taxed at up to 25% regardless of the exclusion. The rest of the home gain is still excluded.</p></div></details>
+    <details class="faq"><summary>What about an inherited home?</summary><div class="a"><p>Heirs get a stepped-up basis to the value at death (§1014), which usually removes most of the gain. The estate's own §121 rule (§121(d)(11)) was repealed for decedents dying after 2010, so an estate that sells does not get the exclusion; an heir who sells must meet the two-of-five ownership and use test, or qualify for a reduced exclusion.</p></div></details>
     <details class="faq"><summary>Does the exclusion apply to a second home?</summary><div class="a"><p>No. It requires the home to be your principal residence for the required period. A vacation home sold at a gain is a capital gain, or a §1031 candidate if it was held for investment.</p></div></details>
+    <details class="faq"><summary>What if I used the exclusion in the last two years?</summary><div class="a"><p>The $250,000 / $500,000 maximum is not available until 24 months after the earlier sale. With a qualifying reason — employment, health or an unforeseen circumstance — a reduced exclusion is allowed: the shortest of the months you lived there, the months you owned it and the months since the earlier sale, divided by 24 and multiplied by the cap. Without a qualifying reason, the whole gain is taxable.</p></div></details>
+    <details class="faq"><summary>Can I sell before two years?</summary><div class="a"><p>Yes, but without a qualifying reason the whole gain is taxable. A move for a change in workplace location (a new job at least 50 miles farther from the home), a health issue or an unforeseen event such as a death, divorce or disaster gives a reduced exclusion: the shortest of residence, ownership and look-back months over 24, times the $250,000 / $500,000 cap. The exclusion is used once every two years unless a reduced exclusion applies.</p></div></details>
   </section>
 
   <section class="sec">
@@ -193,8 +211,8 @@
 
   <section class="sec">
     <h2>Sources and assumptions</h2>
-    <div class="src"><ul><li>IRC §121(a)-(b) — two-of-five ownership and use test, $250,000 / $500,000 exclusion</li><li>IRC §121(c) — partial exclusion for employment, health and unforeseen circumstances</li><li>IRC §121(b)(5) — nonqualified use apportionment</li><li>IRC §121(d)(6), §1250 — depreciation recapture inside the exclusion</li></ul>
-    <p>Compiled December 12, 2026. Federal and state estimate; confirm with a CPA before closing a sale with rental history.</p></div>
+    <div class="src"><ul><li>IRC §121(a)-(b) — two-of-five ownership and use test, $250,000 / $500,000 exclusion</li><li>IRC §121(b)(5)(C)(ii)(I) — a rental after the last use as a principal residence is not nonqualified use</li><li>IRC §121(c); Treas. Reg. §1.121-3(g) — reduced exclusion: shortest of residence, ownership and look-back months ÷ 24</li><li>IRC §121(d)(6), §1250(b)(3), §1(h)(1)(E) — depreciation after May 6, 1997 recaptured at up to 25%</li><li>IRS Publication 523 (2026), Selling Your Home — Eligibility Test, Worksheet 1 and Worksheet 3</li><li>IRC §1411 — 3.8% net investment income tax above $200,000 / $250,000 MAGI</li><li>IRS Rev. Proc. 2026-35 §3.03 — 2027 0% / 15% / 20% long-term capital gain breakpoints</li></ul>
+    <p>Compiled December 12, 2026; revised January 1, 2027 (the exclusion now drops to $0 when the ownership or look-back test fails without a qualifying reason; months owned and months since the last excluded sale are separate inputs; the nonqualified-use and inherited-home answers corrected). Federal and state estimate; confirm with a CPA before closing a sale with rental history.</p></div>
   </section>
 </main>
 <footer class="site-foot">
@@ -208,8 +226,7 @@
 <script src="assets/app.js?v=2026-12-10c"></script>
 <script>
 var getStatus = group('status', function(){ calc(); });
-var getOwn = group('own', function(){ calc(); });
-var getUsed = group('used', function(){ calc(); });
+var getReason = group('reason', function(){ calc(); });
 
 function calc(){
   var st = getStatus() || 'single';
@@ -219,8 +236,9 @@ function calc(){
   var improve = Math.max(0, N('improve'));
   var dep = Math.max(0, N('dep'));
   var months = clamp(N('months'), 0, 60);
-  var owned = getOwn() === '1';
-  var used = getUsed() === '1';
+  var owned = clamp(N('owned'), 0, 60);
+  var since = clamp(N('since'), 0, 60);
+  var reason = getReason() === '1';
   var ltcg = clamp(N('ltcg'), 0, 40) / 100;
   var stR = clamp(N('state'), 0, 20) / 100;
 
@@ -228,40 +246,49 @@ function calc(){
   var adj = Math.max(0, bought + improve - dep);
   var gain = net - adj;
   var full = st === 'mfj' ? 500000 : 250000;
-  var qualified = owned && months >= 24 && !used;
-  var factor = qualified ? 1 : Math.min(1, months / 24);
+  var shortest = Math.min(months, owned, since);
+  var qualified = months >= 24 && owned >= 24 && since >= 24;
+  var factor = qualified ? 1 : (reason ? Math.min(1, shortest / 24) : 0);
   var maxEx = full * factor;
   var homeGain = Math.max(0, gain - dep);
-  var excl = qualified ? Math.min(homeGain, maxEx) : Math.min(homeGain, maxEx);
-  var taxable = Math.max(0, gain - excl - Math.max(0, 0));
-  var recap = Math.min(dep, Math.max(0, taxable));
+  var excl = Math.min(homeGain, maxEx);
+  var taxable = Math.max(0, gain - excl);
+  var recap = Math.min(dep, taxable);
   var capTax = Math.max(0, taxable - recap) * (ltcg + stR);
   var tax = recap * 0.25 + capTax;
+  var shortUse = Math.max(0, 24 - Math.min(months, owned));
 
   T('big', usd(taxable));
   T('sub', 'Gain ' + usd(gain) + ' · excluded ' + usd(excl) + ' · tax ' + usd(tax));
   T('net', usd(net));
   T('adj', usd(adj));
   T('gain', usd(gain));
-  T('max', usd(maxEx) + (factor < 1 ? ' (partial, ' + months + '/24)' : ''));
+  T('max', usd(maxEx) + (factor > 0 && factor < 1 ? ' (partial, ' + shortest + '/24)' : ''));
   T('excl', usd(excl));
   T('recap', usd(recap));
   T('taxable', usd(taxable));
   T('tax', usd(tax));
   T('left', usd(Math.max(0, maxEx - excl)));
-  T('short', months >= 24 ? 'none' : String(24 - months) + ' months');
+  T('short', shortUse === 0 ? 'none' : shortUse + ' months');
 
   var msg;
-  if (used) {
-    msg = 'The exclusion is not available because it was used on another home within the last two years. The full ' + usd(gain) + ' gain is taxable unless the earlier sale falls outside the two-year window.';
-  } else if (!owned) {
-    msg = 'Ownership did not last 24 months, so only a prorated or partial exclusion may apply. Without a qualifying reason for the move, the entire ' + usd(gain) + ' gain is taxable.';
-  } else if (!qualified) {
-    msg = 'You lived there ' + months + ' of the last 60 months, which is ' + (24 - months) + ' short of the test. A prorated exclusion of ' + usd(maxEx) + ' still applies only if the move was for employment, health or an unforeseen circumstance.';
-  } else if (taxable <= 0) {
-    msg = 'The whole ' + usd(gain) + ' of gain is excluded. You keep ' + usd(Math.max(0, maxEx - excl)) + ' of exclusion unused, which does not carry to another sale.';
+  if (gain <= 0) {
+    msg = 'There is no gain on this sale (' + usd(gain) + '), so no exclusion is needed and no tax is due.';
+  } else if (qualified) {
+    if (taxable <= 0) {
+      msg = 'The whole ' + usd(gain) + ' of gain is excluded. You keep ' + usd(Math.max(0, maxEx - excl)) + ' of exclusion unused, which does not carry to another sale.';
+    } else {
+      msg = 'The exclusion removes ' + usd(excl) + ' of the ' + usd(gain) + ' gain. What remains is ' + usd(taxable) + (recap > 0 ? ', including ' + usd(recap) + ' of depreciation recapture at 25%' : '') + ', costing about ' + usd(tax) + '.';
+    }
   } else {
-    msg = 'The exclusion removes ' + usd(excl) + ' of the ' + usd(gain) + ' gain. What remains is ' + usd(taxable) + (recap > 0 ? ', including ' + usd(recap) + ' of depreciation recapture at 25%' : '') + ', costing about ' + usd(tax) + '.';
+    var why;
+    if (since < 24) why = 'The last excluded sale was ' + since + ' months ago, inside the 24-month look-back.';
+    else why = 'You lived there ' + months + ' months and owned it ' + owned + ' months; the test needs 24 of each in the last 60.';
+    if (reason && factor > 0) {
+      msg = why + ' With a qualifying reason the exclusion is prorated to ' + usd(maxEx) + ' (' + shortest + '/24 of ' + usd(full) + '), leaving ' + usd(taxable) + ' taxable and about ' + usd(tax) + ' of tax.';
+    } else {
+      msg = why + ' Without a qualifying reason (employment, health or an unforeseen circumstance) no exclusion applies: the full ' + usd(gain) + ' gain is taxable — about ' + usd(tax) + ' at the rates entered.';
+    }
   }
   T('detail', msg);
 }
